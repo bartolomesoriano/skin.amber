@@ -5,6 +5,12 @@
         <value>[COLOR=$VAR[LabelTextColor]]$INFO[System.Date][COLOR=$VAR[HighlightColor]]  •  [/COLOR][/COLOR]$INFO[System.Time]</value>
     </variable>
 
+    <!-- Saved Skin Shortcuts menus can still reference ScanningLabel. -->
+    <variable name="ScanningLabel">
+        <value condition="[Library.IsScanningVideo | Library.IsScanningMusic]">$LOCALIZE[32485]</value>
+        <value>$LOCALIZE[32484]</value>
+    </variable>
+
     <variable name="VideoScanLabelVar">
         <value condition="Library.IsScanningVideo">$LOCALIZE[32485]</value>
         <value condition="!Library.IsScanningVideo">$LOCALIZE[32484]</value>
