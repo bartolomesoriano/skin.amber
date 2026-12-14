@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Skins\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2022-09-03 21:39+0000\n"
+"PO-Revision-Date: 2026-12-14 17:18+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-amber/ca_es/>\n"
 "Language: ca_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.14\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "No bloatware, just your media with an easy to navigate interface"
@@ -83,7 +83,7 @@ msgstr "Emès Recentment"
 
 msgctxt "#31014"
 msgid "On Deck"
-msgstr ""
+msgstr "Per continuar"
 
 msgctxt "#31015"
 msgid "Sign In"
@@ -167,11 +167,11 @@ msgstr "Amaga la informació meteorològica a la barra de títol"
 
 msgctxt "#31035"
 msgid "Media Flags"
-msgstr ""
+msgstr "Indicadors multimèdia"
 
 msgctxt "#31036"
 msgid "Next tracks"
-msgstr ""
+msgstr "Pistes següents"
 
 msgctxt "#31037"
 msgid "Rated"
@@ -179,32 +179,32 @@ msgstr "Valoració"
 
 msgctxt "#31038"
 msgid "Reset ALL skin settings to default values"
-msgstr ""
+msgstr "Restableix TOTES les opcions de l'aparença als valors predeterminats"
 
 msgctxt "#31039"
 msgid "Hide title bar on sub windows"
-msgstr ""
+msgstr "Oculta la barra de títol a les subfinestres"
 
 msgctxt "#31040"
 msgid "Hide PVR recording status in title bar"
-msgstr ""
+msgstr "Oculta l'estat d'enregistrament del PVR a la barra de títol"
 
 msgctxt "#31041"
 msgid "Repository"
-msgstr ""
+msgstr "Dipòsit"
 
 # empty strings from id 31042 to 31044
 msgctxt "#31045"
 msgid "Show Triple Row Shelf"
-msgstr ""
+msgstr "Mostra el prestatge de tres files"
 
 msgctxt "#31046"
 msgid "Show Double Row Shelf"
-msgstr ""
+msgstr "Mostra el prestatge de dues files"
 
 msgctxt "#31047"
 msgid "Select your Kodi user profile to login and continue"
-msgstr ""
+msgstr "Seleccioneu el vostre perfil d'usuari de Kodi per autenticar-vos i continuar"
 
 msgctxt "#31048"
 msgid "Visualization Presets"
@@ -212,7 +212,7 @@ msgstr "Visualitzacions predefinides"
 
 msgctxt "#31049"
 msgid "Settings Level"
-msgstr ""
+msgstr "Nivell d'opcions"
 
 msgctxt "#31050"
 msgid "Sort: Ascending"
@@ -228,11 +228,11 @@ msgstr "Seccions"
 
 msgctxt "#31053"
 msgid "Media Views"
-msgstr ""
+msgstr "Vistes multimèdia"
 
 msgctxt "#31054"
 msgid "Media sources"
-msgstr ""
+msgstr "Orígens dels mitjans"
 
 # empty strings from id 31055 to 31068
 msgctxt "#31069"
@@ -249,11 +249,11 @@ msgstr "Pel·lícules en curs"
 
 msgctxt "#31072"
 msgid "Unwatched TV shows"
-msgstr ""
+msgstr "Sèries no vistes"
 
 msgctxt "#31073"
 msgid "In progress episodes"
-msgstr ""
+msgstr "Episodis en curs"
 
 msgctxt "#31074"
 msgid "Most played albums"
@@ -265,7 +265,7 @@ msgstr "Àlbums aleatoris"
 
 msgctxt "#31076"
 msgid "Most played songs"
-msgstr ""
+msgstr "Cançons més reproduïdes"
 
 msgctxt "#31077"
 msgid "Random artists"
@@ -277,11 +277,11 @@ msgstr "Vídeos musicals aleatoris"
 
 msgctxt "#31079"
 msgid "Unwatched videos"
-msgstr ""
+msgstr "Vídeos no vistos"
 
 msgctxt "#31080"
 msgid "Recent channels"
-msgstr ""
+msgstr "Canals recents"
 
 msgctxt "#31081"
 msgid "Recent recordings"
@@ -289,55 +289,55 @@ msgstr "Enregistraments recents"
 
 msgctxt "#31082"
 msgid "No content found"
-msgstr ""
+msgstr "No s'ha trobat cap contingut"
 
 msgctxt "#31083"
 msgid "Show double row shelves"
-msgstr ""
+msgstr "Mostra els prestatges de dues files"
 
 msgctxt "#31084"
 msgid "Hide Recently Added"
-msgstr ""
+msgstr "Oculta els afegits recentment"
 
 msgctxt "#31085"
 msgid "Hide Random"
-msgstr ""
+msgstr "Oculta els elements a l'atzar"
 
 msgctxt "#31086"
 msgid "Hide Random Albums"
-msgstr ""
+msgstr "Oculta els àlbums aleatoris"
 
 msgctxt "#31087"
 msgid "Hide Random Artists"
-msgstr ""
+msgstr "Oculta els artistes aleatoris"
 
 msgctxt "#31088"
 msgid "Hide In Progress"
-msgstr ""
+msgstr "Oculta els elements en curs"
 
 msgctxt "#31089"
 msgid "Hide In Progress Episodes"
-msgstr ""
+msgstr "Oculta els episodis en curs"
 
 msgctxt "#31090"
 msgid "Hide Unwatched TV Shows"
-msgstr ""
+msgstr "Oculta les sèries no vistes"
 
 msgctxt "#31091"
 msgid "Hide Most Played Albums"
-msgstr ""
+msgstr "Oculta els àlbums més reproduïts"
 
 msgctxt "#31092"
 msgid "Hide Most Played Songs"
-msgstr ""
+msgstr "Oculta les cançons més reproduïdes"
 
 msgctxt "#31093"
 msgid "Hide Unwatched"
-msgstr ""
+msgstr "Oculta els no vistos"
 
 msgctxt "#31094"
 msgid "Hide Channels"
-msgstr ""
+msgstr "Oculta els canals"
 
 msgctxt "#31095"
 msgid "Hide Recordings"
@@ -345,77 +345,77 @@ msgstr "Oculta els enregistraments"
 
 msgctxt "#31096"
 msgid "Hide Videos"
-msgstr ""
+msgstr "Oculta els vídeos"
 
 msgctxt "#31097"
 msgid "Hide Music"
-msgstr ""
+msgstr "Oculta la música"
 
 msgctxt "#31098"
 msgid "Hide Pictures"
-msgstr ""
+msgstr "Oculta les imatges"
 
 msgctxt "#31099"
 msgid "Hide Programs"
-msgstr ""
+msgstr "Oculta els programes"
 
 msgctxt "#31100"
 msgid "Hide Favourites"
-msgstr ""
+msgstr "Oculta els preferits"
 
 msgctxt "#31101"
 msgid "Hide random episodes"
-msgstr ""
+msgstr "Oculta els episodis a l'atzar"
 
 msgctxt "#31102"
 msgid "Hide now recording widget"
-msgstr ""
+msgstr "Oculta el giny de l'enregistrament en curs"
 
 msgctxt "#31103"
 msgid "Hide next recording widget"
-msgstr ""
+msgstr "Oculta el giny del següent enregistrament"
 
 msgctxt "#31104"
 msgid "Hide hourly"
-msgstr ""
+msgstr "Oculta la predicció per hores"
 
 msgctxt "#31105"
 msgid "Hide forecast"
-msgstr ""
+msgstr "Oculta la predicció"
 
 msgctxt "#31106"
 msgid "Hide in progress TV shows"
-msgstr ""
+msgstr "Oculta les sèries en curs"
 
 msgctxt "#31107"
 msgid "Shelf style"
-msgstr ""
+msgstr "Estil del prestatge"
 
 # empty strings from id 31108 to 31109
 msgctxt "#31110"
 msgid "Edit Background for Media Type"
-msgstr ""
+msgstr "Edita el fons per tipus de contingut"
 
 # empty strings from id 31111 to 31112
 msgctxt "#31113"
 msgid "Single"
-msgstr ""
+msgstr "Únic"
 
 msgctxt "#31114"
 msgid "Multi"
-msgstr ""
+msgstr "Múltiple"
 
 msgctxt "#31115"
 msgid "Menu item disabled"
-msgstr ""
+msgstr "Element del menú inhabilitat"
 
 msgctxt "#31116"
 msgid "Set background image"
-msgstr ""
+msgstr "Estableix la imatge de fons"
 
 msgctxt "#31117"
 msgid "Select Default Font Size"
-msgstr ""
+msgstr "Selecciona la mida de lletra predeterminada"
 
 msgctxt "#31118"
 msgid "Small"
@@ -423,15 +423,15 @@ msgstr "Petita"
 
 msgctxt "#31119"
 msgid "Regular"
-msgstr ""
+msgstr "Normal"
 
 msgctxt "#31120"
 msgid "Large"
-msgstr ""
+msgstr "Gran"
 
 msgctxt "#31121"
 msgid "Apply Changes"
-msgstr ""
+msgstr "Aplica els canvis"
 
 # empty strings from id 31122 to 31128
 msgctxt "#31129"
@@ -440,7 +440,7 @@ msgstr "Mateix director"
 
 msgctxt "#31130"
 msgid "Hourly"
-msgstr ""
+msgstr "Per hores"
 
 msgctxt "#31131"
 msgid "Forecast"
@@ -456,7 +456,7 @@ msgstr "Commuta la transmissió de l'àudio"
 
 msgctxt "#31134"
 msgid "Toggle language"
-msgstr ""
+msgstr "Canvia l'idioma"
 
 msgctxt "#31135"
 msgid "Change mode"
@@ -468,7 +468,7 @@ msgstr "Veure en 2D"
 
 msgctxt "#31137"
 msgid "PVR Info"
-msgstr ""
+msgstr "Informació PVR"
 
 msgctxt "#31138"
 msgid "Player info"
@@ -489,39 +489,39 @@ msgstr "Velocitat de reproducció"
 # empty strings from id 31142 to 31149
 msgctxt "#31150"
 msgid "Disable List view"
-msgstr ""
+msgstr "Inhabilita la vista Llista"
 
 msgctxt "#31151"
 msgid "Disable Panel view"
-msgstr ""
+msgstr "Inhabilita la vista Plafó"
 
 msgctxt "#31152"
 msgid "Disable BigList view"
-msgstr ""
+msgstr "Inhabilita la vista Llista gran"
 
 msgctxt "#31153"
 msgid "Disable Icons view"
-msgstr ""
+msgstr "Inhabilita la vista Icones"
 
 msgctxt "#31154"
 msgid "Disable LowList view"
-msgstr ""
+msgstr "Inhabilita la vista Llista baixa"
 
 msgctxt "#31155"
 msgid "Disable BigPanel view"
-msgstr ""
+msgstr "Inhabilita la vista Plafó gran"
 
 msgctxt "#31156"
 msgid "Disable Fanart view"
-msgstr ""
+msgstr "Inhabilita la vista Fanart"
 
 msgctxt "#31157"
 msgid "Triple"
-msgstr ""
+msgstr "Triple"
 
 msgctxt "#31158"
 msgid "Disable Triple view"
-msgstr ""
+msgstr "Inhabilita la vista Triple"
 
 msgctxt "#31159"
 msgid "Logo"
@@ -529,21 +529,21 @@ msgstr "Logotip"
 
 msgctxt "#31160"
 msgid "Disable Logo view"
-msgstr ""
+msgstr "Inhabilita la vista Logotip"
 
 # empty strings from id 31161 to 31290
 msgctxt "#31291"
 msgid "Add-on manager"
-msgstr ""
+msgstr "Gestor de complements"
 
 # empty string with id 31292
 msgctxt "#31293"
 msgid "Can not be customized"
-msgstr ""
+msgstr "No es pot personalitzar"
 
 msgctxt "#31294"
 msgid "My OSMC"
-msgstr ""
+msgstr "My OSMC"
 
 msgctxt "#31295"
 msgid "OpenELEC Settings"
@@ -559,11 +559,11 @@ msgstr "min"
 
 msgctxt "#31298"
 msgid "Starting in"
-msgstr ""
+msgstr "Comença d'aquí a"
 
 msgctxt "#31299"
 msgid "Stopping in"
-msgstr ""
+msgstr "S'atura d'aquí a"
 
 msgctxt "#31300"
 msgid "CoreELEC Settings"
@@ -624,64 +624,64 @@ msgstr "Habilitat"
 
 msgctxt "#31363"
 msgid "Static"
-msgstr ""
+msgstr "Estàtic"
 
 # empty strings from id 31364 to 31389
 msgctxt "#31390"
 msgid "(1/5) Skin default"
-msgstr ""
+msgstr "(1/5) Predeterminada de l'aparença"
 
 msgctxt "#31391"
 msgid "(2/5) Skin default - no caps"
-msgstr ""
+msgstr "(2/5) Predeterminada de l'aparença - sense majúscules"
 
 msgctxt "#31392"
 msgid "(3/5) Arial based"
-msgstr ""
+msgstr "(3/5) Basada en Arial"
 
 msgctxt "#31393"
 msgid "(4/5) Arial - no caps"
-msgstr ""
+msgstr "(4/5) Arial - sense majúscules"
 
 msgctxt "#31394"
 msgid "(5/5) Trial"
-msgstr ""
+msgstr "(5/5) Prova"
 
 msgctxt "#31395"
 msgid "Delete/Disable Settings Menu Item?"
-msgstr ""
+msgstr "Voleu suprimir/inhabilitar l'element de menú Opcions?"
 
 msgctxt "#31396"
 msgid "Are you sure you want to remove the Settings menu item?[CR]Please ensure that you have an alternative method of accessing Settings before you remove this menu item."
-msgstr ""
+msgstr "Esteu segur que voleu suprimir l'element de menú Opcions?[CR]Assegureu-vos que teniu una altra manera d'accedir a Opcions abans de suprimir aquest element de menú."
 
 msgctxt "#31397"
 msgid "Delete/Disable Search Menu Item?"
-msgstr ""
+msgstr "Voleu suprimir/inhabilitar l'element de menú Cerca?"
 
 msgctxt "#31398"
 msgid "Are you sure you want to remove the Search menu item?[CR]If you want to create it again, either restore the menu item[CR]Or use the custom action start_search for your desired menu item."
-msgstr ""
+msgstr "Esteu segur que voleu suprimir l'element de menú Cerca?[CR]Si el voleu tornar a crear, restaureu l'element de menú[CR]o utilitzeu l'acció personalitzada start_search a l'element de menú que vulgueu."
 
 msgctxt "#31399"
 msgid "Random Movie fanart"
-msgstr ""
+msgstr "Fanart aleatori de pel·lícules"
 
 msgctxt "#31400"
 msgid "Random TV Show fanart"
-msgstr ""
+msgstr "Fanart aleatori de sèries"
 
 msgctxt "#31401"
 msgid "Random Video fanart"
-msgstr ""
+msgstr "Fanart aleatori de vídeos"
 
 msgctxt "#31402"
 msgid "Random Music fanart"
-msgstr ""
+msgstr "Fanart aleatori de música"
 
 msgctxt "#31403"
 msgid "Random fanart"
-msgstr ""
+msgstr "Fanart aleatori"
 
 msgctxt "#31404"
 msgid "Conditional weather"
@@ -689,111 +689,111 @@ msgstr "Temps condicional"
 
 msgctxt "#31405"
 msgid "Movie Library Statistics"
-msgstr ""
+msgstr "Estadístiques de la biblioteca de pel·lícules"
 
 msgctxt "#31406"
 msgid "Tv Show Library Statistics"
-msgstr ""
+msgstr "Estadístiques de la biblioteca de sèries"
 
 msgctxt "#31407"
 msgid "Music Library Statistics"
-msgstr ""
+msgstr "Estadístiques de la biblioteca de música"
 
 msgctxt "#31408"
 msgid "Music Videos Library Statistics"
-msgstr ""
+msgstr "Estadístiques de la biblioteca de vídeos musicals"
 
 msgctxt "#31409"
 msgid "PVR Information"
-msgstr ""
+msgstr "Informació PVR"
 
 msgctxt "#31410"
 msgid "Movie Playlist Statistics"
-msgstr ""
+msgstr "Estadístiques de les llistes de reproducció de pel·lícules"
 
 msgctxt "#31411"
 msgid "TV Show Playlist Statistics"
-msgstr ""
+msgstr "Estadístiques de les llistes de reproducció de sèries"
 
 msgctxt "#31412"
 msgid "Music Video Playlist Statistics"
-msgstr ""
+msgstr "Estadístiques de les llistes de reproducció de vídeos musicals"
 
 msgctxt "#31413"
 msgid "Movie and TV Show Statistics"
-msgstr ""
+msgstr "Estadístiques de pel·lícules i sèries"
 
 msgctxt "#31414"
 msgid "Video and Music Addons"
-msgstr ""
+msgstr "Complements de vídeo i música"
 
 msgctxt "#31415"
 msgid "Memory usage"
-msgstr ""
+msgstr "Ús de la memòria"
 
 msgctxt "#31416"
 msgid "CPU usage"
-msgstr ""
+msgstr "Ús de la CPU"
 
 msgctxt "#31417"
 msgid "Statistics Line"
-msgstr ""
+msgstr "Línia d'estadístiques"
 
 msgctxt "#31418"
 msgid "Episodes Playlist Statistics"
-msgstr ""
+msgstr "Estadístiques de les llistes de reproducció d'episodis"
 
 msgctxt "#31419"
 msgid "Game Sources"
-msgstr ""
+msgstr "Orígens dels jocs"
 
 msgctxt "#31420"
 msgid "Default Shelves"
-msgstr ""
+msgstr "Prestatges predeterminats"
 
 msgctxt "#31421"
 msgid "Additional Shelves"
-msgstr ""
+msgstr "Prestatges addicionals"
 
 msgctxt "#31422"
 msgid "Recently Added Movies"
-msgstr ""
+msgstr "Pel·lícules afegides recentment"
 
 msgctxt "#31423"
 msgid "Recently Played Movies"
-msgstr ""
+msgstr "Pel·lícules reproduïdes recentment"
 
 msgctxt "#31424"
 msgid "Random Movies"
-msgstr ""
+msgstr "Pel·lícules a l'atzar"
 
 msgctxt "#31425"
 msgid "In Progress Movies"
-msgstr ""
+msgstr "Pel·lícules en curs"
 
 msgctxt "#31426"
 msgid "Unwatched Movies"
-msgstr ""
+msgstr "Pel·lícules no vistes"
 
 msgctxt "#31427"
 msgid "Top Rated Movies"
-msgstr ""
+msgstr "Pel·lícules més ben valorades"
 
 msgctxt "#31428"
 msgid "Movie Genres"
-msgstr ""
+msgstr "Gèneres de pel·lícules"
 
 msgctxt "#31429"
 msgid "Movie Sets"
-msgstr ""
+msgstr "Col·leccions de pel·lícules"
 
 msgctxt "#31430"
 msgid "Movie Nodes"
-msgstr ""
+msgstr "Nodes de pel·lícules"
 
 msgctxt "#31431"
 msgid "IMDB Top 250 Movies"
-msgstr ""
+msgstr "Les 250 millors pel·lícules d'IMDB"
 
 msgctxt "#31432"
 msgid "TV Shows"
@@ -801,19 +801,19 @@ msgstr "Sèries"
 
 msgctxt "#31433"
 msgid "Recently Added TV Shows"
-msgstr ""
+msgstr "Sèries afegides recentment"
 
 msgctxt "#31434"
 msgid "Recently Played TV Shows"
-msgstr ""
+msgstr "Sèries reproduïdes recentment"
 
 msgctxt "#31435"
 msgid "Random TV Shows"
-msgstr ""
+msgstr "Sèries a l'atzar"
 
 msgctxt "#31436"
 msgid "In Progress TV Shows"
-msgstr ""
+msgstr "Sèries en curs"
 
 msgctxt "#31437"
 msgid "Unwatched TV Shows"
@@ -821,47 +821,47 @@ msgstr "Programes de TV no vists"
 
 msgctxt "#31438"
 msgid "Top Rated TV Shows"
-msgstr ""
+msgstr "Sèries més ben valorades"
 
 msgctxt "#31439"
 msgid "TV Show Genres"
-msgstr ""
+msgstr "Gèneres de sèries"
 
 msgctxt "#31440"
 msgid "TV Show Nodes"
-msgstr ""
+msgstr "Nodes de sèries"
 
 msgctxt "#31441"
 msgid "Recently Added Episodes"
-msgstr ""
+msgstr "Episodis afegits recentment"
 
 msgctxt "#31442"
 msgid "Recently Played Episodes"
-msgstr ""
+msgstr "Episodis reproduïts recentment"
 
 msgctxt "#31443"
 msgid "Random Episodes"
-msgstr ""
+msgstr "Episodis a l'atzar"
 
 msgctxt "#31444"
 msgid "In Progress Episodes"
-msgstr ""
+msgstr "Episodis en curs"
 
 msgctxt "#31445"
 msgid "Unwatched Episodes"
-msgstr ""
+msgstr "Episodis no vistos"
 
 msgctxt "#31446"
 msgid "Top Rated Episodes"
-msgstr ""
+msgstr "Episodis més ben valorats"
 
 msgctxt "#31447"
 msgid "Recently Added Albums"
-msgstr ""
+msgstr "Àlbums afegits recentment"
 
 msgctxt "#31448"
 msgid "Recently Played Albums"
-msgstr ""
+msgstr "Àlbums reproduïts recentment"
 
 msgctxt "#31449"
 msgid "Random Albums"
@@ -869,15 +869,15 @@ msgstr "Àlbums aleatoris"
 
 msgctxt "#31450"
 msgid "Top 100 Albums"
-msgstr ""
+msgstr "Els 100 millors àlbums"
 
 msgctxt "#31451"
 msgid "Random Artists"
-msgstr ""
+msgstr "Artistes aleatoris"
 
 msgctxt "#31452"
 msgid "Music Nodes"
-msgstr ""
+msgstr "Nodes de música"
 
 msgctxt "#31453"
 msgid "PVR"
@@ -885,95 +885,95 @@ msgstr "PVR"
 
 msgctxt "#31454"
 msgid "Last Played TV Channels"
-msgstr ""
+msgstr "Últims canals de TV reproduïts"
 
 msgctxt "#31455"
 msgid "Active TV Recordings"
-msgstr ""
+msgstr "Enregistraments de TV actius"
 
 msgctxt "#31456"
 msgid "Grouped Active TV Recordings"
-msgstr ""
+msgstr "Enregistraments de TV actius agrupats"
 
 msgctxt "#31457"
 msgid "Grouped Deleted TV Recordings"
-msgstr ""
+msgstr "Enregistraments de TV eliminats agrupats"
 
 msgctxt "#31458"
 msgid "Video Sources"
-msgstr ""
+msgstr "Orígens dels vídeos"
 
 msgctxt "#31459"
 msgid "Music Sources"
-msgstr ""
+msgstr "Orígens de la música"
 
 msgctxt "#31460"
 msgid "Picture Sources"
-msgstr ""
+msgstr "Orígens de les imatges"
 
 msgctxt "#31461"
 msgid "Last Played Radio Channels"
-msgstr ""
+msgstr "Últimes emissores de ràdio reproduïdes"
 
 msgctxt "#31462"
 msgid "Active Radio Recordings"
-msgstr ""
+msgstr "Enregistraments de ràdio actius"
 
 msgctxt "#31463"
 msgid "Grouped Active Radio Recordings"
-msgstr ""
+msgstr "Enregistraments de ràdio actius agrupats"
 
 msgctxt "#31464"
 msgid "Grouped Deleted Radio Recordings"
-msgstr ""
+msgstr "Enregistraments de ràdio eliminats agrupats"
 
 msgctxt "#31465"
 msgid "Most Played Albums"
-msgstr ""
+msgstr "Àlbums més reproduïts"
 
 msgctxt "#31466"
 msgid "Recently Added Artists"
-msgstr ""
+msgstr "Artistes afegits recentment"
 
 msgctxt "#31467"
 msgid "Recently Added Songs"
-msgstr ""
+msgstr "Cançons afegides recentment"
 
 msgctxt "#31468"
 msgid "Recently Released Songs"
-msgstr ""
+msgstr "Cançons publicades recentment"
 
 msgctxt "#31469"
 msgid "Most Played Songs"
-msgstr ""
+msgstr "Cançons més reproduïdes"
 
 msgctxt "#31470"
 msgid "Random Songs"
-msgstr ""
+msgstr "Cançons aleatòries"
 
 msgctxt "#31471"
 msgid "Recently Added Music Videos"
-msgstr ""
+msgstr "Vídeos musicals afegits recentment"
 
 msgctxt "#31472"
 msgid "In-Progress Music Videos"
-msgstr ""
+msgstr "Vídeos musicals en curs"
 
 msgctxt "#31473"
 msgid "Random Music Videos"
-msgstr ""
+msgstr "Vídeos musicals aleatoris"
 
 msgctxt "#31474"
 msgid "Unwatched Music Videos"
-msgstr ""
+msgstr "Vídeos musicals no vistos"
 
 msgctxt "#31475"
 msgid "Daily Weather Forecast"
-msgstr ""
+msgstr "Predicció diària del temps"
 
 msgctxt "#31476"
 msgid "Hourly Weather Forecast"
-msgstr ""
+msgstr "Predicció del temps per hores"
 
 msgctxt "#31477"
 msgid "Memory Used"
@@ -993,51 +993,51 @@ msgstr "Ordena per"
 
 msgctxt "#31481"
 msgid "Sort Order"
-msgstr ""
+msgstr "Ordre"
 
 msgctxt "#31482"
 msgid "Shelf Limit"
-msgstr ""
+msgstr "Límit del prestatge"
 
 msgctxt "#31483"
 msgid "Hide Shelves when not Focused"
-msgstr ""
+msgstr "Oculta els prestatges quan no estan seleccionats"
 
 msgctxt "#31484"
 msgid "Disable Shelves Fanart"
-msgstr ""
+msgstr "Inhabilita el fanart dels prestatges"
 
 msgctxt "#31485"
 msgid "Enable PVR TV Recording Shelf"
-msgstr ""
+msgstr "Habilita el prestatge d'enregistraments de TV del PVR"
 
 msgctxt "#31486"
 msgid "Enable PVR Radio Recording Shelf"
-msgstr ""
+msgstr "Habilita el prestatge d'enregistraments de ràdio del PVR"
 
 msgctxt "#31487"
 msgid "Favourite Addons"
-msgstr ""
+msgstr "Complements preferits"
 
 msgctxt "#31488"
 msgid "Next Aired Episodes"
-msgstr ""
+msgstr "Propers episodis per emetre"
 
 msgctxt "#31489"
 msgid "Next Episodes"
-msgstr ""
+msgstr "Episodis següents"
 
 msgctxt "#31490"
 msgid "Episodes Airing Today"
-msgstr ""
+msgstr "Episodis que s'emeten avui"
 
 msgctxt "#31491"
 msgid "Shelf"
-msgstr ""
+msgstr "Prestatge"
 
 msgctxt "#31492"
 msgid "Recommended Episodes"
-msgstr ""
+msgstr "Episodis recomanats"
 
 msgctxt "#31493"
 msgid "Unwatched TV Shows"
@@ -1045,23 +1045,23 @@ msgstr "Programes de TV no vists"
 
 msgctxt "#31494"
 msgid "Recently Released Albums"
-msgstr ""
+msgstr "Àlbums publicats recentment"
 
 msgctxt "#31495"
 msgid "Embuary Helper Shelves"
-msgstr ""
+msgstr "Prestatges d'Embuary Helper"
 
 msgctxt "#31496"
 msgid "Similar Movies based on Watched"
-msgstr ""
+msgstr "Pel·lícules semblants a les vistes"
 
 msgctxt "#31497"
 msgid "Movie Suggestions by Genre:"
-msgstr ""
+msgstr "Suggeriments de pel·lícules per gènere:"
 
 msgctxt "#31498"
 msgid "Themoviedb Helper Shelves"
-msgstr ""
+msgstr "Prestatges de Themoviedb Helper"
 
 msgctxt "#31499"
 msgid "All TV Shows"
@@ -1097,7 +1097,7 @@ msgstr "Grups[CR]disponibles"
 
 msgctxt "#31507"
 msgid "Opens"
-msgstr ""
+msgstr "Estrena"
 
 # empty string with id 31508
 msgctxt "#31509"
@@ -1110,396 +1110,396 @@ msgstr "Temporitzador establert"
 
 msgctxt "#31511"
 msgid "Reminder Set"
-msgstr ""
+msgstr "Recordatori establert"
 
 # empty strings from id 31512 to 31513
 msgctxt "#31514"
 msgid "Episodes use poster"
-msgstr ""
+msgstr "Els episodis utilitzen cartell"
 
 msgctxt "#31515"
 msgid "Recently Updated TV Shows"
-msgstr ""
+msgstr "Sèries actualitzades recentment"
 
 msgctxt "#31516"
 msgid "Similar TV Shows based on Watched"
-msgstr ""
+msgstr "Sèries semblants a les vistes"
 
 msgctxt "#31517"
 msgid "TV Shows Suggestions by Genre:"
-msgstr ""
+msgstr "Suggeriments de sèries per gènere:"
 
 msgctxt "#31518"
 msgid "Popular Movies"
-msgstr ""
+msgstr "Pel·lícules populars"
 
 msgctxt "#31519"
 msgid "TMDb Top Rated Movies"
-msgstr ""
+msgstr "Pel·lícules més ben valorades a TMDb"
 
 msgctxt "#31520"
 msgid "Upcoming Movies"
-msgstr ""
+msgstr "Properes pel·lícules"
 
 msgctxt "#31521"
 msgid "In-Theater Movies"
-msgstr ""
+msgstr "Pel·lícules en cartellera"
 
 msgctxt "#31522"
 msgid "Popular TV Shows"
-msgstr ""
+msgstr "Sèries populars"
 
 msgctxt "#31523"
 msgid "TMDb Top Rated TV Shows"
-msgstr ""
+msgstr "Sèries més ben valorades a TMDb"
 
 msgctxt "#31524"
 msgid "Airing Today TV Shows"
-msgstr ""
+msgstr "Sèries que s'emeten avui"
 
 msgctxt "#31525"
 msgid "Currently Airing TV Shows"
-msgstr ""
+msgstr "Sèries en emissió"
 
 msgctxt "#31526"
 msgid "Next Up Episodes"
-msgstr ""
+msgstr "Episodis següents"
 
 msgctxt "#31527"
 msgid "Reboot to Android"
-msgstr ""
+msgstr "Reinicia en Android"
 
 msgctxt "#31528"
 msgid "Power Menu"
-msgstr ""
+msgstr "Menú d'energia"
 
 msgctxt "#31529"
 msgid "Popular People"
-msgstr ""
+msgstr "Persones populars"
 
 msgctxt "#31530"
 msgid "Trending Today"
-msgstr ""
+msgstr "Tendències d'avui"
 
 msgctxt "#31531"
 msgid "Trending this Week"
-msgstr ""
+msgstr "Tendències d'aquesta setmana"
 
 msgctxt "#31532"
 msgid "Highest Revenue"
-msgstr ""
+msgstr "Més taquilleres"
 
 msgctxt "#31533"
 msgid "Most Voted"
-msgstr ""
+msgstr "Més votats"
 
 msgctxt "#31534"
 msgid "People"
-msgstr ""
+msgstr "Persones"
 
 msgctxt "#31535"
 msgid "People Trending Today"
-msgstr ""
+msgstr "Persones en tendència avui"
 
 msgctxt "#31536"
 msgid "People Trending this Week"
-msgstr ""
+msgstr "Persones en tendència aquesta setmana"
 
 msgctxt "#31537"
 msgid "Trakt"
-msgstr ""
+msgstr "Trakt"
 
 msgctxt "#31538"
 msgid "Trakt - Watchlist"
-msgstr ""
+msgstr "Trakt - Llista de seguiment"
 
 msgctxt "#31539"
 msgid "Trakt - History"
-msgstr ""
+msgstr "Trakt - Historial"
 
 msgctxt "#31540"
 msgid "Trakt - Most Watched"
-msgstr ""
+msgstr "Trakt - Més vistos"
 
 msgctxt "#31541"
 msgid "Trakt - In-Progress"
-msgstr ""
+msgstr "Trakt - En curs"
 
 msgctxt "#31542"
 msgid "Trakt - Recommended"
-msgstr ""
+msgstr "Trakt - Recomanats"
 
 msgctxt "#31543"
 msgid "Trakt - Trending"
-msgstr ""
+msgstr "Trakt - Tendències"
 
 msgctxt "#31544"
 msgid "Trakt - Popular"
-msgstr ""
+msgstr "Trakt - Populars"
 
 msgctxt "#31545"
 msgid "Trakt - Most Played"
-msgstr ""
+msgstr "Trakt - Més reproduïts"
 
 msgctxt "#31546"
 msgid "Trakt - Anticipated"
-msgstr ""
+msgstr "Trakt - Més esperats"
 
 msgctxt "#31547"
 msgid "Trakt - Top 10 Box Office This Week"
-msgstr ""
+msgstr "Trakt - Top 10 de taquilla d'aquesta setmana"
 
 msgctxt "#31548"
 msgid "Trakt - My Shows Airing This Week"
-msgstr ""
+msgstr "Trakt - Les meves sèries que s'emeten aquesta setmana"
 
 msgctxt "#31549"
 msgid "Trakt - Trending Lists"
-msgstr ""
+msgstr "Trakt - Llistes en tendència"
 
 msgctxt "#31550"
 msgid "Trakt - Popular Lists"
-msgstr ""
+msgstr "Trakt - Llistes populars"
 
 msgctxt "#31551"
 msgid "Trakt - Liked Lists"
-msgstr ""
+msgstr "Trakt - Llistes que m'agraden"
 
 msgctxt "#31552"
 msgid "Trakt - Your Lists"
-msgstr ""
+msgstr "Trakt - Les vostres llistes"
 
 msgctxt "#31553"
 msgid "Embuary Info Shelves"
-msgstr ""
+msgstr "Prestatges d'Embuary Info"
 
 msgctxt "#31554"
 msgid "Embuary Info - Popular Movies"
-msgstr ""
+msgstr "Embuary Info - Pel·lícules populars"
 
 msgctxt "#31555"
 msgid "Embuary Info - Top Rated Movies"
-msgstr ""
+msgstr "Embuary Info - Pel·lícules més ben valorades"
 
 msgctxt "#31556"
 msgid "Embuary Info - Upcoming Movies"
-msgstr ""
+msgstr "Embuary Info - Properes pel·lícules"
 
 msgctxt "#31557"
 msgid "Embuary Info - Now Playing Movies"
-msgstr ""
+msgstr "Embuary Info - Pel·lícules en cartellera"
 
 msgctxt "#31558"
 msgid "Embuary Info - Movies Trending This Week"
-msgstr ""
+msgstr "Embuary Info - Pel·lícules en tendència aquesta setmana"
 
 msgctxt "#31559"
 msgid "Embuary Info - Popular TV Shows"
-msgstr ""
+msgstr "Embuary Info - Sèries populars"
 
 msgctxt "#31560"
 msgid "Embuary Info - Top Rated TV Shows"
-msgstr ""
+msgstr "Embuary Info - Sèries més ben valorades"
 
 msgctxt "#31561"
 msgid "Embuary Info - Airing Today TV Shows"
-msgstr ""
+msgstr "Embuary Info - Sèries que s'emeten avui"
 
 msgctxt "#31562"
 msgid "Embuary Info - Currently Airing TV Shows"
-msgstr ""
+msgstr "Embuary Info - Sèries en emissió"
 
 msgctxt "#31563"
 msgid "Embuary Info - TV Shows Trending This Week"
-msgstr ""
+msgstr "Embuary Info - Sèries en tendència aquesta setmana"
 
 msgctxt "#31564"
 msgid "TMDb Helper - Next Aired: All Items"
-msgstr ""
+msgstr "TMDb Helper - Següent emissió: tots els elements"
 
 msgctxt "#31565"
 msgid "TMDb Helper - Next Aired: Next Week"
-msgstr ""
+msgstr "TMDb Helper - Següent emissió: la setmana que ve"
 
 msgctxt "#31566"
 msgid "TMDb Helper - Next Aired: Today"
-msgstr ""
+msgstr "TMDb Helper - Següent emissió: avui"
 
 msgctxt "#31567"
 msgid "Embuary Info - Next Aired: Next 7 Days"
-msgstr ""
+msgstr "Embuary Info - Següent emissió: els pròxims 7 dies"
 
 msgctxt "#31568"
 msgid "Embuary Info - Next Aired: Today"
-msgstr ""
+msgstr "Embuary Info - Següent emissió: avui"
 
 msgctxt "#31569"
 msgid "Default Amber Background"
-msgstr ""
+msgstr "Fons predeterminat d'Amber"
 
 msgctxt "#31570"
 msgid "Default Addons Background"
-msgstr ""
+msgstr "Fons predeterminat dels complements"
 
 msgctxt "#31571"
 msgid "Default Videos Background"
-msgstr ""
+msgstr "Fons predeterminat dels vídeos"
 
 msgctxt "#31572"
 msgid "Default Movies Background"
-msgstr ""
+msgstr "Fons predeterminat de les pel·lícules"
 
 msgctxt "#31573"
 msgid "Default TV Shows Background"
-msgstr ""
+msgstr "Fons predeterminat de les sèries"
 
 msgctxt "#31574"
 msgid "Default Music Videos Background"
-msgstr ""
+msgstr "Fons predeterminat dels vídeos musicals"
 
 msgctxt "#31575"
 msgid "Default Music Background"
-msgstr ""
+msgstr "Fons predeterminat de la música"
 
 msgctxt "#31576"
 msgid "Default Pictures Background"
-msgstr ""
+msgstr "Fons predeterminat de les imatges"
 
 msgctxt "#31577"
 msgid "Default Weather Background"
-msgstr ""
+msgstr "Fons predeterminat del temps"
 
 msgctxt "#31578"
 msgid "Default Games Background"
-msgstr ""
+msgstr "Fons predeterminat dels jocs"
 
 msgctxt "#31579"
 msgid "Default Favourites Background"
-msgstr ""
+msgstr "Fons predeterminat dels preferits"
 
 msgctxt "#31580"
 msgid "Default Search Background"
-msgstr ""
+msgstr "Fons predeterminat de la cerca"
 
 msgctxt "#31581"
 msgid "Default Power Background"
-msgstr ""
+msgstr "Fons predeterminat del menú d'energia"
 
 msgctxt "#31582"
 msgid "Default PVR Background"
-msgstr ""
+msgstr "Fons predeterminat del PVR"
 
 msgctxt "#31583"
 msgid "Default PVR Radio Background"
-msgstr ""
+msgstr "Fons predeterminat de la ràdio PVR"
 
 msgctxt "#31584"
 msgid "Default Settings Background"
-msgstr ""
+msgstr "Fons predeterminat de les opcions"
 
 msgctxt "#31585"
 msgid "Delete Favourites Menu Item?"
-msgstr ""
+msgstr "Voleu suprimir l'element de menú Preferits?"
 
 msgctxt "#31586"
 msgid "Are you sure you want to remove the Favourites menu item?[CR]If you want to create it again, either restore the menu item[CR]Or use the custom action start_favourites for your desired menu item."
-msgstr ""
+msgstr "Esteu segur que voleu suprimir l'element de menú Preferits?[CR]Si el voleu tornar a crear, restaureu l'element de menú[CR]o utilitzeu l'acció personalitzada start_favourites a l'element de menú que vulgueu."
 
 msgctxt "#31587"
 msgid "Common Shortcut"
-msgstr ""
+msgstr "Drecera comuna"
 
 msgctxt "#31588"
 msgid "Party Mode (Music Videos)"
-msgstr ""
+msgstr "Mode festa (vídeos musicals)"
 
 msgctxt "#31589"
 msgid "Random Music Videos Fanart"
-msgstr ""
+msgstr "Fanart aleatori de vídeos musicals"
 
 msgctxt "#31590"
 msgid "Random Video or Music Node Fanart"
-msgstr ""
+msgstr "Fanart aleatori de nodes de vídeo o música"
 
 msgctxt "#31591"
 msgid "Movie Node Statistics"
-msgstr ""
+msgstr "Estadístiques del node de pel·lícules"
 
 msgctxt "#31592"
 msgid "TV Show Node Statistics"
-msgstr ""
+msgstr "Estadístiques del node de sèries"
 
 msgctxt "#31593"
 msgid "Music Video Node Statistics"
-msgstr ""
+msgstr "Estadístiques del node de vídeos musicals"
 
 msgctxt "#31594"
 msgid "Artist Node Statistics"
-msgstr ""
+msgstr "Estadístiques del node d'artistes"
 
 msgctxt "#31595"
 msgid "Album Node Statistics"
-msgstr ""
+msgstr "Estadístiques del node d'àlbums"
 
 msgctxt "#31596"
 msgid "Song Node Statistics"
-msgstr ""
+msgstr "Estadístiques del node de cançons"
 
 msgctxt "#31597"
 msgid "Random Movie fanart (Kodi)"
-msgstr ""
+msgstr "Fanart aleatori de pel·lícules (Kodi)"
 
 msgctxt "#31598"
 msgid "Random TV Show fanart (Kodi)"
-msgstr ""
+msgstr "Fanart aleatori de sèries (Kodi)"
 
 msgctxt "#31599"
 msgid "Random Video fanart (Kodi)"
-msgstr ""
+msgstr "Fanart aleatori de vídeos (Kodi)"
 
 msgctxt "#31600"
 msgid "Random Music fanart (Kodi)"
-msgstr ""
+msgstr "Fanart aleatori de música (Kodi)"
 
 msgctxt "#31601"
 msgid "Random fanart (Kodi)"
-msgstr ""
+msgstr "Fanart aleatori (Kodi)"
 
 msgctxt "#31602"
 msgid "Default LibreELEC Background"
-msgstr ""
+msgstr "Fons predeterminat de LibreELEC"
 
 msgctxt "#31603"
 msgid "Number of Playlist/Node Fanarts to use as Background"
-msgstr ""
+msgstr "Nombre de fanarts de llistes de reproducció/nodes que s'utilitzen com a fons"
 
 msgctxt "#31604"
 msgid "Playlist/Node Fanart Background Limit"
-msgstr ""
+msgstr "Límit de fons de fanart de llistes de reproducció/nodes"
 
 msgctxt "#31605"
 msgid "Custom Shelf"
-msgstr ""
+msgstr "Prestatge personalitzat"
 
 msgctxt "#31606"
 msgid "Tall List"
-msgstr ""
+msgstr "Llista alta"
 
 msgctxt "#31607"
 msgid "Panel 2"
-msgstr ""
+msgstr "Plafó 2"
 
 msgctxt "#31608"
 msgid "Big Panel 2"
-msgstr ""
+msgstr "Plafó gran 2"
 
 msgctxt "#31609"
 msgid "Shelves Position"
-msgstr ""
+msgstr "Posició dels prestatges"
 
 msgctxt "#31610"
 msgid "Artwork Type"
-msgstr ""
+msgstr "Tipus d'imatge"
 
 msgctxt "#31611"
 msgid "Poster"
@@ -1507,35 +1507,35 @@ msgstr "Cartell"
 
 msgctxt "#31612"
 msgid "Square"
-msgstr ""
+msgstr "Quadrat"
 
 msgctxt "#31613"
 msgid "Standard"
-msgstr ""
+msgstr "Estàndard"
 
 msgctxt "#31614"
 msgid "Low"
-msgstr ""
+msgstr "Baix"
 
 msgctxt "#31615"
 msgid "Label on Shelf Item"
-msgstr ""
+msgstr "Etiqueta a l'element del prestatge"
 
 msgctxt "#31616"
 msgid "Shelf Sort Method"
-msgstr ""
+msgstr "Mètode d'ordenació del prestatge"
 
 msgctxt "#31617"
 msgid "Shelf Sort Direction"
-msgstr ""
+msgstr "Direcció d'ordenació del prestatge"
 
 msgctxt "#31618"
 msgid "Shelf Item Limit"
-msgstr ""
+msgstr "Límit d'elements del prestatge"
 
 msgctxt "#31619"
 msgid "Thumb"
-msgstr ""
+msgstr "Miniatura"
 
 msgctxt "#31620"
 msgid "Landscape"
@@ -1543,63 +1543,63 @@ msgstr "Apaïsat"
 
 msgctxt "#31621"
 msgid "Clear Logo"
-msgstr ""
+msgstr "ClearLogo"
 
 msgctxt "#31622"
 msgid "Clear Art"
-msgstr ""
+msgstr "ClearArt"
 
 msgctxt "#31623"
 msgid "Disc Art"
-msgstr ""
+msgstr "Imatge del disc"
 
 msgctxt "#31624"
 msgid "Character Art"
-msgstr ""
+msgstr "Imatge del personatge"
 
 msgctxt "#31625"
 msgid "TV Show Status"
-msgstr ""
+msgstr "Estat de la sèrie"
 
 msgctxt "#31626"
 msgid "Number of Episodes"
-msgstr ""
+msgstr "Nombre d'episodis"
 
 msgctxt "#31627"
 msgid "Number of Watched Episodes"
-msgstr ""
+msgstr "Nombre d'episodis vistos"
 
 msgctxt "#31628"
 msgid "Enable Label Scrolling"
-msgstr ""
+msgstr "Habilita el desplaçament de les etiquetes"
 
 msgctxt "#31629"
 msgid "Show Text under artwork"
-msgstr ""
+msgstr "Mostra el text sota la imatge"
 
 msgctxt "#31630"
 msgid "Automatic Scroll Time (seconds)"
-msgstr ""
+msgstr "Temps de desplaçament automàtic (segons)"
 
 msgctxt "#31631"
 msgid "Automatic Scroll Time"
-msgstr ""
+msgstr "Temps de desplaçament automàtic"
 
 msgctxt "#31632"
 msgid "Simple List"
-msgstr ""
+msgstr "Llista simple"
 
 msgctxt "#31633"
 msgid "Disable Simple List View"
-msgstr ""
+msgstr "Inhabilita la vista Llista simple"
 
 msgctxt "#31634"
 msgid "High"
-msgstr ""
+msgstr "Alt"
 
 msgctxt "#31635"
 msgid "Customize Bottom Shortcuts"
-msgstr ""
+msgstr "Personalitza les dreceres inferiors"
 
 msgctxt "#31636"
 msgid "Shortcuts"
@@ -1607,75 +1607,75 @@ msgstr "Dreceres de teclat"
 
 msgctxt "#31637"
 msgid "Enable Bottom Shortcuts"
-msgstr ""
+msgstr "Habilita les dreceres inferiors"
 
 msgctxt "#31638"
 msgid "Show Bottom Shortcuts for this Menu Item"
-msgstr ""
+msgstr "Mostra les dreceres inferiors per a aquest element del menú"
 
 msgctxt "#31639"
 msgid "Short Daily Weather"
-msgstr ""
+msgstr "Temps diari breu"
 
 msgctxt "#31640"
 msgid "Short Hourly Weather"
-msgstr ""
+msgstr "Temps breu per hores"
 
 msgctxt "#31641"
 msgid "Surprise Me"
-msgstr ""
+msgstr "Sorprèn-me"
 
 msgctxt "#31642"
 msgid "Surprise Me (Movie)"
-msgstr ""
+msgstr "Sorprèn-me (pel·lícula)"
 
 msgctxt "#31643"
 msgid "Surprise Me (Episode)"
-msgstr ""
+msgstr "Sorprèn-me (episodi)"
 
 msgctxt "#31644"
 msgid "Surprise Me (Music Video)"
-msgstr ""
+msgstr "Sorprèn-me (vídeo musical)"
 
 msgctxt "#31645"
 msgid "Make Default Menu Item"
-msgstr ""
+msgstr "Defineix com a element de menú predeterminat"
 
 msgctxt "#31646"
 msgid "Current Default Menu Item"
-msgstr ""
+msgstr "Element de menú predeterminat actual"
 
 msgctxt "#31647"
 msgid "Enable Choosing Default Menu Item"
-msgstr ""
+msgstr "Habilita la tria de l'element de menú predeterminat"
 
 msgctxt "#31648"
 msgid "Right List"
-msgstr ""
+msgstr "Llista a la dreta"
 
 msgctxt "#31649"
 msgid "Decades"
-msgstr ""
+msgstr "Dècades"
 
 msgctxt "#31650"
 msgid "Show Information Popup"
-msgstr ""
+msgstr "Mostra la finestra emergent d'informació"
 
 msgctxt "#31651"
 msgid "Center shelf items on screen"
-msgstr ""
+msgstr "Centra a la pantalla els elements del prestatge"
 
 msgctxt "#31652"
 msgid "Select Information Popup Delay (in seconds)"
-msgstr ""
+msgstr "Selecciona el retard de la finestra emergent d'informació (en segons)"
 
 msgctxt "#31653"
 msgid "Information Popup Delay"
-msgstr ""
+msgstr "Retard de la finestra emergent d'informació"
 
 msgctxt "#31654"
 msgid "Show Information for Shelves"
-msgstr ""
+msgstr "Mostra la informació dels prestatges"
 
 msgctxt "#31901"
 msgid "36 Hour Forecast"
@@ -1696,74 +1696,74 @@ msgstr "Predicció a 10 dies"
 # empty strings from id 31905 to 31919
 msgctxt "#31920"
 msgid "Disable all Home shelves"
-msgstr ""
+msgstr "Inhabilita tots els prestatges de la pantalla d'inici"
 
 # empty strings from id 31921 to 31935
 msgctxt "#31936"
 msgid "Enable Skin Shortcuts"
-msgstr ""
+msgstr "Habilita Skin Shortcuts"
 
 msgctxt "#31937"
 msgid "Enable Up Next Notifications"
-msgstr ""
+msgstr "Habilita les notificacions d'Up Next"
 
 msgctxt "#31938"
 msgid "Enable Global Search"
-msgstr ""
+msgstr "Habilita la cerca global"
 
 msgctxt "#31939"
 msgid "Customise icons"
-msgstr ""
+msgstr "Personalitza les icones"
 
 msgctxt "#31940"
 msgid "Weather icons"
-msgstr ""
+msgstr "Icones del temps"
 
 msgctxt "#31941"
 msgid "Video Genre icons"
-msgstr ""
+msgstr "Icones de gèneres de vídeo"
 
 msgctxt "#31942"
 msgid "Studio icons"
-msgstr ""
+msgstr "Icones d'estudis"
 
 msgctxt "#31943"
 msgid "Record Label icons"
-msgstr ""
+msgstr "Icones de segells discogràfics"
 
 msgctxt "#31944"
 msgid "Music Genre icons"
-msgstr ""
+msgstr "Icones de gèneres musicals"
 
 msgctxt "#31945"
 msgid "Movie Country icons"
-msgstr ""
+msgstr "Icones de països de pel·lícules"
 
 # empty strings from id 31946 to 31948
 msgctxt "#31949"
 msgid "Show ExtraFanart if available"
-msgstr ""
+msgstr "Mostra l'extrafanart si n'hi ha"
 
 msgctxt "#31950"
 msgid "Hide Music OSD during playback"
-msgstr ""
+msgstr "Oculta l'OSD de música durant la reproducció"
 
 msgctxt "#31951"
 msgid "Use default background for sub windows"
-msgstr ""
+msgstr "Utilitza el fons predeterminat a les subfinestres"
 
 msgctxt "#31952"
 msgid "Show Artist Fanart background with Music Visualisation"
-msgstr ""
+msgstr "Mostra el fanart de l'artista de fons amb la visualització de música"
 
 msgctxt "#31953"
 msgid "Show Fanart background on sub windows"
-msgstr ""
+msgstr "Mostra el fons de fanart a les subfinestres"
 
 #. "S" Season
 msgctxt "#31954"
 msgid "S"
-msgstr ""
+msgstr "S"
 
 msgctxt "#31955"
 msgid "Hide"
@@ -1771,24 +1771,24 @@ msgstr "Amaga"
 
 msgctxt "#31956"
 msgid "Get theme"
-msgstr ""
+msgstr "Obtén el tema"
 
 msgctxt "#31957"
 msgid "Hide Update library button from home submenu"
-msgstr ""
+msgstr "Oculta el botó d'actualitzar la biblioteca del submenú del menú principal"
 
 #. view label
 msgctxt "#31958"
 msgid "Big Panel"
-msgstr ""
+msgstr "Plafó gran"
 
 msgctxt "#31959"
 msgid "Go fullscreen on music playback"
-msgstr ""
+msgstr "Passa a pantalla completa en reproduir música"
 
 msgctxt "#31960"
 msgid "Big List"
-msgstr ""
+msgstr "Llista gran"
 
 msgctxt "#31961"
 msgid "Recently added"
@@ -1797,7 +1797,7 @@ msgstr "Afegit recentment"
 #. view label
 msgctxt "#31962"
 msgid "Low List"
-msgstr ""
+msgstr "Llista baixa"
 
 #. view label
 msgctxt "#31963"
@@ -1806,12 +1806,12 @@ msgstr "Plafó"
 
 msgctxt "#31964"
 msgid "Configure shelf items"
-msgstr ""
+msgstr "Configura els elements del prestatge"
 
 #. view label
 msgctxt "#31965"
 msgid "Banner List"
-msgstr ""
+msgstr "Llista de bàners"
 
 msgctxt "#31966"
 msgid "Recommended"
@@ -1819,32 +1819,32 @@ msgstr "Recomanat"
 
 msgctxt "#31967"
 msgid "Enable Home shelf"
-msgstr ""
+msgstr "Habilita el prestatge de la pantalla d'inici"
 
 msgctxt "#31968"
 msgid "Show info"
-msgstr ""
+msgstr "Mostra la informació"
 
 msgctxt "#31969"
 msgid "Use Artist Slideshow Addon Fanart with Music Visualisation"
-msgstr ""
+msgstr "Utilitza el fanart del complement Artist Slideshow amb la visualització de música"
 
 msgctxt "#31970"
 msgid "Push down for Gallery"
-msgstr ""
+msgstr "Premeu avall per anar a la galeria"
 
 msgctxt "#31971"
 msgid "Show Fanart background on Home window"
-msgstr ""
+msgstr "Mostra el fons de fanart a la pantalla d'inici"
 
 msgctxt "#31972"
 msgid "Hide in progress marks"
-msgstr ""
+msgstr "Oculta les marques d'en curs"
 
 #. "E" Episode
 msgctxt "#31973"
 msgid "E"
-msgstr ""
+msgstr "E"
 
 msgctxt "#31974"
 msgid "Home menu"
@@ -1852,109 +1852,109 @@ msgstr "Menú d'inici"
 
 msgctxt "#31975"
 msgid "Channels"
-msgstr ""
+msgstr "Canals"
 
 msgctxt "#31976"
 msgid "Home shelf"
-msgstr ""
+msgstr "Prestatge de la pantalla d'inici"
 
 msgctxt "#31977"
 msgid "Fast start"
-msgstr ""
+msgstr "Inici ràpid"
 
 msgctxt "#31978"
 msgid "Show library info on Home"
-msgstr ""
+msgstr "Mostra la informació de la biblioteca a la pantalla d'inici"
 
 msgctxt "#31979"
 msgid "Loading..."
-msgstr ""
+msgstr "S'està carregant..."
 
 msgctxt "#31980"
 msgid "Hide unwatched marks"
-msgstr ""
+msgstr "Oculta les marques de no vist"
 
 msgctxt "#31981"
 msgid "Hide watched marks"
-msgstr ""
+msgstr "Oculta les marques de vist"
 
 msgctxt "#31982"
 msgid "Shelf items populate more slowly on some systems. By default, skin waits for them to be ready and presents Home screen afterwards.[CR][CR]This option skips this step and presents Home page immediately. Shelf items will appear with a delay, depending on a speed of your system."
-msgstr ""
+msgstr "Els elements dels prestatges es carreguen més lentament en alguns sistemes. Per defecte, l'aparença espera que estiguin a punt i després mostra la pantalla d'inici.[CR][CR]Aquesta opció se salta aquest pas i mostra la pantalla d'inici immediatament. Els elements dels prestatges apareixeran amb retard, segons la velocitat del sistema."
 
 msgctxt "#31983"
 msgid "Choose from menu"
-msgstr ""
+msgstr "Tria del menú"
 
 msgctxt "#31984"
 msgid "Skip to"
-msgstr ""
+msgstr "Salta a"
 
 msgctxt "#31985"
 msgid "Advanced"
-msgstr ""
+msgstr "Avançat"
 
 msgctxt "#31986"
 msgid "Use default background for Home window"
-msgstr ""
+msgstr "Utilitza el fons predeterminat a la pantalla d'inici"
 
 msgctxt "#31987"
 msgid "Random"
-msgstr ""
+msgstr "Aleatori"
 
 msgctxt "#31988"
 msgid "Menu"
-msgstr ""
+msgstr "Menú"
 
 msgctxt "#31989"
 msgid "Quit button function"
-msgstr ""
+msgstr "Funció del botó de sortida"
 
 # empty string with id 31990
 msgctxt "#31991"
 msgid "Show video player/music visualization in background"
-msgstr ""
+msgstr "Mostra el reproductor de vídeo o la visualització de música al fons"
 
 msgctxt "#31992"
 msgid "Banner (wide) thumbs"
-msgstr ""
+msgstr "Miniatures de bàner (amples)"
 
 msgctxt "#31993"
 msgid "Not used - click to customize"
-msgstr ""
+msgstr "No utilitzat - feu clic per personalitzar"
 
 msgctxt "#31994"
 msgid "Use vertical main menu"
-msgstr ""
+msgstr "Utilitza el menú principal vertical"
 
 msgctxt "#31995"
 msgid "Home layout"
-msgstr ""
+msgstr "Disposició de la pantalla d'inici"
 
 msgctxt "#31996"
 msgid "Holiday snowfall theme"
-msgstr ""
+msgstr "Tema nevat de festes"
 
 msgctxt "#31997"
 msgid "Hide channel logos in PVR List/Timeline"
-msgstr ""
+msgstr "Oculta els logotips dels canals a la llista/línia de temps del PVR"
 
 msgctxt "#31998"
 msgid "Show lock/master mode status in title bar"
-msgstr ""
+msgstr "Mostra l'estat del bloqueig/mode mestre a la barra de títol"
 
 msgctxt "#31999"
 msgid "BigList"
-msgstr ""
+msgstr "Llista gran"
 
 msgctxt "#32000"
 msgid "Hide icons"
-msgstr ""
+msgstr "Oculta les icones"
 
 # empty string with id 32001
 msgctxt "#32002"
 msgid "Hide Games"
-msgstr ""
+msgstr "Oculta els jocs"
 
 msgctxt "#32003"
 msgid "Game Settings"
@@ -1962,23 +1962,23 @@ msgstr "Configuració del joc"
 
 msgctxt "#32004"
 msgid "Toggle Subtitle"
-msgstr ""
+msgstr "Canvia el subtítol"
 
 msgctxt "#32005"
 msgid "AB: Select Artwork"
-msgstr ""
+msgstr "AB: Selecciona les imatges"
 
 msgctxt "#32006"
 msgid "AB: All Artwork"
-msgstr ""
+msgstr "AB: Totes les imatges"
 
 msgctxt "#32007"
 msgid "Special Features"
-msgstr ""
+msgstr "Extres"
 
 msgctxt "#32008"
 msgid "Enable Special Features"
-msgstr ""
+msgstr "Habilita els extres"
 
 msgctxt "#32009"
 msgid "Next Episode"
@@ -1986,7 +1986,7 @@ msgstr "Episodi Següent"
 
 msgctxt "#32010"
 msgid "Latest Episode"
-msgstr ""
+msgstr "Últim episodi"
 
 msgctxt "#32011"
 msgid "Airs"
@@ -1995,103 +1995,103 @@ msgstr "Emetrà"
 # empty string with id 32012
 msgctxt "#32013"
 msgid "Next Airing Episodes"
-msgstr ""
+msgstr "Propers episodis per emetre"
 
 msgctxt "#32014"
 msgid "Search Results for: "
-msgstr ""
+msgstr "Resultats de la cerca de: "
 
 msgctxt "#32015"
 msgid "Show Only Local Info "
-msgstr ""
+msgstr "Mostra només la informació local "
 
 msgctxt "#32016"
 msgid "Extended Info"
-msgstr ""
+msgstr "Info estesa"
 
 msgctxt "#32017"
 msgid "Search in Local Library"
-msgstr ""
+msgstr "Cerca a la biblioteca local"
 
 msgctxt "#32018"
 msgid "Search online in TMDb"
-msgstr ""
+msgstr "Cerca en línia a TMDb"
 
 msgctxt "#32020"
 msgid "Hide Second Label in List Views"
-msgstr ""
+msgstr "Oculta la segona etiqueta a les vistes de llista"
 
 msgctxt "#32021"
 msgid "Added:"
-msgstr ""
+msgstr "Afegit:"
 
 msgctxt "#32022"
 msgid "Plays:"
-msgstr ""
+msgstr "Reproduccions:"
 
 msgctxt "#32023"
 msgid "Last Played:"
-msgstr ""
+msgstr "Última reproducció:"
 
 msgctxt "#32024"
 msgid "New Search"
-msgstr ""
+msgstr "Nova cerca"
 
 msgctxt "#32025"
 msgid "Movies Starring"
-msgstr ""
+msgstr "Pel·lícules protagonitzades per"
 
 msgctxt "#32026"
 msgid "Movies Directed by"
-msgstr ""
+msgstr "Pel·lícules dirigides per"
 
 msgctxt "#32027"
 msgid "TV Shows Starring"
-msgstr ""
+msgstr "Sèries protagonitzades per"
 
 msgctxt "#32028"
 msgid "TV Shows Directed by"
-msgstr ""
+msgstr "Sèries dirigides per"
 
 msgctxt "#32029"
 msgid "Movies with Genre"
-msgstr ""
+msgstr "Pel·lícules del gènere"
 
 msgctxt "#32030"
 msgid "TV Shows with Genre"
-msgstr ""
+msgstr "Sèries del gènere"
 
 msgctxt "#32031"
 msgid "Movies from Studio"
-msgstr ""
+msgstr "Pel·lícules de l'estudi"
 
 msgctxt "#32032"
 msgid "TV Shows from Studio"
-msgstr ""
+msgstr "Sèries de l'estudi"
 
 msgctxt "#32033"
 msgid "Movies from Year"
-msgstr ""
+msgstr "Pel·lícules de l'any"
 
 msgctxt "#32034"
 msgid "TV Shows from Year"
-msgstr ""
+msgstr "Sèries de l'any"
 
 msgctxt "#32035"
 msgid "Movies from Country"
-msgstr ""
+msgstr "Pel·lícules del país"
 
 msgctxt "#32036"
 msgid "Music Videos by Artist"
-msgstr ""
+msgstr "Vídeos musicals de l'artista"
 
 msgctxt "#32037"
 msgid "YouTube videos about"
-msgstr ""
+msgstr "Vídeos de YouTube sobre"
 
 msgctxt "#32038"
 msgid "Enable Touch/Mouse Buttons"
-msgstr ""
+msgstr "Habilita els botons tàctils/del ratolí"
 
 msgctxt "#32039"
 msgid "Timeshift"
@@ -2104,111 +2104,111 @@ msgstr "Activa el mode quiosc"
 # empty string with id 32041
 msgctxt "#32042"
 msgid "Next Episodes"
-msgstr ""
+msgstr "Episodis següents"
 
 msgctxt "#32043"
 msgid "Customize Home Menu and Shelves"
-msgstr ""
+msgstr "Personalitza el menú principal i els prestatges"
 
 msgctxt "#32044"
 msgid "Submenu"
-msgstr ""
+msgstr "Submenú"
 
 msgctxt "#32045"
 msgid "Shelves"
-msgstr ""
+msgstr "Prestatges"
 
 msgctxt "#32046"
 msgid "Weather fanart"
-msgstr ""
+msgstr "Fanart del temps"
 
 msgctxt "#32047"
 msgid "Seconds"
-msgstr ""
+msgstr "Segons"
 
 msgctxt "#32048"
 msgid "Show background name in Home window"
-msgstr ""
+msgstr "Mostra el nom del fons a la pantalla d'inici"
 
 msgctxt "#32049"
 msgid "Home window Background Rotation Delay"
-msgstr ""
+msgstr "Interval de rotació del fons de la pantalla d'inici"
 
 msgctxt "#32050"
 msgid "IPTV Recorder"
-msgstr ""
+msgstr "IPTV Recorder"
 
 msgctxt "#32051"
 msgid "IPTV Recorder Recordings"
-msgstr ""
+msgstr "Enregistraments d'IPTV Recorder"
 
 msgctxt "#32052"
 msgid "Show Video Info on Pause"
-msgstr ""
+msgstr "Mostra la informació del vídeo en fer pausa"
 
 msgctxt "#32053"
 msgid "Show Two Shelves Together"
-msgstr ""
+msgstr "Mostra dos prestatges junts"
 
 msgctxt "#32054"
 msgid "Use Larger Font"
-msgstr ""
+msgstr "Utilitza una lletra més gran"
 
 msgctxt "#32055"
 msgid "Use Wraparound Navigation"
-msgstr ""
+msgstr "Utilitza la navegació circular"
 
 msgctxt "#32056"
 msgid "Show more items on List Views"
-msgstr ""
+msgstr "Mostra més elements a les vistes de llista"
 
 msgctxt "#32057"
 msgid "Show Season/Episode Numbers"
-msgstr ""
+msgstr "Mostra els números de temporada/episodi"
 
 msgctxt "#32058"
 msgid "Show Episode Thumb"
-msgstr ""
+msgstr "Mostra la miniatura de l'episodi"
 
 msgctxt "#32059"
 msgid "Disable Tall List View"
-msgstr ""
+msgstr "Inhabilita la vista Llista alta"
 
 msgctxt "#32060"
 msgid "Tall List"
-msgstr ""
+msgstr "Llista alta"
 
 msgctxt "#32061"
 msgid "Set Default Background"
-msgstr ""
+msgstr "Estableix el fons predeterminat"
 
 msgctxt "#32062"
 msgid "Set Favourite Addons for Shelf"
-msgstr ""
+msgstr "Estableix els complements preferits del prestatge"
 
 msgctxt "#32063"
 msgid "Select Favourite Addons"
-msgstr ""
+msgstr "Selecciona els complements preferits"
 
 msgctxt "#32064"
 msgid "Backup/Restore"
-msgstr ""
+msgstr "Còpia de seguretat/Restauració"
 
 msgctxt "#32065"
 msgid "Backup"
-msgstr ""
+msgstr "Còpia de seguretat"
 
 msgctxt "#32066"
 msgid "Restore"
-msgstr ""
+msgstr "Restaura"
 
 msgctxt "#32067"
 msgid "Configure Backup addon"
-msgstr ""
+msgstr "Configura el complement Backup"
 
 msgctxt "#32068"
 msgid "Show Fanart"
-msgstr ""
+msgstr "Mostra el fanart"
 
 msgctxt "#32069"
 msgid "Files"
@@ -2216,59 +2216,59 @@ msgstr "Fitxers"
 
 msgctxt "#32070"
 msgid "Place Background Name in Top Bar"
-msgstr ""
+msgstr "Posa el nom del fons a la barra superior"
 
 msgctxt "#32071"
 msgid "Enable Alphabet Strip"
-msgstr ""
+msgstr "Habilita la barra alfabètica"
 
 msgctxt "#32072"
 msgid "Enable Autocompletion for Virtual Keyboard"
-msgstr ""
+msgstr "Habilita la compleció automàtica del teclat virtual"
 
 msgctxt "#32073"
 msgid "Budget"
-msgstr ""
+msgstr "Pressupost"
 
 msgctxt "#32074"
 msgid "Revenue"
-msgstr ""
+msgstr "Recaptació"
 
 msgctxt "#32075"
 msgid "Awards"
-msgstr ""
+msgstr "Premis"
 
 msgctxt "#32076"
 msgid "Show Watched Items in Recent Shelves"
-msgstr ""
+msgstr "Mostra els elements vistos als prestatges de recents"
 
 msgctxt "#32077"
 msgid "RT Total Critics Reviews"
-msgstr ""
+msgstr "RT: total de ressenyes de la crítica"
 
 msgctxt "#32078"
 msgid "RT Fresh Reviews"
-msgstr ""
+msgstr "RT: ressenyes fresques"
 
 msgctxt "#32079"
 msgid "RT Rotten Reviews"
-msgstr ""
+msgstr "RT: ressenyes podrides"
 
 msgctxt "#32080"
 msgid "RT Critics' Consensus"
-msgstr ""
+msgstr "RT: consens de la crítica"
 
 msgctxt "#32081"
 msgid "RT Total User Reviews"
-msgstr ""
+msgstr "RT: total de ressenyes dels usuaris"
 
 msgctxt "#32082"
 msgid "Birthday"
-msgstr ""
+msgstr "Data de naixement"
 
 msgctxt "#32083"
 msgid "Born"
-msgstr ""
+msgstr "Nascut"
 
 msgctxt "#32084"
 msgid "Age"
@@ -2276,167 +2276,167 @@ msgstr "Edat"
 
 msgctxt "#32085"
 msgid "Died"
-msgstr ""
+msgstr "Mort"
 
 msgctxt "#32086"
 msgid "Also Known As"
-msgstr ""
+msgstr "També conegut com a"
 
 msgctxt "#32087"
 msgid "Cast in Movies"
-msgstr ""
+msgstr "Repartiment en pel·lícules"
 
 msgctxt "#32088"
 msgid "Cast in TV Shows"
-msgstr ""
+msgstr "Repartiment en sèries"
 
 msgctxt "#32089"
 msgid "Crew in Movies"
-msgstr ""
+msgstr "Equip tècnic en pel·lícules"
 
 msgctxt "#32090"
 msgid "Crew in TV Shows"
-msgstr ""
+msgstr "Equip tècnic en sèries"
 
 msgctxt "#32091"
 msgid "Movies in TMDb"
-msgstr ""
+msgstr "Pel·lícules a TMDb"
 
 msgctxt "#32092"
 msgid "TV Shows in TMDb"
-msgstr ""
+msgstr "Sèries a TMDb"
 
 msgctxt "#32093"
 msgid "Movies in Local DB"
-msgstr ""
+msgstr "Pel·lícules a la BD local"
 
 msgctxt "#32094"
 msgid "TV Shows in Local DB"
-msgstr ""
+msgstr "Sèries a la BD local"
 
 msgctxt "#32095"
 msgid "Reboot to Android"
-msgstr ""
+msgstr "Reinicia en Android"
 
 msgctxt "#32096"
 msgid "Episodes Starring"
-msgstr ""
+msgstr "Episodis protagonitzats per"
 
 msgctxt "#32097"
 msgid "Movies in the"
-msgstr ""
+msgstr "Pel·lícules de"
 
 msgctxt "#32098"
 msgid "Also Directed by"
-msgstr ""
+msgstr "També dirigides per"
 
 msgctxt "#32099"
 msgid "Crew"
-msgstr ""
+msgstr "Equip tècnic"
 
 msgctxt "#32100"
 msgid "More from"
-msgstr ""
+msgstr "Més de"
 
 msgctxt "#32101"
 msgid "More in"
-msgstr ""
+msgstr "Més a"
 
 msgctxt "#32102"
 msgid "Similar to"
-msgstr ""
+msgstr "Semblants a"
 
 msgctxt "#32103"
 msgid "Cast Members also appear in"
-msgstr ""
+msgstr "El repartiment també apareix a"
 
 msgctxt "#32104"
 msgid "Select Custom Lists to Display"
-msgstr ""
+msgstr "Selecciona les llistes personalitzades que es mostraran"
 
 msgctxt "#32105"
 msgid "Similar"
-msgstr ""
+msgstr "Semblants"
 
 msgctxt "#32106"
 msgid "Featuring Cast Members"
-msgstr ""
+msgstr "Amb membres del repartiment"
 
 msgctxt "#32107"
 msgid "Video Info"
-msgstr ""
+msgstr "Informació del vídeo"
 
 msgctxt "#32108"
 msgid "Select a Genre"
-msgstr ""
+msgstr "Seleccioneu un gènere"
 
 msgctxt "#32109"
 msgid "Select a Studio"
-msgstr ""
+msgstr "Seleccioneu un estudi"
 
 msgctxt "#32110"
 msgid "Select a Director"
-msgstr ""
+msgstr "Seleccioneu un director"
 
 msgctxt "#32111"
 msgid "Online TMDb Search"
-msgstr ""
+msgstr "Cerca en línia a TMDb"
 
 msgctxt "#32112"
 msgid "Local Search"
-msgstr ""
+msgstr "Cerca local"
 
 msgctxt "#32113"
 msgid "Select a Writer"
-msgstr ""
+msgstr "Seleccioneu un guionista"
 
 msgctxt "#32114"
 msgid "Movies Written by"
-msgstr ""
+msgstr "Pel·lícules escrites per"
 
 msgctxt "#32115"
 msgid "Select a Country"
-msgstr ""
+msgstr "Seleccioneu un país"
 
 msgctxt "#32116"
 msgid "Episodes from Studio"
-msgstr ""
+msgstr "Episodis de l'estudi"
 
 msgctxt "#32117"
 msgid "Episodes with Genre"
-msgstr ""
+msgstr "Episodis del gènere"
 
 msgctxt "#32118"
 msgid "Episodes Written by"
-msgstr ""
+msgstr "Episodis escrits per"
 
 msgctxt "#32119"
 msgid "Episodes Directed by"
-msgstr ""
+msgstr "Episodis dirigits per"
 
 msgctxt "#32120"
 msgid "AB: Download All Artwork"
-msgstr ""
+msgstr "AB: Baixa totes les imatges"
 
 msgctxt "#32121"
 msgid "AB: Select Artwork"
-msgstr ""
+msgstr "AB: Selecciona les imatges"
 
 msgctxt "#32122"
 msgid "Show Artwork Beef items in Context Menu"
-msgstr ""
+msgstr "Mostra les opcions d'Artwork Beef al menú contextual"
 
 msgctxt "#32123"
 msgid "Title Bar Options"
-msgstr ""
+msgstr "Opcions de la barra de títol"
 
 msgctxt "#32124"
 msgid "Show Duration in Hours and Minutes"
-msgstr ""
+msgstr "Mostra la durada en hores i minuts"
 
 msgctxt "#32125"
 msgid "Hour"
-msgstr ""
+msgstr "Hora"
 
 msgctxt "#32126"
 msgid "Minute"
@@ -2444,15 +2444,15 @@ msgstr "Minut"
 
 msgctxt "#32127"
 msgid "Online TMDb Info"
-msgstr ""
+msgstr "Informació en línia de TMDb"
 
 msgctxt "#32128"
 msgid "Embuary Info Settings"
-msgstr ""
+msgstr "Opcions d'Embuary Info"
 
 msgctxt "#32129"
 msgid "Guest Stars"
-msgstr ""
+msgstr "Estrelles convidades"
 
 msgctxt "#32130"
 msgid "Posters"
@@ -2464,15 +2464,15 @@ msgstr "YouTube"
 
 msgctxt "#32132"
 msgid "Search for Trailer"
-msgstr ""
+msgstr "Cerca el tràiler"
 
 msgctxt "#32133"
 msgid "item in database"
-msgstr ""
+msgstr "element a la base de dades"
 
 msgctxt "#32134"
 msgid "Items in Database"
-msgstr ""
+msgstr "Elements a la base de dades"
 
 msgctxt "#32135"
 msgid "Extras"
@@ -2480,15 +2480,15 @@ msgstr "Extres"
 
 msgctxt "#32136"
 msgid "Known for"
-msgstr ""
+msgstr "Conegut per"
 
 msgctxt "#32137"
 msgid "Retail Release"
-msgstr ""
+msgstr "Llançament comercial"
 
 msgctxt "#32138"
 msgid "Region Release"
-msgstr ""
+msgstr "Llançament regional"
 
 msgctxt "#32139"
 msgid "Ended"
@@ -2496,19 +2496,19 @@ msgstr "Finalitzat"
 
 msgctxt "#32140"
 msgid "Rumored"
-msgstr ""
+msgstr "Rumor"
 
 msgctxt "#32141"
 msgid "Planned"
-msgstr ""
+msgstr "Prevista"
 
 msgctxt "#32142"
 msgid "In Production"
-msgstr ""
+msgstr "En producció"
 
 msgctxt "#32143"
 msgid "Post Production"
-msgstr ""
+msgstr "Postproducció"
 
 msgctxt "#32144"
 msgid "Released"
@@ -2516,420 +2516,420 @@ msgstr "Publicat"
 
 msgctxt "#32145"
 msgid "Canceled"
-msgstr ""
+msgstr "Cancel·lada"
 
 msgctxt "#32146"
 msgid "Returning Series"
-msgstr ""
+msgstr "Sèrie en curs"
 
 msgctxt "#32147"
 msgid "Acting"
-msgstr ""
+msgstr "Interpretació"
 
 msgctxt "#32148"
 msgid "Directing"
-msgstr ""
+msgstr "Direcció"
 
 msgctxt "#32149"
 msgid "Writing"
-msgstr ""
+msgstr "Guió"
 
 msgctxt "#32150"
 msgid "Production"
-msgstr ""
+msgstr "Producció"
 
 msgctxt "#32151"
 msgid "Sound"
-msgstr ""
+msgstr "So"
 
 msgctxt "#32152"
 msgid "Creator"
-msgstr ""
+msgstr "Creador"
 
 msgctxt "#32153"
 msgid "Died at Age"
-msgstr ""
+msgstr "Edat de defunció"
 
 msgctxt "#32154"
 msgid "Collection"
-msgstr ""
+msgstr "Col·lecció"
 
 msgctxt "#32155"
 msgid "TMDb Helper Settings"
-msgstr ""
+msgstr "Opcions de TMDb Helper"
 
 msgctxt "#32156"
 msgid "Blur Background"
-msgstr ""
+msgstr "Desenfoca el fons"
 
 # Empty strings from 32157 to 32164
 msgctxt "#32165"
 msgid "Use Poster for Blur"
-msgstr ""
+msgstr "Utilitza el cartell per al desenfocament"
 
 msgctxt "#32166"
 msgid "Customize Power Menu"
-msgstr ""
+msgstr "Personalitza el menú d'energia"
 
 msgctxt "#32167"
 msgid "Edit Library Data"
-msgstr ""
+msgstr "Edita les dades de la biblioteca"
 
 msgctxt "#32168"
 msgid "Select Search Categories"
-msgstr ""
+msgstr "Selecciona les categories de cerca"
 
 msgctxt "#32169"
 msgid "Select Search Categories to Enable"
-msgstr ""
+msgstr "Seleccioneu les categories de cerca que voleu habilitar"
 
 msgctxt "#32170"
 msgid "By Title"
-msgstr ""
+msgstr "Per títol"
 
 msgctxt "#32171"
 msgid "With Genre"
-msgstr ""
+msgstr "Per gènere"
 
 msgctxt "#32172"
 msgid "From Year"
-msgstr ""
+msgstr "Per any"
 
 msgctxt "#32173"
 msgid "From Studio"
-msgstr ""
+msgstr "Per estudi"
 
 msgctxt "#32174"
 msgid "From Country"
-msgstr ""
+msgstr "Per país"
 
 msgctxt "#32175"
 msgid "With Actor"
-msgstr ""
+msgstr "Per actor"
 
 msgctxt "#32176"
 msgid "By Director"
-msgstr ""
+msgstr "Per director"
 
 msgctxt "#32177"
 msgid "By Writer"
-msgstr ""
+msgstr "Per guionista"
 
 msgctxt "#32178"
 msgid "Artists by Name"
-msgstr ""
+msgstr "Artistes per nom"
 
 msgctxt "#32179"
 msgid "Albums by Title"
-msgstr ""
+msgstr "Àlbums per títol"
 
 msgctxt "#32180"
 msgid "Songs by Title"
-msgstr ""
+msgstr "Cançons per títol"
 
 msgctxt "#32181"
 msgid "By Artist"
-msgstr ""
+msgstr "Per artista"
 
 msgctxt "#32182"
 msgid "YouTube by Title"
-msgstr ""
+msgstr "YouTube per títol"
 
 msgctxt "#32183"
 msgid "Known for Character"
-msgstr ""
+msgstr "Conegut pel personatge"
 
 msgctxt "#32184"
 msgid "Known for Department"
-msgstr ""
+msgstr "Conegut pel departament"
 
 msgctxt "#32185"
 msgid "Known for Job"
-msgstr ""
+msgstr "Conegut per la feina"
 
 msgctxt "#32186"
 msgid "Total Items in TMDb"
-msgstr ""
+msgstr "Total d'elements a TMDb"
 
 msgctxt "#32187"
 msgid "Total Movies in TMDb"
-msgstr ""
+msgstr "Total de pel·lícules a TMDb"
 
 msgctxt "#32188"
 msgid "Total TV Shows in TMDb"
-msgstr ""
+msgstr "Total de sèries a TMDb"
 
 msgctxt "#32189"
 msgid "Items in TMDb as Cast"
-msgstr ""
+msgstr "Elements a TMDb com a intèrpret"
 
 msgctxt "#32190"
 msgid "Movies in TMDb as Cast"
-msgstr ""
+msgstr "Pel·lícules a TMDb com a intèrpret"
 
 msgctxt "#32191"
 msgid "TV Shows in TMDb as Cast"
-msgstr ""
+msgstr "Sèries a TMDb com a intèrpret"
 
 msgctxt "#32192"
 msgid "Items in TMDb as Crew"
-msgstr ""
+msgstr "Elements a TMDb com a equip tècnic"
 
 msgctxt "#32193"
 msgid "Movies in TMDb as Crew"
-msgstr ""
+msgstr "Pel·lícules a TMDb com a equip tècnic"
 
 msgctxt "#32194"
 msgid "TV Shows in TMDb as Crew"
-msgstr ""
+msgstr "Sèries a TMDb com a equip tècnic"
 
 msgctxt "#32195"
 msgid "Total Items in Local Database"
-msgstr ""
+msgstr "Total d'elements a la base de dades local"
 
 msgctxt "#32196"
 msgid "Movies in Local Database"
-msgstr ""
+msgstr "Pel·lícules a la base de dades local"
 
 msgctxt "#32197"
 msgid "TV Shows in Local Database"
-msgstr ""
+msgstr "Sèries a la base de dades local"
 
 msgctxt "#32198"
 msgid "Episodes in Local Database"
-msgstr ""
+msgstr "Episodis a la base de dades local"
 
 msgctxt "#32199"
 msgid "Cast: Movies with"
-msgstr ""
+msgstr "Repartiment: pel·lícules amb"
 
 msgctxt "#32200"
 msgid "Cast: TV Shows with"
-msgstr ""
+msgstr "Repartiment: sèries amb"
 
 msgctxt "#32201"
 msgid "Crew: Movies with"
-msgstr ""
+msgstr "Equip tècnic: pel·lícules amb"
 
 msgctxt "#32202"
 msgid "Crew: TV Shows with"
-msgstr ""
+msgstr "Equip tècnic: sèries amb"
 
 msgctxt "#32203"
 msgid "Start at First Menu Item"
-msgstr ""
+msgstr "Comença pel primer element del menú"
 
 msgctxt "#32204"
 msgid "Set Default View"
-msgstr ""
+msgstr "Estableix la vista predeterminada"
 
 msgctxt "#32205"
 msgid "Highlight Color"
-msgstr ""
+msgstr "Color de ressaltat"
 
 msgctxt "#32206"
 msgid "Horizontal Menu Glow Bars Tint"
-msgstr ""
+msgstr "Tonalitat de les barres lluminoses del menú horitzontal"
 
 msgctxt "#32207"
 msgid "Horizontal Menu Main Bar Tint"
-msgstr ""
+msgstr "Tonalitat de la barra principal del menú horitzontal"
 
 msgctxt "#32208"
 msgid "Vertical Menu/Submenu Background Tint"
-msgstr ""
+msgstr "Tonalitat del fons del menú/submenú vertical"
 
 msgctxt "#32209"
 msgid "Top Bar Tint"
-msgstr ""
+msgstr "Tonalitat de la barra superior"
 
 msgctxt "#32210"
 msgid "Current Color Theme"
-msgstr ""
+msgstr "Tema de colors actual"
 
 msgctxt "#32211"
 msgid "Dialogs Background Tint"
-msgstr ""
+msgstr "Tonalitat del fons dels diàlegs"
 
 msgctxt "#32212"
 msgid "Regular Text Color"
-msgstr ""
+msgstr "Color del text normal"
 
 msgctxt "#32213"
 msgid "Focused Text Color"
-msgstr ""
+msgstr "Color del text seleccionat"
 
 msgctxt "#32214"
 msgid "Selected Text Color"
-msgstr ""
+msgstr "Color del text marcat"
 
 msgctxt "#32215"
 msgid "Shelves Background Tint"
-msgstr ""
+msgstr "Tonalitat del fons dels prestatges"
 
 msgctxt "#32216"
 msgid "Use for All Tints"
-msgstr ""
+msgstr "Utilitza-ho per a totes les tonalitats"
 
 msgctxt "#32217"
 msgid "Keep Lists Focus Centered"
-msgstr ""
+msgstr "Mantén centrat l'element seleccionat de les llistes"
 
 msgctxt "#32218"
 msgid "Show Artist Logo In Music Visualization"
-msgstr ""
+msgstr "Mostra el logotip de l'artista a la visualització de música"
 
 msgctxt "#32219"
 msgid "Show Logo In Media Views"
-msgstr ""
+msgstr "Mostra el logotip a les vistes multimèdia"
 
 msgctxt "#32220"
 msgid "Show Logo In Home Window"
-msgstr ""
+msgstr "Mostra el logotip a la pantalla d'inici"
 
 msgctxt "#32221"
 msgid "Media Views Background Tint"
-msgstr ""
+msgstr "Tonalitat del fons de les vistes multimèdia"
 
 msgctxt "#32222"
 msgid "Enable Label Scrolling in List Views"
-msgstr ""
+msgstr "Habilita el desplaçament de les etiquetes a les vistes de llista"
 
 msgctxt "#32223"
 msgid "Audio and Subtitle Info"
-msgstr ""
+msgstr "Informació d'àudio i subtítols"
 
 msgctxt "#32224"
 msgid "Subtitle Button Opens Subtitle Settings in Video OSD"
-msgstr ""
+msgstr "El botó de subtítols obre les opcions de subtítols a l'OSD de vídeo"
 
 msgctxt "#32225"
 msgid "Disable Info Panel in List Views"
-msgstr ""
+msgstr "Inhabilita el plafó d'informació a les vistes de llista"
 
 msgctxt "#32226"
 msgid "TMDb Helper - Next Aired Episodes"
-msgstr ""
+msgstr "TMDb Helper - Propers episodis per emetre"
 
 msgctxt "#32227"
 msgid "Embuary Info - Next Aired Episodes"
-msgstr ""
+msgstr "Embuary Info - Propers episodis per emetre"
 
 msgctxt "#32228"
 msgid "Only Search in Local Library"
-msgstr ""
+msgstr "Cerca només a la biblioteca local"
 
 msgctxt "#32229"
 msgid "Hide Channel Groups"
-msgstr ""
+msgstr "Oculta els grups de canals"
 
 msgctxt "#32230"
 msgid "Select Displayed Ratings and Certification"
-msgstr ""
+msgstr "Selecciona les valoracions i la classificació per edats que es mostren"
 
 msgctxt "#32231"
 msgid "User Rating"
-msgstr ""
+msgstr "Valoració de l'usuari"
 
 msgctxt "#32232"
 msgid "Ratings"
-msgstr ""
+msgstr "Valoracions"
 
 msgctxt "#32235"
 msgid "Certification"
-msgstr ""
+msgstr "Classificació per edats"
 
 msgctxt "#32237"
 msgid "Up Next in"
-msgstr ""
+msgstr "A continuació d'aquí a"
 
 msgctxt "#32238"
 msgid "Continue Watching in"
-msgstr ""
+msgstr "Continua mirant d'aquí a"
 
 msgctxt "#32238"
 msgid "Next Episode in"
-msgstr ""
+msgstr "Episodi següent d'aquí a"
 
 msgctxt "#32239"
 msgid "Hide Collection (Set) Marks"
-msgstr ""
+msgstr "Oculta les marques de col·lecció"
 
 msgctxt "#32240"
 msgid "Disable Info Panel"
-msgstr ""
+msgstr "Inhabilita el plafó d'informació"
 
 msgctxt "#32241"
 msgid "Alternate List Layout"
-msgstr ""
+msgstr "Disposició alternativa de la llista"
 
 msgctxt "#32242"
 msgid "Larger Image"
-msgstr ""
+msgstr "Imatge més gran"
 
 msgctxt "#32243"
 msgid "Alternate List Views Layout"
-msgstr ""
+msgstr "Disposició alternativa de les vistes de llista"
 
 msgctxt "#32244"
 msgid "Albums by"
-msgstr ""
+msgstr "Àlbums de"
 
 msgctxt "#32245"
 msgid "Panel 2"
-msgstr ""
+msgstr "Plafó 2"
 
 msgctxt "#32246"
 msgid "Big Panel 2"
-msgstr ""
+msgstr "Plafó 2 gran"
 
 msgctxt "#32247"
 msgid "Disable Panel 2 view"
-msgstr ""
+msgstr "Inhabilita la vista Plafó 2"
 
 msgctxt "#32248"
 msgid "Disable Big Panel 2 view"
-msgstr ""
+msgstr "Inhabilita la vista Plafó 2 gran"
 
 msgctxt "#32249"
 msgid "Enable Statistics Line"
-msgstr ""
+msgstr "Habilita la línia d'estadístiques"
 
 msgctxt "#32250"
 msgid "Show Statistics line on Shelf"
-msgstr ""
+msgstr "Mostra la línia d'estadístiques al prestatge"
 
 msgctxt "#32251"
 msgid "Show Marks on Top Right"
-msgstr ""
+msgstr "Mostra les marques a dalt a la dreta"
 
 msgctxt "#32252"
 msgid "Hide Unwatched Episodes Marks"
-msgstr ""
+msgstr "Oculta les marques d'episodis no vistos"
 
 msgctxt "#32253"
 msgid "Movies in library"
-msgstr ""
+msgstr "Pel·lícules a la biblioteca"
 
 msgctxt "#32254"
 msgid "IMDb Top 250"
-msgstr ""
+msgstr "250 millors d'IMDb"
 
 msgctxt "#32255"
 msgid "Missing Add-on"
-msgstr ""
+msgstr "Falta un complement"
 
 msgctxt "#32256"
 msgid "TMDb Helper"
-msgstr ""
+msgstr "TMDb Helper"
 
 msgctxt "#32257"
 msgid "To enable this functionality, you need to install a very recent version of the add-on plugin.video.themoviedb.helper.[CR][CR]You can find it at https://github.com/jurialmunkey/plugin.video.themoviedb.helper."
-msgstr ""
+msgstr "Per habilitar aquesta funció, cal que instal·leu una versió molt recent del complement plugin.video.themoviedb.helper.[CR][CR]El trobareu a https://github.com/jurialmunkey/plugin.video.themoviedb.helper."
 
 msgctxt "#32258"
 msgid "Use Embuary Helper for Playlist Backgrounds"
-msgstr ""
+msgstr "Utilitza Embuary Helper per als fons de les llistes de reproducció"
 
 msgctxt "#32259"
 msgid "Backgrounds"
@@ -2937,135 +2937,135 @@ msgstr "Fons"
 
 msgctxt "#32260"
 msgid "Unwatched"
-msgstr ""
+msgstr "No vist"
 
 msgctxt "#32261"
 msgid "Use Embuary Helper for Statistics Line"
-msgstr ""
+msgstr "Utilitza Embuary Helper per a la línia d'estadístiques"
 
 msgctxt "#32262"
 msgid "Use Embuary Helper for Backgrounds"
-msgstr ""
+msgstr "Utilitza Embuary Helper per als fons"
 
 msgctxt "#32263"
 msgid "Movie Collection Count"
-msgstr ""
+msgstr "Nombre de pel·lícules de la col·lecció"
 
 msgctxt "#32264"
 msgid "Show Fanart for Special Content"
-msgstr ""
+msgstr "Mostra el fanart del contingut especial"
 
 msgctxt "#32265"
 msgid "Media Play Count"
-msgstr ""
+msgstr "Nombre de reproduccions"
 
 msgctxt "#32266"
 msgid "Color Options"
-msgstr ""
+msgstr "Opcions de color"
 
 msgctxt "#32267"
 msgid "Go To"
-msgstr ""
+msgstr "Vés a"
 
 msgctxt "#32268"
 msgid "Show Three Shelves Together"
-msgstr ""
+msgstr "Mostra tres prestatges junts"
 
 msgctxt "#32269"
 msgid "Configure Custom Shelf"
-msgstr ""
+msgstr "Configura el prestatge personalitzat"
 
 msgctxt "#32270"
 msgid "Shift Fanart View Focus to the Right"
-msgstr ""
+msgstr "Desplaça a la dreta l'element seleccionat de la vista Fanart"
 
 msgctxt "#32271"
 msgid "Mouse/Touch-Friendly Alphabet Strip"
-msgstr ""
+msgstr "Barra alfabètica adaptada al ratolí i al tàctil"
 
 msgctxt "#32272"
 msgid "Use New Media Views Selector"
-msgstr ""
+msgstr "Utilitza el nou selector de vistes"
 
 msgctxt "#32273"
 msgid "Skin Variables"
-msgstr ""
+msgstr "Skin Variables"
 
 msgctxt "#32274"
 msgid "To enable this functionality, you need to install a very recent version of the add-on script.skinvariables.[CR][CR]You can find it at https://github.com/jurialmunkey/script.skinvariables."
-msgstr ""
+msgstr "Per habilitar aquesta funció, cal que instal·leu una versió molt recent del complement script.skinvariables.[CR][CR]El trobareu a https://github.com/jurialmunkey/script.skinvariables."
 
 msgctxt "#32275"
 msgid "Configure Media Views"
-msgstr ""
+msgstr "Configura les vistes"
 
 msgctxt "#32277"
 msgid "Three Rows with Larger Icons"
-msgstr ""
+msgstr "Tres files amb icones més grans"
 
 msgctxt "#32278"
 msgid "Oscars Won"
-msgstr ""
+msgstr "Oscars guanyats"
 
 msgctxt "#32279"
 msgid "Oscar Nominations"
-msgstr ""
+msgstr "Nominacions als Oscars"
 
 msgctxt "#32280"
 msgid "Golden Globes Won"
-msgstr ""
+msgstr "Globus d'Or guanyats"
 
 msgctxt "#32281"
 msgid "Golden Globe Nominations"
-msgstr ""
+msgstr "Nominacions als Globus d'Or"
 
 msgctxt "#32282"
 msgid "Awards (Oscars/Golden Globes)"
-msgstr ""
+msgstr "Premis (Oscars/Globus d'Or)"
 
 msgctxt "#32283"
 msgid "Video Genre Fanart"
-msgstr ""
+msgstr "Fanart dels gèneres de vídeo"
 
 msgctxt "#32284"
 msgid "Music Genre Fanart"
-msgstr ""
+msgstr "Fanart dels gèneres musicals"
 
 msgctxt "#32285"
 msgid "Custom Path"
-msgstr ""
+msgstr "Camí personalitzat"
 
 msgctxt "#32286"
 msgid "Reset Custom Path"
-msgstr ""
+msgstr "Restableix el camí personalitzat"
 
 msgctxt "#32287"
 msgid "Image Pack"
-msgstr ""
+msgstr "Paquet d'imatges"
 
 msgctxt "#32288"
 msgid "Enable Multiple Images per Genre"
-msgstr ""
+msgstr "Habilita diverses imatges per gènere"
 
 msgctxt "#32289"
 msgid "Match Poster Colors"
-msgstr ""
+msgstr "Adapta els colors al cartell"
 
 msgctxt "#32290"
 msgid "Show Seek Bar at Bottom"
-msgstr ""
+msgstr "Mostra la barra de cerca a la part inferior"
 
 msgctxt "#32291"
 msgid "HDR/SDR and Bit Depth Flags"
-msgstr ""
+msgstr "Indicadors HDR/SDR i de profunditat de bits"
 
 msgctxt "#32292"
 msgid "File Name Instead of Title"
-msgstr ""
+msgstr "Nom del fitxer en lloc del títol"
 
 msgctxt "#32293"
 msgid "Extra Fanart on panel"
-msgstr ""
+msgstr "Fanart addicional al plafó"
 
 msgctxt "#32294"
 msgid "Ends at"
@@ -3073,23 +3073,23 @@ msgstr "Acaba a les"
 
 msgctxt "#32295"
 msgid "Netflix style"
-msgstr ""
+msgstr "Estil Netflix"
 
 msgctxt "#32296"
 msgid "Show Logo"
-msgstr ""
+msgstr "Mostra el logotip"
 
 msgctxt "#32297"
 msgid "Use Landscape"
-msgstr ""
+msgstr "Utilitza la imatge apaïsada"
 
 msgctxt "#32298"
 msgid "Dim Level for Unfocused"
-msgstr ""
+msgstr "Nivell d'atenuació dels elements no seleccionats"
 
 msgctxt "#32299"
 msgid "Select Dim Level"
-msgstr ""
+msgstr "Selecciona el nivell d'atenuació"
 
 msgctxt "#32300"
 msgid "Now Playing"
@@ -3097,31 +3097,31 @@ msgstr "S'està reproduint"
 
 msgctxt "#32301"
 msgid "Hide Title Bar Now Playing"
-msgstr ""
+msgstr "Oculta la barra de títol a «En reproducció»"
 
 msgctxt "#32302"
 msgid "Select Now Playing Video Disc Art Fallback"
-msgstr ""
+msgstr "Selecciona la imatge del disc alternativa per al vídeo en reproducció"
 
 msgctxt "#32303"
 msgid "Select Now Playing Music Disc Art Fallback"
-msgstr ""
+msgstr "Selecciona la imatge del disc alternativa per a la música en reproducció"
 
 msgctxt "#32304"
 msgid "Blu-Ray"
-msgstr ""
+msgstr "Blu-Ray"
 
 msgctxt "#32305"
 msgid "Vinyl"
-msgstr ""
+msgstr "Vinil"
 
 msgctxt "#32306"
 msgid "None"
-msgstr ""
+msgstr "Cap"
 
 msgctxt "#32307"
 msgid "White"
-msgstr ""
+msgstr "Blanc"
 
 msgctxt "#32308"
 msgid "Blue"
@@ -3129,7 +3129,7 @@ msgstr "Blau"
 
 msgctxt "#32309"
 msgid "Golden"
-msgstr ""
+msgstr "Daurat"
 
 msgctxt "#32310"
 msgid "Green"
@@ -3153,235 +3153,235 @@ msgstr "Vermell"
 
 msgctxt "#32315"
 msgid "Select Now Playing Info for Movies/Episodes"
-msgstr ""
+msgstr "Selecciona la informació d'«En reproducció» per a pel·lícules/episodis"
 
 msgctxt "#32316"
 msgid "Select Now Playing Info for other Videos"
-msgstr ""
+msgstr "Selecciona la informació d'«En reproducció» per a altres vídeos"
 
 msgctxt "#32317"
 msgid "Select Now Playing Info for Music"
-msgstr ""
+msgstr "Selecciona la informació d'«En reproducció» per a la música"
 
 msgctxt "#32318"
 msgid "Show Video in the Background"
-msgstr ""
+msgstr "Mostra el vídeo al fons"
 
 msgctxt "#32319"
 msgid "Show Music Visualization in the Background"
-msgstr ""
+msgstr "Mostra la visualització de la música al fons"
 
 msgctxt "#32320"
 msgid "Show Extra Art for Video"
-msgstr ""
+msgstr "Mostra imatges addicionals per al vídeo"
 
 msgctxt "#32321"
 msgid "Show Extra Art for Music"
-msgstr ""
+msgstr "Mostra imatges addicionals per a la música"
 
 msgctxt "#32322"
 msgid "Show Logo"
-msgstr ""
+msgstr "Mostra el logotip"
 
 msgctxt "#32323"
 msgid "Show ClearArt"
-msgstr ""
+msgstr "Mostra el ClearArt"
 
 msgctxt "#32324"
 msgid "Show Disc Art"
-msgstr ""
+msgstr "Mostra la imatge del disc"
 
 msgctxt "#32325"
 msgid "Select Disc Art Fallback for Video"
-msgstr ""
+msgstr "Selecciona la imatge del disc alternativa per al vídeo"
 
 msgctxt "#32326"
 msgid "Select Disc Art Fallback for Music"
-msgstr ""
+msgstr "Selecciona la imatge del disc alternativa per a la música"
 
 msgctxt "#32327"
 msgid "Disable Now Playing"
-msgstr ""
+msgstr "Inhabilita «En reproducció»"
 
 msgctxt "#32328"
 msgid "Internet Stream"
-msgstr ""
+msgstr "Transmissió per Internet"
 
 msgctxt "#32329"
 msgid "Special"
-msgstr ""
+msgstr "Especial"
 
 msgctxt "#32330"
 msgid "Next Tracks"
-msgstr ""
+msgstr "Pistes següents"
 
 msgctxt "#32331"
 msgid "Album Review"
-msgstr ""
+msgstr "Ressenya de l'àlbum"
 
 msgctxt "#32332"
 msgid "Artist Bio"
-msgstr ""
+msgstr "Biografia de l'artista"
 
 msgctxt "#32333"
 msgid "Hide Shelves when Now Playing is Visible"
-msgstr ""
+msgstr "Oculta els prestatges quan «En reproducció» és visible"
 
 msgctxt "#32334"
 msgid "Enlarge Video Preview when Idle"
-msgstr ""
+msgstr "Amplia la previsualització del vídeo en inactivitat"
 
 msgctxt "#32335"
 msgid "Select Extra Art to Show in Applicable Views"
-msgstr ""
+msgstr "Selecciona les imatges addicionals que es mostren a les vistes compatibles"
 
 msgctxt "#32336"
 msgid "Full Screen/OSD"
-msgstr ""
+msgstr "Pantalla completa/OSD"
 
 msgctxt "#32337"
 msgid "Select Interval for Auto Closing Video OSD"
-msgstr ""
+msgstr "Selecciona l'interval per tancar automàticament l'OSD de vídeo"
 
 msgctxt "#32338"
 msgid "Current Color"
-msgstr ""
+msgstr "Color actual"
 
 msgctxt "#32339"
 msgid "Value"
-msgstr ""
+msgstr "Valor"
 
 msgctxt "#32340"
 msgid "Second"
-msgstr ""
+msgstr "Segon"
 
 msgctxt "#32341"
 msgid "Use Mouse-Friendly Method (script.skin.info.service v1.0.8 and higher)"
-msgstr ""
+msgstr "Utilitza el mètode adaptat al ratolí (script.skin.info.service v1.0.8 o superior)"
 
 msgctxt "#32342"
 msgid "Auto Close Video OSD"
-msgstr ""
+msgstr "Tanca automàticament l'OSD de vídeo"
 
 msgctxt "#32343"
 msgid "Default Font Size"
-msgstr ""
+msgstr "Mida de lletra predeterminada"
 
 msgctxt "#32344"
 msgid "Use fanart.jpg if present in folder or parent folder"
-msgstr ""
+msgstr "Utilitza fanart.jpg si és a la carpeta o a la carpeta superior"
 
 msgctxt "#32345"
 msgid "Use Clear Art instead of Logo"
-msgstr ""
+msgstr "Utilitza el ClearArt en lloc del logotip"
 
 msgctxt "#32346"
 msgid "Single Logo"
-msgstr ""
+msgstr "Logotip únic"
 
 msgctxt "#32347"
 msgid "Fade out Unfocused"
-msgstr ""
+msgstr "Esvaeix els elements no seleccionats"
 
 msgctxt "#32348"
 msgid "Show Overlay"
-msgstr ""
+msgstr "Mostra la superposició"
 
 msgctxt "#32349"
 msgid "Show Smaller Favourite Icons"
-msgstr ""
+msgstr "Mostra icones de preferits més petites"
 
 msgctxt "#32350"
 msgid "Show Three Rows"
-msgstr ""
+msgstr "Mostra tres files"
 
 msgctxt "#32351"
 msgid "Show Four Rows"
-msgstr ""
+msgstr "Mostra quatre files"
 
 msgctxt "#32352"
 msgid "Enable Use of TMDb Helper"
-msgstr ""
+msgstr "Habilita l'ús de TMDb Helper"
 
 msgctxt "#32353"
 msgid "Enable Use of Embuary Helper"
-msgstr ""
+msgstr "Habilita l'ús d'Embuary Helper"
 
 msgctxt "#32354"
 msgid "Hide Seek Bar when Paused"
-msgstr ""
+msgstr "Oculta la barra de cerca en pausa"
 
 msgctxt "#32355"
 msgid "Icon Only Menu"
-msgstr ""
+msgstr "Menú només amb icones"
 
 msgctxt "#32356"
 msgid "Show Menu Item Name"
-msgstr ""
+msgstr "Mostra el nom de l'element del menú"
 
 msgctxt "#32357"
 msgid "Enable Video Lyrics"
-msgstr ""
+msgstr "Habilita les lletres als vídeos"
 
 msgctxt "#32358"
 msgid "Play Whole Albums from Shelves"
-msgstr ""
+msgstr "Reprodueix àlbums sencers des dels prestatges"
 
 msgctxt "#32359"
 msgid "Show Item Name in Top Bar"
-msgstr ""
+msgstr "Mostra el nom de l'element a la barra superior"
 
 msgctxt "#32360"
 msgid "Animate backgrounds using Ken Burns effect"
-msgstr ""
+msgstr "Anima els fons amb l'efecte Ken Burns"
 
 msgctxt "#32361"
 msgid "Single Column"
-msgstr ""
+msgstr "Una sola columna"
 
 msgctxt "#32362"
 msgid "Disable Now Playing Fanart"
-msgstr ""
+msgstr "Inhabilita el fanart d'«En reproducció»"
 
 msgctxt "#32363"
 msgid "Show Media Info with Seek Bar"
-msgstr ""
+msgstr "Mostra la informació multimèdia amb la barra de cerca"
 
 msgctxt "#32364"
 msgid "Show Seek Bar when Starting Video Playback"
-msgstr ""
+msgstr "Mostra la barra de cerca en iniciar la reproducció de vídeo"
 
 msgctxt "#32365"
 msgid "Time to Show Seek Bar"
-msgstr ""
+msgstr "Temps de visualització de la barra de cerca"
 
 msgctxt "#32366"
 msgid "Hide Title Bar in Main Window"
-msgstr ""
+msgstr "Oculta la barra de títol a la finestra principal"
 
 msgctxt "#32367"
 msgid "Hide fallback image if no thumb in OSD"
-msgstr ""
+msgstr "Oculta la imatge de reserva a l'OSD si no hi ha miniatura"
 
 msgctxt "#32368"
 msgid "Dim Background and Album Cover when Showing Lyrics"
-msgstr ""
+msgstr "Atenua el fons i la caràtula de l'àlbum en mostrar les lletres"
 
 msgctxt "#32369"
 msgid "Use Alternate Favourites Layout"
-msgstr ""
+msgstr "Utilitza la disposició alternativa dels preferits"
 
 msgctxt "#32370"
 msgid "Align Menu Item Text to the Left"
-msgstr ""
+msgstr "Alinea a l'esquerra el text dels elements del menú"
 
 msgctxt "#32371"
 msgid "Info Button Opens Video Info Dialog"
-msgstr ""
+msgstr "El botó d'informació obre el diàleg d'informació del vídeo"
 
 msgctxt "#32372"
 msgid "Pause Media While Info Dialog is Open"
-msgstr ""
+msgstr "Posa en pausa la reproducció mentre el diàleg d'informació és obert"
 
 msgctxt "#32373"
 msgid "End Time"
@@ -3389,27 +3389,27 @@ msgstr "Hora de finalització"
 
 msgctxt "#32374"
 msgid "Show Dark Background Behind Shortcuts"
-msgstr ""
+msgstr "Mostra un fons fosc darrere les dreceres"
 
 msgctxt "#32375"
 msgid "Use Artist Slideshow for Audio Fanart"
-msgstr ""
+msgstr "Utilitza Artist Slideshow per al fanart d'àudio"
 
 msgctxt "#32376"
 msgid "Disable Lyrics"
-msgstr ""
+msgstr "Inhabilita les lletres"
 
 msgctxt "#32377"
 msgid "Activate Lyrics"
-msgstr ""
+msgstr "Activa les lletres"
 
 msgctxt "#32378"
 msgid "Use Color Flags"
-msgstr ""
+msgstr "Utilitza indicadors de color"
 
 msgctxt "#32379"
 msgid "Show Submenu Only when Focused"
-msgstr ""
+msgstr "Mostra el submenú només quan està seleccionat"
 
 msgctxt "#32380"
 msgid "Movies with Plot containing"
@@ -3429,7 +3429,7 @@ msgstr "Que la trama contingui"
 
 msgctxt "#32384"
 msgid "Show Title in Footer"
-msgstr ""
+msgstr "Mostra el títol al peu"
 
 msgctxt "#32385"
 msgid "Hide Seek Bar when Forwarding or Rewinding"
@@ -3437,23 +3437,23 @@ msgstr "Oculta la barra de cerca al Adelantar o Rebobinar"
 
 msgctxt "#32386"
 msgid "Enable Touchscreen Devices Support"
-msgstr ""
+msgstr "Habilita la compatibilitat amb dispositius tàctils"
 
 msgctxt "#32387"
 msgid "Show Rating Overlay"
-msgstr ""
+msgstr "Mostra la superposició de la valoració"
 
 msgctxt "#32388"
 msgid "Use User Rating for Overlay"
-msgstr ""
+msgstr "Utilitza la valoració de l'usuari per a la superposició"
 
 msgctxt "#32390"
 msgid "Select Items to Show in Views"
-msgstr ""
+msgstr "Selecciona els elements que es mostren a les vistes"
 
 msgctxt "#32391"
 msgid "Items to Show in Views"
-msgstr ""
+msgstr "Elements que es mostren a les vistes"
 
 msgctxt "#32392"
 msgid "Play Random"
@@ -3461,27 +3461,27 @@ msgstr "Reprodueix a l’atzar"
 
 msgctxt "#32393"
 msgid "List Views Options"
-msgstr ""
+msgstr "Opcions de les vistes de llista"
 
 msgctxt "#32394"
 msgid "Marks and Overlays"
-msgstr ""
+msgstr "Marques i superposicions"
 
 msgctxt "#32395"
 msgid "Select View Types to Enable"
-msgstr ""
+msgstr "Selecciona els tipus de vista que s'habiliten"
 
 msgctxt "#32396"
 msgid "View Types to Enable"
-msgstr ""
+msgstr "Tipus de vista que s'habiliten"
 
 msgctxt "#32398"
 msgid "Show Poster"
-msgstr ""
+msgstr "Mostra el cartell"
 
 msgctxt "#32399"
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 msgctxt "#32400"
 msgid "Banner"
@@ -3489,15 +3489,15 @@ msgstr "Banner"
 
 msgctxt "#32401"
 msgid "List Item Type"
-msgstr ""
+msgstr "Tipus d'element de la llista"
 
 msgctxt "#32402"
 msgid "Poster/Thumb"
-msgstr ""
+msgstr "Cartell/Miniatura"
 
 msgctxt "#32403"
 msgid "OSD/Full Screen Art"
-msgstr ""
+msgstr "Imatge de l'OSD/pantalla completa"
 
 msgctxt "#32404"
 msgid "N/A"
@@ -3505,35 +3505,35 @@ msgstr "N/A"
 
 msgctxt "#32405"
 msgid "Show Info Popup"
-msgstr ""
+msgstr "Mostra la finestra emergent d'informació"
 
 msgctxt "#32406"
 msgid "Popup Delay"
-msgstr ""
+msgstr "Retard de la finestra emergent"
 
 msgctxt "#32407"
 msgid "Show Floor"
-msgstr ""
+msgstr "Mostra el terra"
 
 msgctxt "#32408"
 msgid "Fixed List"
-msgstr ""
+msgstr "Llista fixa"
 
 msgctxt "#32409"
 msgid "Centered Static Menu (less than 8 items)"
-msgstr ""
+msgstr "Menú estàtic centrat (menys de 8 elements)"
 
 msgctxt "#32410"
 msgid "Compact OSD"
-msgstr ""
+msgstr "OSD compacte"
 
 msgctxt "#32411"
 msgid "Ultra Compact OSD"
-msgstr ""
+msgstr "OSD ultracompacte"
 
 msgctxt "#32412"
 msgid "Alternate OSD Button Highlighting"
-msgstr ""
+msgstr "Ressaltat alternatiu dels botons de l'OSD"
 
 msgctxt "#32413"
 msgid "Enabled"
@@ -3541,19 +3541,19 @@ msgstr "Habilitat"
 
 msgctxt "#32414"
 msgid "Disabled"
-msgstr ""
+msgstr "Inhabilitat"
 
 msgctxt "#32415"
 msgid "Auto Play Trailer (Local Trailer Only)"
-msgstr ""
+msgstr "Reprodueix el tràiler automàticament (només tràilers locals)"
 
 msgctxt "#32416"
 msgid "Auto Play Trailer Delay"
-msgstr ""
+msgstr "Retard de la reproducció automàtica del tràiler"
 
 msgctxt "#32417"
 msgid "Fanart Title Button Opens Info Dialog"
-msgstr ""
+msgstr "El botó del títol del fanart obre el diàleg d'informació"
 
 msgctxt "#32418"
 msgid "Single Image"
@@ -3561,224 +3561,224 @@ msgstr "Imatge única"
 
 msgctxt "#32419"
 msgid "Multiple Images"
-msgstr ""
+msgstr "Diverses imatges"
 
 msgctxt "#32420"
 msgid "Video/Playlist"
-msgstr ""
+msgstr "Vídeo/Llista de reproducció"
 
 msgctxt "#32421"
 msgid "Startup Background"
-msgstr ""
+msgstr "Fons d'inici"
 
 msgctxt "#32422"
 msgid "Hide Menu when Shelves are Focused"
-msgstr ""
+msgstr "Oculta el menú quan els prestatges estan seleccionats"
 
 msgctxt "#32423"
 msgid "Use Disc Art instead of Cover"
-msgstr ""
+msgstr "Utilitza la imatge del disc en lloc de la coberta"
 
 msgctxt "#32424"
 msgid "Auto Play Trailer from Shelf Items"
-msgstr ""
+msgstr "Reprodueix automàticament el tràiler dels elements del prestatge"
 
 msgctxt "#32425"
 msgid "Shelf Trailer Delay"
-msgstr ""
+msgstr "Retard del tràiler del prestatge"
 
 msgctxt "#32426"
 msgid "Slide Out Media Items While Trailer Playing"
-msgstr ""
+msgstr "Fes lliscar fora els elements mentre es reprodueix el tràiler"
 
 msgctxt "#32427"
 msgid "Hide PVR Channel Preview"
-msgstr ""
+msgstr "Oculta la previsualització del canal del PVR"
 
 msgctxt "#32428"
 msgid "Art Downloader: Select Artwork"
-msgstr ""
+msgstr "Art Downloader: selecciona les imatges"
 
 msgctxt "#32429"
 msgid "Art Downloader: All Artwork"
-msgstr ""
+msgstr "Art Downloader: totes les imatges"
 
 msgctxt "#32450"
 msgid "Show Artwork Downloader items in Context Menu"
-msgstr ""
+msgstr "Mostra els elements d'Artwork Downloader al menú contextual"
 
 msgctxt "#32451"
 msgid "Movies with Tag"
-msgstr ""
+msgstr "Pel·lícules amb etiqueta"
 
 msgctxt "#32452"
 msgid "Select a Tag"
-msgstr ""
+msgstr "Selecciona una etiqueta"
 
 msgctxt "#32453"
 msgid "With Tag"
-msgstr ""
+msgstr "Amb etiqueta"
 
 msgctxt "#32454"
 msgid "Always Use TV Show Poster for Episodes"
-msgstr ""
+msgstr "Utilitza sempre el cartell de la sèrie per als episodis"
 
 msgctxt "#32455"
 msgid "Open ExtendedInfo for Info Dialogs"
-msgstr ""
+msgstr "Obre ExtendedInfo per als diàlegs d'informació"
 
 msgctxt "#32456"
 msgid "Cert"
-msgstr ""
+msgstr "Classificació"
 
 msgctxt "#32457"
 msgid "Show Episodes List button"
-msgstr ""
+msgstr "Mostra el botó de la llista d'episodis"
 
 msgctxt "#32458"
 msgid "Include Seasons in Episodes List popup"
-msgstr ""
+msgstr "Inclou les temporades a la finestra emergent de la llista d'episodis"
 
 msgctxt "#32459"
 msgid "Next Aired"
-msgstr ""
+msgstr "Següent emissió"
 
 msgctxt "#32460"
 msgid "Enable Direct Seeking in Full Screen Info"
-msgstr ""
+msgstr "Habilita la cerca directa a la informació de pantalla completa"
 
 msgctxt "#32461"
 msgid "Show Disc above Poster"
-msgstr ""
+msgstr "Mostra el disc damunt del cartell"
 
 msgctxt "#32462"
 msgid "Hide Disc over Set Poster"
-msgstr ""
+msgstr "Oculta el disc sobre el cartell de la col·lecció"
 
 msgctxt "#32463"
 msgid "Play trailer in a window"
-msgstr ""
+msgstr "Reprodueix el tràiler en una finestra"
 
 msgctxt "#32464"
 msgid "Search Trailer"
-msgstr ""
+msgstr "Cerca el tràiler"
 
 msgctxt "#32465"
 msgid "Search for Trailers with IMDb Trailers Addon"
-msgstr ""
+msgstr "Cerca tràilers amb el complement IMDb Trailers"
 
 msgctxt "#32466"
 msgid "Fade out Non-focused Menu Items"
-msgstr ""
+msgstr "Esvaeix els elements del menú no seleccionats"
 
 msgctxt "#32467"
 msgid "Cloudiness"
-msgstr ""
+msgstr "Nuvolositat"
 
 msgctxt "#32468"
 msgid "Probability of Precipitation"
-msgstr ""
+msgstr "Probabilitat de precipitació"
 
 msgctxt "#32469"
 msgid "Intro Video Duration"
-msgstr ""
+msgstr "Durada del vídeo d'introducció"
 
 msgctxt "#32470"
 msgid "PVR Timeshift Buffer Color"
-msgstr ""
+msgstr "Color de la memòria intermèdia dels salts en el temps del PVR"
 
 msgctxt "#32471"
 msgid "Use Main Menu item Background for Sub Windows"
-msgstr ""
+msgstr "Utilitza el fons de l'element del menú principal per a les subfinestres"
 
 msgctxt "#32472"
 msgid "Teletext Button Opens EPG"
-msgstr ""
+msgstr "El botó del teletext obre la guia"
 
 msgctxt "#32473"
 msgid "EPG Icon"
-msgstr ""
+msgstr "Icona de la guia"
 
 msgctxt "#32474"
 msgid "Channel Logo"
-msgstr ""
+msgstr "Logotip del canal"
 
 msgctxt "#32475"
 msgid "Always Show Information Panel"
-msgstr ""
+msgstr "Mostra sempre el plafó d'informació"
 
 msgctxt "#32476"
 msgid "Use Custom Search for Video Library"
-msgstr ""
+msgstr "Utilitza la cerca personalitzada per a la biblioteca de vídeos"
 
 msgctxt "#32477"
 msgid "Use Custom Search for Music Library"
-msgstr ""
+msgstr "Utilitza la cerca personalitzada per a la biblioteca de música"
 
 msgctxt "#32478"
 msgid "Current Programme Progress:"
-msgstr ""
+msgstr "Progrés del programa actual:"
 
 msgctxt "#32479"
 msgid "Also Show Seconds"
-msgstr ""
+msgstr "Mostra també els segons"
 
 msgctxt "#32480"
 msgid "kbps"
-msgstr ""
+msgstr "kbps"
 
 msgctxt "#32481"
 msgid "Remember Focused Control in Home Window"
-msgstr ""
+msgstr "Recorda el control seleccionat a la pantalla d'inici"
 
 msgctxt "#32482"
 msgid "Use Item Thumb and not Addon Fanart for YouTube Shelves"
-msgstr ""
+msgstr "Utilitza la miniatura de l'element i no el fanart del complement als prestatges de YouTube"
 
 msgctxt "#32483"
 msgid "Allow Changing View Types in PVR Channels Window"
-msgstr ""
+msgstr "Permet canviar el tipus de vista a la finestra de canals del PVR"
 
 msgctxt "#32484"
 msgid "Update Library"
-msgstr ""
+msgstr "Actualitza la biblioteca"
 
 msgctxt "#32485"
 msgid "Stop Scanning"
-msgstr ""
+msgstr "Atura l'exploració"
 
 msgctxt "#32486"
 msgid "More Info"
-msgstr ""
+msgstr "Més informació"
 
 msgctxt "#32487"
 msgid "Play Trailer Windowed"
-msgstr ""
+msgstr "Reprodueix el tràiler en finestra"
 
 msgctxt "#32488"
 msgid "Last Played Date"
-msgstr ""
+msgstr "Data de l'última reproducció"
 
 msgctxt "#32489"
 msgid "Horizontal Icon Layout"
-msgstr ""
+msgstr "Disposició horitzontal de les icones"
 
 msgctxt "#32490"
 msgid "Show Menu Item Label"
-msgstr ""
+msgstr "Mostra l'etiqueta de l'element del menú"
 
 msgctxt "#32491"
 msgid "Always Show Set Movie List"
-msgstr ""
+msgstr "Mostra sempre la llista de pel·lícules de la col·lecció"
 
 msgctxt "#32492"
 msgid "Use Tall List Layout"
-msgstr ""
+msgstr "Utilitza la disposició de llista alta"
 
 msgctxt "#32493"
 msgid "Show More Items in List"
-msgstr ""
+msgstr "Mostra més elements a la llista"
 
 msgctxt "#32494"
 msgid "Hide Overlay Label in Icon/Panel Views"
-msgstr ""
+msgstr "Oculta l'etiqueta superposada a les vistes d'icones/plafó"
