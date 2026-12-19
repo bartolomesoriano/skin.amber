@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Skins\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-04-04 10:13+0000\n"
+"PO-Revision-Date: 2026-12-19 11:16+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-amber/es_es/>\n"
 "Language: es_es\n"
@@ -15,31 +15,31 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "No bloatware, just your media with an easy to navigate interface"
-msgstr "Sin bloatware, solo tu contenido con una interfaz fácil de navegar"
+msgstr "Sin bloatware, solo el contenido con una interfaz fácil de navegar"
 
 msgctxt "Addon Description"
 msgid "No bloatware, just your media with an easy to navigate interface.[CR]Uses some textures from Mediastream and Aeon skins."
-msgstr "Sin bloatware, solo tus medios con una interfaz fácil de navegar.[CR]Utiliza algunas texturas de los skins Mediastream y Aeon."
+msgstr "Sin bloatware, solo el contenido con una interfaz fácil de navegar.[CR]Usa algunas texturas de los skins Mediastream y Aeon."
 
 msgctxt "#31000"
 msgid "Picture Channels"
-msgstr "Canales de fotos"
+msgstr "Canales de Fotos"
 
 msgctxt "#31001"
 msgid "Video Channels"
-msgstr "Canales de vídeo"
+msgstr "Canales de Vídeo"
 
 msgctxt "#31002"
 msgid "Music Channels"
-msgstr "Canales de música"
+msgstr "Canales de Música"
 
 msgctxt "#31003"
 msgid "Channels Directory"
-msgstr "Directorio de canales"
+msgstr "Directorio de Canales"
 
 msgctxt "#31004"
 msgid "Shift"
@@ -71,15 +71,15 @@ msgstr "Cola"
 
 msgctxt "#31011"
 msgid "Recently Viewed"
-msgstr "Visto recientemente"
+msgstr "Visto Recientemente"
 
 msgctxt "#31012"
 msgid "Recently Released"
-msgstr "Estrenado recientemente"
+msgstr "Estrenado Recientemente"
 
 msgctxt "#31013"
 msgid "Recently Aired"
-msgstr "Emitido recientemente"
+msgstr "Emitido Recientemente"
 
 msgctxt "#31014"
 msgid "On Deck"
@@ -91,11 +91,11 @@ msgstr "Iniciar sesión"
 
 msgctxt "#31016"
 msgid "Sign Out"
-msgstr "Cerrar sesión"
+msgstr "Cerrar Sesión"
 
 msgctxt "#31017"
 msgid "Switch User"
-msgstr "Cambiar de usuario"
+msgstr "Cambiar de Usuario"
 
 msgctxt "#31018"
 msgid "4-day view"
@@ -107,11 +107,11 @@ msgstr "Vista de 8 días"
 
 msgctxt "#31020"
 msgid "Recently Added"
-msgstr "Añadido recientemente"
+msgstr "Añadido Recientemente"
 
 msgctxt "#31021"
 msgid "Recently Played"
-msgstr "Reproducido recientemente"
+msgstr "Reproducido Recientemente"
 
 msgctxt "#31022"
 msgid "Kodi"
@@ -167,7 +167,7 @@ msgstr "Ocultar info meteorológica en la barra de título"
 
 msgctxt "#31035"
 msgid "Media Flags"
-msgstr "Indicadores"
+msgstr "Indicadores de Contenido"
 
 msgctxt "#31036"
 msgid "Next tracks"
@@ -179,7 +179,7 @@ msgstr "Valorado"
 
 msgctxt "#31038"
 msgid "Reset ALL skin settings to default values"
-msgstr "Restablecer TODOS los ajustes del skin a valores predeterminados"
+msgstr "Restablecer TODOS los ajustes del skin a valores por defecto"
 
 msgctxt "#31039"
 msgid "Hide title bar on sub windows"
@@ -195,23 +195,23 @@ msgstr "Repositorio"
 
 msgctxt "#31045"
 msgid "Show Triple Row Shelf"
-msgstr "Mostrar widget de tres filas"
+msgstr "Mostrar Widget de Tres Filas"
 
 msgctxt "#31046"
 msgid "Show Double Row Shelf"
-msgstr "Mostrar widget de dos filas"
+msgstr "Mostrar Widget de Dos Filas"
 
 msgctxt "#31047"
 msgid "Select your Kodi user profile to login and continue"
-msgstr "Seleccione su perfil de usuario de Kodi para iniciar sesión y continuar"
+msgstr "Seleccionar el perfil de usuario de Kodi para iniciar sesión y continuar"
 
 msgctxt "#31048"
 msgid "Visualization Presets"
-msgstr "Visualizaciones preestablecidas"
+msgstr "Visualizaciones Preestablecidas"
 
 msgctxt "#31049"
 msgid "Settings Level"
-msgstr "Nivel de ajustes"
+msgstr "Nivel de Ajustes"
 
 msgctxt "#31050"
 msgid "Sort: Ascending"
@@ -227,7 +227,7 @@ msgstr "Secciones"
 
 msgctxt "#31053"
 msgid "Media Views"
-msgstr "Vistas de contenido"
+msgstr "Vistas de Contenido"
 
 msgctxt "#31054"
 msgid "Media sources"
@@ -259,7 +259,7 @@ msgstr "Álbumes más reproducidos"
 
 msgctxt "#31075"
 msgid "Random Albums"
-msgstr "Álbumes aleatorios"
+msgstr "Álbumes Aleatorios"
 
 msgctxt "#31076"
 msgid "Most played songs"
@@ -295,71 +295,71 @@ msgstr "Mostrar widgets de dos filas"
 
 msgctxt "#31084"
 msgid "Hide Recently Added"
-msgstr "Ocultar añadido recientemente"
+msgstr "Ocultar Añadido Recientemente"
 
 msgctxt "#31085"
 msgid "Hide Random"
-msgstr "Ocultar aleatorio"
+msgstr "Ocultar Aleatorio"
 
 msgctxt "#31086"
 msgid "Hide Random Albums"
-msgstr "Ocultar álbumes aleatorios"
+msgstr "Ocultar Álbumes Aleatorios"
 
 msgctxt "#31087"
 msgid "Hide Random Artists"
-msgstr "Ocultar artistas aleatorios"
+msgstr "Ocultar Artistas Aleatorios"
 
 msgctxt "#31088"
 msgid "Hide In Progress"
-msgstr "Ocultar en progreso"
+msgstr "Ocultar en Progreso"
 
 msgctxt "#31089"
 msgid "Hide In Progress Episodes"
-msgstr "Ocultar episodios en progreso"
+msgstr "Ocultar Episodios en Progreso"
 
 msgctxt "#31090"
 msgid "Hide Unwatched TV Shows"
-msgstr "Ocultar Programas de TV no vistos"
+msgstr "Ocultar Programas de TV No Vistos"
 
 msgctxt "#31091"
 msgid "Hide Most Played Albums"
-msgstr "Ocultar álbumes más reproducidos"
+msgstr "Ocultar Álbumes Más Reproducidos"
 
 msgctxt "#31092"
 msgid "Hide Most Played Songs"
-msgstr "Ocultar canciones más reproducidas"
+msgstr "Ocultar Canciones Más Reproducidas"
 
 msgctxt "#31093"
 msgid "Hide Unwatched"
-msgstr "Ocultar no vistos"
+msgstr "Ocultar No Vistos"
 
 msgctxt "#31094"
 msgid "Hide Channels"
-msgstr "Ocultar canales"
+msgstr "Ocultar Canales"
 
 msgctxt "#31095"
 msgid "Hide Recordings"
-msgstr "Ocultar grabaciones"
+msgstr "Ocultar Grabaciones"
 
 msgctxt "#31096"
 msgid "Hide Videos"
-msgstr "Ocultar vídeos"
+msgstr "Ocultar Vídeos"
 
 msgctxt "#31097"
 msgid "Hide Music"
-msgstr "Ocultar música"
+msgstr "Ocultar Música"
 
 msgctxt "#31098"
 msgid "Hide Pictures"
-msgstr "Ocultar fotos"
+msgstr "Ocultar Fotos"
 
 msgctxt "#31099"
 msgid "Hide Programs"
-msgstr "Ocultar programas"
+msgstr "Ocultar Programas"
 
 msgctxt "#31100"
 msgid "Hide Favourites"
-msgstr "Ocultar favoritos"
+msgstr "Ocultar Favoritos"
 
 msgctxt "#31101"
 msgid "Hide random episodes"
@@ -383,7 +383,7 @@ msgstr "Ocultar pronóstico"
 
 msgctxt "#31106"
 msgid "Hide in progress TV shows"
-msgstr "Ocultar Programas de TV en progreso"
+msgstr "Ocultar programas de TV en progreso"
 
 msgctxt "#31107"
 msgid "Shelf style"
@@ -391,7 +391,7 @@ msgstr "Estilo de widget"
 
 msgctxt "#31110"
 msgid "Edit Background for Media Type"
-msgstr "Editar fondo para tipo de contenido"
+msgstr "Editar Fondo para Tipo de Contenido"
 
 msgctxt "#31113"
 msgid "Single"
@@ -411,7 +411,7 @@ msgstr "Establecer imagen de fondo"
 
 msgctxt "#31117"
 msgid "Select Default Font Size"
-msgstr "Seleccionar tamaño de fuente predeterminado"
+msgstr "Seleccionar Tamaño de Fuente por Defecto"
 
 msgctxt "#31118"
 msgid "Small"
@@ -427,7 +427,7 @@ msgstr "Grande"
 
 msgctxt "#31121"
 msgid "Apply Changes"
-msgstr "Aplicar cambios"
+msgstr "Aplicar Cambios"
 
 msgctxt "#31129"
 msgid "Same director"
@@ -443,7 +443,7 @@ msgstr "Pronóstico"
 
 msgctxt "#31132"
 msgid "Lyrics Add-on"
-msgstr "Add-on para letras"
+msgstr "Addon para Letras"
 
 msgctxt "#31133"
 msgid "Toggle audio stream"
@@ -527,7 +527,7 @@ msgstr "Desactivar vista Logo"
 
 msgctxt "#31291"
 msgid "Add-on manager"
-msgstr "Gestor de add-on"
+msgstr "Gestor de Addon"
 
 msgctxt "#31293"
 msgid "Can not be customized"
@@ -563,7 +563,7 @@ msgstr "Ajustes de CoreELEC"
 
 msgctxt "#31309"
 msgid "Memory Used"
-msgstr "Memoria usada"
+msgstr "Memoria Usada"
 
 msgctxt "#31322"
 msgid "Aired"
@@ -579,7 +579,7 @@ msgstr "Detener"
 
 msgctxt "#31353"
 msgid "Fast Forward"
-msgstr "Avance rápido"
+msgstr "Avance Rápido"
 
 msgctxt "#31354"
 msgid "Rewind"
@@ -591,7 +591,7 @@ msgstr "Menú película"
 
 msgctxt "#31356"
 msgid "Download Subtitles"
-msgstr "Descargar subtítulos"
+msgstr "Descargar Subtítulos"
 
 msgctxt "#31357"
 msgid "Local subtitle available"
@@ -615,11 +615,11 @@ msgstr "Estático"
 
 msgctxt "#31390"
 msgid "(1/5) Skin default"
-msgstr "(1/5) Skin predeterminado"
+msgstr "(1/5) Skin por defecto"
 
 msgctxt "#31391"
 msgid "(2/5) Skin default - no caps"
-msgstr "(2/5) Skin predeterminado - sin mayúsculas"
+msgstr "(2/5) Skin por defecto - sin mayúsculas"
 
 msgctxt "#31392"
 msgid "(3/5) Arial based"
@@ -635,19 +635,19 @@ msgstr "(5/5) De prueba"
 
 msgctxt "#31395"
 msgid "Delete/Disable Settings Menu Item?"
-msgstr "¿Eliminar/Desactivar elemento menú de Ajustes?"
+msgstr "¿Eliminar/Desactivar Elemento Menú de Ajustes?"
 
 msgctxt "#31396"
 msgid "Are you sure you want to remove the Settings menu item?[CR]Please ensure that you have an alternative method of accessing Settings before you remove this menu item."
-msgstr "¿Está seguro que desea quitar el menú de Ajustes?[CR]Por favor, asegúrese de tener un método alternativo para acceder a Ajustes antes de quitar este elemento del menú."
+msgstr "¿Quitar el elemento del menú Ajustes?[CR]Antes de quitarlo, hay que asegurarse de tener otra forma de acceder a los Ajustes."
 
 msgctxt "#31397"
 msgid "Delete/Disable Search Menu Item?"
-msgstr "¿Eliminar/Desactivar elemento menú de búsqueda?"
+msgstr "¿Eliminar/Desactivar Elemento Menú de Búsqueda?"
 
 msgctxt "#31398"
 msgid "Are you sure you want to remove the Search menu item?[CR]If you want to create it again, either restore the menu item[CR]Or use the custom action start_search for your desired menu item."
-msgstr "¿Está seguro de que quiere quitar el menú de Búsqueda?[CR]Si desea crearlo nuevamente, restaure el elemento del menú [CR] o use la acción personalizada start_search para el elemento del menú que desee."
+msgstr "¿Quitar el elemento del menú Búsqueda?[CR]Para volver a crearlo, restaurar el elemento del menú[CR]o usar la acción personalizada start_search en el elemento del menú deseado."
 
 msgctxt "#31399"
 msgid "Random Movie fanart"
@@ -675,7 +675,7 @@ msgstr "Basado en condiciones meteorológicas"
 
 msgctxt "#31405"
 msgid "Movie Library Statistics"
-msgstr "Estadísticas de biblioteca de películas"
+msgstr "Estadísticas de Colección de Películas"
 
 msgctxt "#31406"
 msgid "Tv Show Library Statistics"
@@ -683,11 +683,11 @@ msgstr "Estadísticas de la Colección de Programas de TV"
 
 msgctxt "#31407"
 msgid "Music Library Statistics"
-msgstr "Estadísticas de biblioteca de música"
+msgstr "Estadísticas de Colección de Música"
 
 msgctxt "#31408"
 msgid "Music Videos Library Statistics"
-msgstr "Estadísticas de biblioteca de vídeos musicales"
+msgstr "Estadísticas de Colección de Vídeos Musicales"
 
 msgctxt "#31409"
 msgid "PVR Information"
@@ -695,7 +695,7 @@ msgstr "Información PVR"
 
 msgctxt "#31410"
 msgid "Movie Playlist Statistics"
-msgstr "Estadísticas de lista de reproducción de películas"
+msgstr "Estadísticas de Lista de Reproducción de Películas"
 
 msgctxt "#31411"
 msgid "TV Show Playlist Statistics"
@@ -703,7 +703,7 @@ msgstr "Estadísticas de la Lista de Programas de TV"
 
 msgctxt "#31412"
 msgid "Music Video Playlist Statistics"
-msgstr "Estadísticas de lista de reproducción de vídeo musical"
+msgstr "Estadísticas de Lista de Reproducción de Vídeo Musical"
 
 msgctxt "#31413"
 msgid "Movie and TV Show Statistics"
@@ -711,7 +711,7 @@ msgstr "Estadísticas de Películas y Programas de TV"
 
 msgctxt "#31414"
 msgid "Video and Music Addons"
-msgstr "Add-ons de vídeo y música"
+msgstr "Addons de Vídeo y Música"
 
 msgctxt "#31415"
 msgid "Memory usage"
@@ -723,51 +723,51 @@ msgstr "Uso de CPU"
 
 msgctxt "#31417"
 msgid "Statistics Line"
-msgstr "Línea de estadísticas"
+msgstr "Línea de Estadísticas"
 
 msgctxt "#31418"
 msgid "Episodes Playlist Statistics"
-msgstr "Estadísticas de lista de reproducción de episodios"
+msgstr "Estadísticas de Lista de Reproducción de Episodios"
 
 msgctxt "#31419"
 msgid "Game Sources"
-msgstr "Fuentes de juegos"
+msgstr "Fuentes de Juegos"
 
 msgctxt "#31420"
 msgid "Default Shelves"
-msgstr "Widgets predeterminados"
+msgstr "Widgets por Defecto"
 
 msgctxt "#31421"
 msgid "Additional Shelves"
-msgstr "Widgets adicionales"
+msgstr "Widgets Adicionales"
 
 msgctxt "#31422"
 msgid "Recently Added Movies"
-msgstr "Películas añadidas recientemente"
+msgstr "Películas Añadidas Recientemente"
 
 msgctxt "#31423"
 msgid "Recently Played Movies"
-msgstr "Películas reproducidas recientemente"
+msgstr "Películas Reproducidas Recientemente"
 
 msgctxt "#31424"
 msgid "Random Movies"
-msgstr "Películas aleatorias"
+msgstr "Películas Aleatorias"
 
 msgctxt "#31425"
 msgid "In Progress Movies"
-msgstr "Películas en progreso"
+msgstr "Películas en Progreso"
 
 msgctxt "#31426"
 msgid "Unwatched Movies"
-msgstr "Películas no vistas"
+msgstr "Películas No Vistas"
 
 msgctxt "#31427"
 msgid "Top Rated Movies"
-msgstr "Películas mejor valoradas"
+msgstr "Películas Mejor Valoradas"
 
 msgctxt "#31428"
 msgid "Movie Genres"
-msgstr "Géneros películas"
+msgstr "Géneros Películas"
 
 msgctxt "#31429"
 msgid "Movie Sets"
@@ -775,11 +775,11 @@ msgstr "Colecciones"
 
 msgctxt "#31430"
 msgid "Movie Nodes"
-msgstr "Nodos de películas"
+msgstr "Nodos de Películas"
 
 msgctxt "#31431"
 msgid "IMDB Top 250 Movies"
-msgstr "Las 250 mejores películas de IMDB"
+msgstr "Las 250 Mejores Películas de IMDB"
 
 msgctxt "#31432"
 msgid "TV Shows"
@@ -819,51 +819,51 @@ msgstr "Nodos Programa de TV"
 
 msgctxt "#31441"
 msgid "Recently Added Episodes"
-msgstr "Episodios añadidos recientemente"
+msgstr "Episodios Añadidos Recientemente"
 
 msgctxt "#31442"
 msgid "Recently Played Episodes"
-msgstr "Episodios reproducidos recientemente"
+msgstr "Episodios Reproducidos Recientemente"
 
 msgctxt "#31443"
 msgid "Random Episodes"
-msgstr "Episodios aleatorios"
+msgstr "Episodios Aleatorios"
 
 msgctxt "#31444"
 msgid "In Progress Episodes"
-msgstr "Episodios en progreso"
+msgstr "Episodios en Progreso"
 
 msgctxt "#31445"
 msgid "Unwatched Episodes"
-msgstr "Episodios no vistos"
+msgstr "Episodios No Vistos"
 
 msgctxt "#31446"
 msgid "Top Rated Episodes"
-msgstr "Episodios mejor valorados"
+msgstr "Episodios Mejor Valorados"
 
 msgctxt "#31447"
 msgid "Recently Added Albums"
-msgstr "Álbumes añadidos recientemente"
+msgstr "Álbumes Añadidos Recientemente"
 
 msgctxt "#31448"
 msgid "Recently Played Albums"
-msgstr "Álbumes reproducidos recientemente"
+msgstr "Álbumes Reproducidos Recientemente"
 
 msgctxt "#31449"
 msgid "Random Albums"
-msgstr "Álbumes aleatorios"
+msgstr "Álbumes Aleatorios"
 
 msgctxt "#31450"
 msgid "Top 100 Albums"
-msgstr "Los 100 Álbumes mejor valorados"
+msgstr "Los 100 Álbumes Mejor Valorados"
 
 msgctxt "#31451"
 msgid "Random Artists"
-msgstr "Artistas aleatorios"
+msgstr "Artistas Aleatorios"
 
 msgctxt "#31452"
 msgid "Music Nodes"
-msgstr "Nodos de música"
+msgstr "Nodos de Música"
 
 msgctxt "#31453"
 msgid "PVR"
@@ -871,99 +871,99 @@ msgstr "PVR"
 
 msgctxt "#31454"
 msgid "Last Played TV Channels"
-msgstr "Últimos canales de TV reproducidos"
+msgstr "Últimos Canales de TV Reproducidos"
 
 msgctxt "#31455"
 msgid "Active TV Recordings"
-msgstr "Grabaciones activas"
+msgstr "Grabaciones Activas"
 
 msgctxt "#31456"
 msgid "Grouped Active TV Recordings"
-msgstr "Grabaciones activas agrupadas"
+msgstr "Grabaciones Activas Agrupadas"
 
 msgctxt "#31457"
 msgid "Grouped Deleted TV Recordings"
-msgstr "Grabaciones eliminadas agrupadas"
+msgstr "Grabaciones Eliminadas Agrupadas"
 
 msgctxt "#31458"
 msgid "Video Sources"
-msgstr "Fuentes de vídeo"
+msgstr "Fuentes de Vídeo"
 
 msgctxt "#31459"
 msgid "Music Sources"
-msgstr "Fuentes de música"
+msgstr "Fuentes de Música"
 
 msgctxt "#31460"
 msgid "Picture Sources"
-msgstr "Fuentes de fotos"
+msgstr "Fuentes de Fotos"
 
 msgctxt "#31461"
 msgid "Last Played Radio Channels"
-msgstr "Últimos canales de radio reproducidos"
+msgstr "Últimos Canales de Radio Reproducidos"
 
 msgctxt "#31462"
 msgid "Active Radio Recordings"
-msgstr "Grabaciones de radio activas"
+msgstr "Grabaciones de Radio Activas"
 
 msgctxt "#31463"
 msgid "Grouped Active Radio Recordings"
-msgstr "Grabaciones de radio activas agrupadas"
+msgstr "Grabaciones de Radio Activas Agrupadas"
 
 msgctxt "#31464"
 msgid "Grouped Deleted Radio Recordings"
-msgstr "Grabaciones de radio eliminadas agrupadas"
+msgstr "Grabaciones de Radio Eliminadas Agrupadas"
 
 msgctxt "#31465"
 msgid "Most Played Albums"
-msgstr "Álbumes más reproducidos"
+msgstr "Álbumes Más Reproducidos"
 
 msgctxt "#31466"
 msgid "Recently Added Artists"
-msgstr "Artistas añadidos recientemente"
+msgstr "Artistas Añadidos Recientemente"
 
 msgctxt "#31467"
 msgid "Recently Added Songs"
-msgstr "Canciones añadidas recientemente"
+msgstr "Canciones Añadidas Recientemente"
 
 msgctxt "#31468"
 msgid "Recently Released Songs"
-msgstr "Canciones lanzadas recientemente"
+msgstr "Canciones Lanzadas Recientemente"
 
 msgctxt "#31469"
 msgid "Most Played Songs"
-msgstr "Canciones más reproducidas"
+msgstr "Canciones Más Reproducidas"
 
 msgctxt "#31470"
 msgid "Random Songs"
-msgstr "Canciones aleatorias"
+msgstr "Canciones Aleatorias"
 
 msgctxt "#31471"
 msgid "Recently Added Music Videos"
-msgstr "Vídeos musicales añadidos recientemente"
+msgstr "Vídeos Musicales Añadidos Recientemente"
 
 msgctxt "#31472"
 msgid "In-Progress Music Videos"
-msgstr "Vídeos musicales en progreso"
+msgstr "Vídeos Musicales en Progreso"
 
 msgctxt "#31473"
 msgid "Random Music Videos"
-msgstr "Vídeos musicales aleatorios"
+msgstr "Vídeos Musicales Aleatorios"
 
 msgctxt "#31474"
 msgid "Unwatched Music Videos"
-msgstr "Vídeos musicales no vistos"
+msgstr "Vídeos Musicales No Vistos"
 
 msgctxt "#31475"
 msgid "Daily Weather Forecast"
-msgstr "Pronóstico meteorológico diario"
+msgstr "Pronóstico Meteorológico Diario"
 
 msgctxt "#31476"
 msgid "Hourly Weather Forecast"
-msgstr "Pronóstico meteorológico por hora"
+msgstr "Pronóstico Meteorológico por Hora"
 
 msgctxt "#31477"
 msgid "Memory Used"
-msgstr "Memoria usada"
+msgstr "Memoria Usada"
 
 msgctxt "#31478"
 msgid "Remaining"
@@ -979,11 +979,11 @@ msgstr "Ordenar por"
 
 msgctxt "#31481"
 msgid "Sort Order"
-msgstr "Orden de clasificación"
+msgstr "Orden de Clasificación"
 
 msgctxt "#31482"
 msgid "Shelf Limit"
-msgstr "Límite de widget"
+msgstr "Límite de Widget"
 
 msgctxt "#31483"
 msgid "Hide Shelves when not Focused"
@@ -991,31 +991,31 @@ msgstr "Ocultar widgets cuando no estén seleccionados"
 
 msgctxt "#31484"
 msgid "Disable Shelves Fanart"
-msgstr "Desactivar fanart de widgets"
+msgstr "Desactivar Fanart de Widgets"
 
 msgctxt "#31485"
 msgid "Enable PVR TV Recording Shelf"
-msgstr "Activar widget de grabaciones de TV PVR"
+msgstr "Activar Widget de Grabaciones de TV PVR"
 
 msgctxt "#31486"
 msgid "Enable PVR Radio Recording Shelf"
-msgstr "Activar widget de grabaciones de radio"
+msgstr "Activar Widget de Grabaciones de Radio"
 
 msgctxt "#31487"
 msgid "Favourite Addons"
-msgstr "Add-ons favoritos"
+msgstr "Addons Favoritos"
 
 msgctxt "#31488"
 msgid "Next Aired Episodes"
-msgstr "Próximos episodios emitidos"
+msgstr "Próximos Episodios Emitidos"
 
 msgctxt "#31489"
 msgid "Next Episodes"
-msgstr "Próximos episodios"
+msgstr "Próximos Episodios"
 
 msgctxt "#31490"
 msgid "Episodes Airing Today"
-msgstr "Episodios en emisión hoy"
+msgstr "Episodios en Emisión Hoy"
 
 msgctxt "#31491"
 msgid "Shelf"
@@ -1023,15 +1023,15 @@ msgstr "Widget"
 
 msgctxt "#31492"
 msgid "Recommended Episodes"
-msgstr "Episodios recomendados"
+msgstr "Episodios Recomendados"
 
 msgctxt "#31493"
 msgid "Unwatched TV Shows"
-msgstr "Programas de TV no vistos"
+msgstr "Programas de TV No Vistos"
 
 msgctxt "#31494"
 msgid "Recently Released Albums"
-msgstr "Álbumes lanzados recientemente"
+msgstr "Álbumes Lanzados Recientemente"
 
 msgctxt "#31495"
 msgid "Embuary Helper Shelves"
@@ -1043,7 +1043,7 @@ msgstr "Películas similares basadas en vistas"
 
 msgctxt "#31497"
 msgid "Movie Suggestions by Genre:"
-msgstr "Sugerencias de películas por género:"
+msgstr "Sugerencias de Películas por Género:"
 
 msgctxt "#31498"
 msgid "Themoviedb Helper Shelves"
@@ -1059,27 +1059,27 @@ msgstr "TV"
 
 msgctxt "#31501"
 msgid "Scheduled Time"
-msgstr "Hora programada"
+msgstr "Hora Programada"
 
 msgctxt "#31502"
 msgid "All Movies"
-msgstr "Todas las películas"
+msgstr "Todas las Películas"
 
 msgctxt "#31503"
 msgid "Add Group"
-msgstr "Añadir grupo"
+msgstr "Añadir Grupo"
 
 msgctxt "#31504"
 msgid "Rename Group"
-msgstr "Renombrar grupo"
+msgstr "Renombrar Grupo"
 
 msgctxt "#31505"
 msgid "Delete Group"
-msgstr "Eliminar grupo"
+msgstr "Eliminar Grupo"
 
 msgctxt "#31506"
 msgid "Available[CR]Groups"
-msgstr "Grupos[CR]disponibles"
+msgstr "Grupos[CR]Disponibles"
 
 msgctxt "#31507"
 msgid "Opens"
@@ -1091,11 +1091,11 @@ msgstr "Radio"
 
 msgctxt "#31510"
 msgid "Timer Set"
-msgstr "Establecer temporizador"
+msgstr "Establecer Temporizador"
 
 msgctxt "#31511"
 msgid "Reminder Set"
-msgstr "Establecer recordatorio"
+msgstr "Establecer Recordatorio"
 
 msgctxt "#31514"
 msgid "Episodes use poster"
@@ -1103,7 +1103,7 @@ msgstr "Póster usado en episodio"
 
 msgctxt "#31515"
 msgid "Recently Updated TV Shows"
-msgstr "Programas de TV actualizados recientemente"
+msgstr "Programas de TV Actualizados Recientemente"
 
 msgctxt "#31516"
 msgid "Similar TV Shows based on Watched"
@@ -1111,43 +1111,43 @@ msgstr "Programas de TV similares basados en vistos"
 
 msgctxt "#31517"
 msgid "TV Shows Suggestions by Genre:"
-msgstr "Sugerencias de Programas de TV por género:"
+msgstr "Sugerencias de Programas de TV por Género:"
 
 msgctxt "#31518"
 msgid "Popular Movies"
-msgstr "Películas populares"
+msgstr "Películas Populares"
 
 msgctxt "#31519"
 msgid "TMDb Top Rated Movies"
-msgstr "Películas mejor valoradas de TMDb"
+msgstr "Películas Mejor Valoradas de TMDb"
 
 msgctxt "#31520"
 msgid "Upcoming Movies"
-msgstr "Próximos estrenos"
+msgstr "Próximos Estrenos"
 
 msgctxt "#31521"
 msgid "In-Theater Movies"
-msgstr "Películas en cines"
+msgstr "Películas en Cines"
 
 msgctxt "#31522"
 msgid "Popular TV Shows"
-msgstr "Programas de TV populares"
+msgstr "Programas de TV Populares"
 
 msgctxt "#31523"
 msgid "TMDb Top Rated TV Shows"
-msgstr "Programas de TV mejor valorados en TMDb"
+msgstr "Programas de TV Mejor Valorados en TMDb"
 
 msgctxt "#31524"
 msgid "Airing Today TV Shows"
-msgstr "Programas de TV en emisión hoy"
+msgstr "Programas de TV en Emisión Hoy"
 
 msgctxt "#31525"
 msgid "Currently Airing TV Shows"
-msgstr "Programas de TV en emisión actualmente"
+msgstr "Programas de TV en Emisión Actualmente"
 
 msgctxt "#31526"
 msgid "Next Up Episodes"
-msgstr "Próximos episodios"
+msgstr "Próximos Episodios"
 
 msgctxt "#31527"
 msgid "Reboot to Android"
@@ -1155,15 +1155,15 @@ msgstr "Reiniciar a Android"
 
 msgctxt "#31528"
 msgid "Power Menu"
-msgstr "Menú de energía"
+msgstr "Menú de Energía"
 
 msgctxt "#31529"
 msgid "Popular People"
-msgstr "Celebridades populares"
+msgstr "Celebridades Populares"
 
 msgctxt "#31530"
 msgid "Trending Today"
-msgstr "En tendencia hoy"
+msgstr "En Tendencia Hoy"
 
 msgctxt "#31531"
 msgid "Trending this Week"
@@ -1171,11 +1171,11 @@ msgstr "En tendencia esta semana"
 
 msgctxt "#31532"
 msgid "Highest Revenue"
-msgstr "Mayores ingresos"
+msgstr "Mayores Ingresos"
 
 msgctxt "#31533"
 msgid "Most Voted"
-msgstr "Más votados"
+msgstr "Más Votados"
 
 msgctxt "#31534"
 msgid "People"
@@ -1183,7 +1183,7 @@ msgstr "Personas"
 
 msgctxt "#31535"
 msgid "People Trending Today"
-msgstr "Personas que son tendencia hoy"
+msgstr "Personas que Son Tendencia Hoy"
 
 msgctxt "#31536"
 msgid "People Trending this Week"
@@ -1195,7 +1195,7 @@ msgstr "Trakt"
 
 msgctxt "#31538"
 msgid "Trakt - Watchlist"
-msgstr "Trakt - Lista de seguimiento"
+msgstr "Trakt - Lista de Seguimiento"
 
 msgctxt "#31539"
 msgid "Trakt - History"
@@ -1203,11 +1203,11 @@ msgstr "Trakt - Historial"
 
 msgctxt "#31540"
 msgid "Trakt - Most Watched"
-msgstr "Trakt - Más vistas"
+msgstr "Trakt - Más Vistas"
 
 msgctxt "#31541"
 msgid "Trakt - In-Progress"
-msgstr "Trakt - En progreso"
+msgstr "Trakt - En Progreso"
 
 msgctxt "#31542"
 msgid "Trakt - Recommended"
@@ -1215,7 +1215,7 @@ msgstr "Trakt - Recomendados"
 
 msgctxt "#31543"
 msgid "Trakt - Trending"
-msgstr "Trakt - En tendencia"
+msgstr "Trakt - En Tendencia"
 
 msgctxt "#31544"
 msgid "Trakt - Popular"
@@ -1223,7 +1223,7 @@ msgstr "Trakt - Popular"
 
 msgctxt "#31545"
 msgid "Trakt - Most Played"
-msgstr "Trakt - Más vistos"
+msgstr "Trakt - Más Vistos"
 
 msgctxt "#31546"
 msgid "Trakt - Anticipated"
@@ -1231,27 +1231,27 @@ msgstr "Trakt - Anticipadas"
 
 msgctxt "#31547"
 msgid "Trakt - Top 10 Box Office This Week"
-msgstr "Trakt - Las 10 más taquilleras esta semana"
+msgstr "Trakt - Las 10 Más Taquilleras Esta Semana"
 
 msgctxt "#31548"
 msgid "Trakt - My Shows Airing This Week"
-msgstr "Trakt - Mis programas de TV en emisión esta semana"
+msgstr "Trakt - Mis Programas de TV en Emisión Esta Semana"
 
 msgctxt "#31549"
 msgid "Trakt - Trending Lists"
-msgstr "Trakt - Listas en tendencia"
+msgstr "Trakt - Listas en Tendencia"
 
 msgctxt "#31550"
 msgid "Trakt - Popular Lists"
-msgstr "Trakt - Listas populares"
+msgstr "Trakt - Listas Populares"
 
 msgctxt "#31551"
 msgid "Trakt - Liked Lists"
-msgstr "Trakt - Listas de Me gusta"
+msgstr "Trakt - Listas de Me Gusta"
 
 msgctxt "#31552"
 msgid "Trakt - Your Lists"
-msgstr "Trakt - Mis listas"
+msgstr "Trakt - Mis Listas"
 
 msgctxt "#31553"
 msgid "Embuary Info Shelves"
@@ -1259,175 +1259,175 @@ msgstr "Widgets Embuary Info"
 
 msgctxt "#31554"
 msgid "Embuary Info - Popular Movies"
-msgstr "Embuary Info - Películas populares"
+msgstr "Embuary Info - Películas Populares"
 
 msgctxt "#31555"
 msgid "Embuary Info - Top Rated Movies"
-msgstr "Embuary Info - Películas mejor valoradas en TMDb"
+msgstr "Embuary Info - Películas Mejor Valoradas en TMDb"
 
 msgctxt "#31556"
 msgid "Embuary Info - Upcoming Movies"
-msgstr "Embuary Info - Próximas películas"
+msgstr "Embuary Info - Próximas Películas"
 
 msgctxt "#31557"
 msgid "Embuary Info - Now Playing Movies"
-msgstr "Embuary Info - Película en reproducción"
+msgstr "Embuary Info - Película en Reproducción"
 
 msgctxt "#31558"
 msgid "Embuary Info - Movies Trending This Week"
-msgstr "Embuary Info - Películas tendencia esta semana"
+msgstr "Embuary Info - Películas Tendencia Esta Semana"
 
 msgctxt "#31559"
 msgid "Embuary Info - Popular TV Shows"
-msgstr "Embuary Info - Programas de TV populares"
+msgstr "Embuary Info - Programas de TV Populares"
 
 msgctxt "#31560"
 msgid "Embuary Info - Top Rated TV Shows"
-msgstr "Embuary Info - Programas de TV mejor valoradas en TMDb"
+msgstr "Embuary Info - Programas de TV Mejor Valoradas en TMDb"
 
 msgctxt "#31561"
 msgid "Embuary Info - Airing Today TV Shows"
-msgstr "Embuary Info - Programas de TV en emisión hoy"
+msgstr "Embuary Info - Programas de TV en Emisión Hoy"
 
 msgctxt "#31562"
 msgid "Embuary Info - Currently Airing TV Shows"
-msgstr "Embuary Info - Programas de TV en emisión actualmente"
+msgstr "Embuary Info - Programas de TV en Emisión Actualmente"
 
 msgctxt "#31563"
 msgid "Embuary Info - TV Shows Trending This Week"
-msgstr "Embuary Info - Programas de TV tendencia esta semana"
+msgstr "Embuary Info - Programas de TV Tendencia Esta Semana"
 
 msgctxt "#31564"
 msgid "TMDb Helper - Next Aired: All Items"
-msgstr "TMDb Helper - Próxima emisión: Todos los elementos"
+msgstr "TMDb Helper - Próxima Emisión: Todos los Elementos"
 
 msgctxt "#31565"
 msgid "TMDb Helper - Next Aired: Next Week"
-msgstr "TMDb Helper - Próxima emisión: Próxima semana"
+msgstr "TMDb Helper - Próxima Emisión: Próxima Semana"
 
 msgctxt "#31566"
 msgid "TMDb Helper - Next Aired: Today"
-msgstr "TMDb Helper - Próxima emisión: Hoy"
+msgstr "TMDb Helper - Próxima Emisión: Hoy"
 
 msgctxt "#31567"
 msgid "Embuary Info - Next Aired: Next 7 Days"
-msgstr "Embuary Info - Próxima emisión: Próximos 7 Días"
+msgstr "Embuary Info - Próxima Emisión: Próximos 7 Días"
 
 msgctxt "#31568"
 msgid "Embuary Info - Next Aired: Today"
-msgstr "Embuary Info - Próxima emisión: Hoy"
+msgstr "Embuary Info - Próxima Emisión: Hoy"
 
 msgctxt "#31569"
 msgid "Default Amber Background"
-msgstr "Fondo predeterminado de Amber"
+msgstr "Fondo por Defecto de Amber"
 
 msgctxt "#31570"
 msgid "Default Addons Background"
-msgstr "Fondo predeterminado para add-ons"
+msgstr "Fondo por Defecto para Addons"
 
 msgctxt "#31571"
 msgid "Default Videos Background"
-msgstr "Fondo predeterminado para vídeos"
+msgstr "Fondo por Defecto para Vídeos"
 
 msgctxt "#31572"
 msgid "Default Movies Background"
-msgstr "Fondo predeterminado para películas"
+msgstr "Fondo por Defecto para Películas"
 
 msgctxt "#31573"
 msgid "Default TV Shows Background"
-msgstr "Fondo predeterminado para Programas de TV"
+msgstr "Fondo por Defecto para Programas de TV"
 
 msgctxt "#31574"
 msgid "Default Music Videos Background"
-msgstr "Fondo predeterminado para vídeos musicales"
+msgstr "Fondo por Defecto para Vídeos Musicales"
 
 msgctxt "#31575"
 msgid "Default Music Background"
-msgstr "Fondo predeterminado para música"
+msgstr "Fondo por Defecto para Música"
 
 msgctxt "#31576"
 msgid "Default Pictures Background"
-msgstr "Fondo predeterminado para fotos"
+msgstr "Fondo por Defecto para Fotos"
 
 msgctxt "#31577"
 msgid "Default Weather Background"
-msgstr "Fondo predeterminado para meteorología"
+msgstr "Fondo por Defecto para Meteorología"
 
 msgctxt "#31578"
 msgid "Default Games Background"
-msgstr "Fondo predeterminado para juegos"
+msgstr "Fondo por Defecto para Juegos"
 
 msgctxt "#31579"
 msgid "Default Favourites Background"
-msgstr "Fondo predeterminado para favoritos"
+msgstr "Fondo por Defecto para Favoritos"
 
 msgctxt "#31580"
 msgid "Default Search Background"
-msgstr "Fondo predeterminado para búsqueda"
+msgstr "Fondo por Defecto para Búsqueda"
 
 msgctxt "#31581"
 msgid "Default Power Background"
-msgstr "Fondo predeterminado para energía"
+msgstr "Fondo por Defecto para Energía"
 
 msgctxt "#31582"
 msgid "Default PVR Background"
-msgstr "Fondo predeterminado para PVR"
+msgstr "Fondo por Defecto para PVR"
 
 msgctxt "#31583"
 msgid "Default PVR Radio Background"
-msgstr "Fondo predeterminado para Radio PVR"
+msgstr "Fondo por Defecto para Radio PVR"
 
 msgctxt "#31584"
 msgid "Default Settings Background"
-msgstr "Fondo predeterminado para ajustes"
+msgstr "Fondo por Defecto para Ajustes"
 
 msgctxt "#31585"
 msgid "Delete Favourites Menu Item?"
-msgstr "¿Eliminar elemento del menú favoritos?"
+msgstr "¿Eliminar Elemento del Menú Favoritos?"
 
 msgctxt "#31586"
 msgid "Are you sure you want to remove the Favourites menu item?[CR]If you want to create it again, either restore the menu item[CR]Or use the custom action start_favourites for your desired menu item."
-msgstr "¿Está seguro de que desea eliminar el elemento del menú favoritos?[CR]Si quieres crearlo de nuevo, restaure el elemento de menú[CR]O utilice la acción personalizada start_favourites para el elemento de menú deseado."
+msgstr "¿Quitar el elemento del menú Favoritos?[CR]Para volver a crearlo, restaurar el elemento del menú[CR]o usar la acción personalizada start_favourites en el elemento del menú deseado."
 
 msgctxt "#31587"
 msgid "Common Shortcut"
-msgstr "Acceso directo común"
+msgstr "Acceso Directo Común"
 
 msgctxt "#31588"
 msgid "Party Mode (Music Videos)"
-msgstr "Modo fiesta (Vídeo musical)"
+msgstr "Modo Fiesta (Vídeo Musical)"
 
 msgctxt "#31589"
 msgid "Random Music Videos Fanart"
-msgstr "Fanart para vídeos musicales aleatorio"
+msgstr "Fanart para Vídeos Musicales Aleatorio"
 
 msgctxt "#31590"
 msgid "Random Video or Music Node Fanart"
-msgstr "Fanart para nodos de vídeo o música aleatorio"
+msgstr "Fanart para Nodos de Vídeo o Música Aleatorio"
 
 msgctxt "#31591"
 msgid "Movie Node Statistics"
-msgstr "Estadísticas del nodo de películas"
+msgstr "Estadísticas del Nodo de Películas"
 
 msgctxt "#31592"
 msgid "TV Show Node Statistics"
-msgstr "Estadísticas del nodo del programa de TV"
+msgstr "Estadísticas del Nodo del Programa de TV"
 
 msgctxt "#31593"
 msgid "Music Video Node Statistics"
-msgstr "Estadísticas del nodo de vídeos musicales"
+msgstr "Estadísticas del Nodo de Vídeos Musicales"
 
 msgctxt "#31594"
 msgid "Artist Node Statistics"
-msgstr "Estadísticas del nodo de artista"
+msgstr "Estadísticas del Nodo de Artista"
 
 msgctxt "#31595"
 msgid "Album Node Statistics"
-msgstr "Estadísticas del nodo de álbumes"
+msgstr "Estadísticas del Nodo de Álbumes"
 
 msgctxt "#31596"
 msgid "Song Node Statistics"
-msgstr "Estadísticas del nodo de canciones"
+msgstr "Estadísticas del Nodo de Canciones"
 
 msgctxt "#31597"
 msgid "Random Movie fanart (Kodi)"
@@ -1451,7 +1451,7 @@ msgstr "Fanart aleatorio (Kodi)"
 
 msgctxt "#31602"
 msgid "Default LibreELEC Background"
-msgstr "Fondo predeterminado de LibreELEC"
+msgstr "Fondo por Defecto de LibreELEC"
 
 msgctxt "#31603"
 msgid "Number of Playlist/Node Fanarts to use as Background"
@@ -1459,11 +1459,11 @@ msgstr "Número de fanarts de Lista/Nodo a utilizar como fondo"
 
 msgctxt "#31604"
 msgid "Playlist/Node Fanart Background Limit"
-msgstr "Límite de fondo de fanart para Listas/Nodos"
+msgstr "Límite de Fondo de Fanart para Listas/Nodos"
 
 msgctxt "#31605"
 msgid "Custom Shelf"
-msgstr "Widget personalizado"
+msgstr "Widget Personalizado"
 
 msgctxt "#31606"
 msgid "Tall List"
@@ -1475,15 +1475,15 @@ msgstr "Panel 2"
 
 msgctxt "#31608"
 msgid "Big Panel 2"
-msgstr "Panel grande 2"
+msgstr "Panel Grande 2"
 
 msgctxt "#31609"
 msgid "Shelves Position"
-msgstr "Posición de widgets"
+msgstr "Posición de Widgets"
 
 msgctxt "#31610"
 msgid "Artwork Type"
-msgstr "Tipo de ilustración"
+msgstr "Tipo de Arte"
 
 msgctxt "#31611"
 msgid "Poster"
@@ -1503,15 +1503,15 @@ msgstr "Baja"
 
 msgctxt "#31615"
 msgid "Label on Shelf Item"
-msgstr "Etiqueta en elemento widget"
+msgstr "Etiqueta en Elemento Widget"
 
 msgctxt "#31616"
 msgid "Shelf Sort Method"
-msgstr "Método de ordenación"
+msgstr "Método de Ordenación"
 
 msgctxt "#31617"
 msgid "Shelf Sort Direction"
-msgstr "Dirección de ordenación"
+msgstr "Dirección de Ordenación"
 
 msgctxt "#31618"
 msgid "Shelf Item Limit"
@@ -1535,27 +1535,27 @@ msgstr "Clear Art"
 
 msgctxt "#31623"
 msgid "Disc Art"
-msgstr "Arte de disco"
+msgstr "Arte de Disco"
 
 msgctxt "#31624"
 msgid "Character Art"
-msgstr "Arte de personajes"
+msgstr "Arte de Personajes"
 
 msgctxt "#31625"
 msgid "TV Show Status"
-msgstr "Estado del programa de TV"
+msgstr "Estado del Programa de TV"
 
 msgctxt "#31626"
 msgid "Number of Episodes"
-msgstr "Número de episodios"
+msgstr "Número de Episodios"
 
 msgctxt "#31627"
 msgid "Number of Watched Episodes"
-msgstr "Número de episodios vistos"
+msgstr "Número de Episodios Vistos"
 
 msgctxt "#31628"
 msgid "Enable Label Scrolling"
-msgstr "Activar deslizamiento de etiqueta"
+msgstr "Activar Deslizamiento de Etiqueta"
 
 msgctxt "#31629"
 msgid "Show Text under artwork"
@@ -1563,11 +1563,11 @@ msgstr "Mostrar texto debajo de obra de arte"
 
 msgctxt "#31630"
 msgid "Automatic Scroll Time (seconds)"
-msgstr "Tiempo de desplazamiento automático (segundos)"
+msgstr "Tiempo de Desplazamiento Automático (segundos)"
 
 msgctxt "#31631"
 msgid "Automatic Scroll Time"
-msgstr "Tiempo de desplazamiento automático"
+msgstr "Tiempo de Desplazamiento Automático"
 
 msgctxt "#31632"
 msgid "Simple List"
@@ -1575,7 +1575,7 @@ msgstr "Lista Simple"
 
 msgctxt "#31633"
 msgid "Disable Simple List View"
-msgstr "Desactivar vista de Lista Simple"
+msgstr "Desactivar Vista de Lista Simple"
 
 msgctxt "#31634"
 msgid "High"
@@ -1583,7 +1583,7 @@ msgstr "Alta"
 
 msgctxt "#31635"
 msgid "Customize Bottom Shortcuts"
-msgstr "Personalizar accesos directos inferiores"
+msgstr "Personalizar Accesos Directos Inferiores"
 
 msgctxt "#31636"
 msgid "Shortcuts"
@@ -1591,7 +1591,7 @@ msgstr "Accesos directos"
 
 msgctxt "#31637"
 msgid "Enable Bottom Shortcuts"
-msgstr "Activar accesos directos inferiores"
+msgstr "Activar Accesos Directos Inferiores"
 
 msgctxt "#31638"
 msgid "Show Bottom Shortcuts for this Menu Item"
@@ -1599,11 +1599,11 @@ msgstr "Mostrar accesos directos inferiores para este elemento de menú"
 
 msgctxt "#31639"
 msgid "Short Daily Weather"
-msgstr "Meteorología diaria en formato corto"
+msgstr "Meteorología Diaria en Formato Corto"
 
 msgctxt "#31640"
 msgid "Short Hourly Weather"
-msgstr "Meteorología cada hora en formato corto"
+msgstr "Meteorología Cada Hora en Formato Corto"
 
 msgctxt "#31641"
 msgid "Surprise Me"
@@ -1623,15 +1623,15 @@ msgstr "Sorpréndeme (Vídeo musical)"
 
 msgctxt "#31645"
 msgid "Make Default Menu Item"
-msgstr "Hacer elemento de menú predeterminado"
+msgstr "Hacer Elemento de Menú por Defecto"
 
 msgctxt "#31646"
 msgid "Current Default Menu Item"
-msgstr "Elemento de menú predeterminado actual"
+msgstr "Elemento de Menú por Defecto Actual"
 
 msgctxt "#31647"
 msgid "Enable Choosing Default Menu Item"
-msgstr "Activar selección de elemento de menú predeterminado"
+msgstr "Activar Selección de Elemento de Menú por Defecto"
 
 msgctxt "#31648"
 msgid "Right List"
@@ -1643,7 +1643,7 @@ msgstr "Décadas"
 
 msgctxt "#31650"
 msgid "Show Information Popup"
-msgstr "Mostrar ventana de información emergente"
+msgstr "Mostrar Ventana de Información Emergente"
 
 msgctxt "#31651"
 msgid "Center shelf items on screen"
@@ -1651,31 +1651,31 @@ msgstr "Centrar elementos de widget en pantalla"
 
 msgctxt "#31652"
 msgid "Select Information Popup Delay (in seconds)"
-msgstr "Seleccione tiempo de aparición de información (segundos)"
+msgstr "Seleccionar Tiempo de Aparición de la Información (en Segundos)"
 
 msgctxt "#31653"
 msgid "Information Popup Delay"
-msgstr "Retraso de ventana emergente de información"
+msgstr "Retraso de Ventana Emergente de Información"
 
 msgctxt "#31654"
 msgid "Show Information for Shelves"
-msgstr "Mostrar widgets de información"
+msgstr "Mostrar Widgets de Información"
 
 msgctxt "#31901"
 msgid "36 Hour Forecast"
-msgstr "Pronóstico de 36 horas"
+msgstr "Pronóstico de 36 Horas"
 
 msgctxt "#31902"
 msgid "Hourly Forecast"
-msgstr "Pronóstico por hora"
+msgstr "Pronóstico por Hora"
 
 msgctxt "#31903"
 msgid "Weekend Forecast"
-msgstr "Pronóstico fin de semana"
+msgstr "Pronóstico Fin de Semana"
 
 msgctxt "#31904"
 msgid "10 Day Forecast"
-msgstr "Pronóstico de 10 días"
+msgstr "Pronóstico de 10 Días"
 
 msgctxt "#31920"
 msgid "Disable all Home shelves"
@@ -1683,11 +1683,11 @@ msgstr "Desactivar todos los widgets de inicio"
 
 msgctxt "#31936"
 msgid "Enable Skin Shortcuts"
-msgstr "Activar accesos directos del skin"
+msgstr "Activar Accesos Directos del Skin"
 
 msgctxt "#31937"
 msgid "Enable Up Next Notifications"
-msgstr "Activar notificaciones de Up Next"
+msgstr "Activar Notificaciones de Up Next"
 
 msgctxt "#31938"
 msgid "Enable Global Search"
@@ -1731,7 +1731,7 @@ msgstr "Ocultar OSD de música durante reproducción"
 
 msgctxt "#31951"
 msgid "Use default background for sub windows"
-msgstr "Usar fondo predeterminado para subventanas"
+msgstr "Usar fondo por defecto para subventanas"
 
 msgctxt "#31952"
 msgid "Show Artist Fanart background with Music Visualisation"
@@ -1756,12 +1756,12 @@ msgstr "Obtener tema"
 
 msgctxt "#31957"
 msgid "Hide Update library button from home submenu"
-msgstr "Ocultar botón actualizar biblioteca del submenú de inicio"
+msgstr "Ocultar botón actualizar colección del submenú de inicio"
 
 #. view label
 msgctxt "#31958"
 msgid "Big Panel"
-msgstr "Panel grande"
+msgstr "Panel Grande"
 
 msgctxt "#31959"
 msgid "Go fullscreen on music playback"
@@ -1808,7 +1808,7 @@ msgstr "Mostrar info"
 
 msgctxt "#31969"
 msgid "Use Artist Slideshow Addon Fanart with Music Visualisation"
-msgstr "Usar add-on Fanart Artist Slideshow con visualización de música"
+msgstr "Usar el Fanart del Addon Artist Slideshow con la Visualización de Música"
 
 msgctxt "#31970"
 msgid "Push down for Gallery"
@@ -1845,7 +1845,7 @@ msgstr "Inicio rápido"
 
 msgctxt "#31978"
 msgid "Show library info on Home"
-msgstr "Mostrar información de biblioteca en ventana de inicio"
+msgstr "Mostrar información de colección en ventana de inicio"
 
 msgctxt "#31979"
 msgid "Loading..."
@@ -1861,7 +1861,7 @@ msgstr "Ocultar indicadores de visto"
 
 msgctxt "#31982"
 msgid "Shelf items populate more slowly on some systems. By default, skin waits for them to be ready and presents Home screen afterwards.[CR][CR]This option skips this step and presents Home page immediately. Shelf items will appear with a delay, depending on a speed of your system."
-msgstr "Los elementos del widget se llenan más lentamente en algunos sistemas. De forma predeterminada, el skin espera a que estén listos y luego presenta la pantalla de inicio.[CR][CR]Esta opción omite este paso y muestra la página de inicio inmediatamente. Los elementos del widget aparecerán con cierto retraso, dependiendo de la velocidad de tu sistema."
+msgstr "Los elementos de los widgets tardan más en cargarse en algunos sistemas. Por defecto, el skin espera a que estén listos y después muestra la pantalla de inicio.[CR][CR]Esta opción omite este paso y muestra la pantalla de inicio inmediatamente. Los elementos de los widgets aparecerán con cierto retraso, según la velocidad del sistema."
 
 msgctxt "#31983"
 msgid "Choose from menu"
@@ -1877,7 +1877,7 @@ msgstr "Avanzado"
 
 msgctxt "#31986"
 msgid "Use default background for Home window"
-msgstr "Usar fondo predeterminado para ventana de inicio"
+msgstr "Usar fondo por defecto para ventana de inicio"
 
 msgctxt "#31987"
 msgid "Random"
@@ -1889,7 +1889,7 @@ msgstr "Menú"
 
 msgctxt "#31989"
 msgid "Quit button function"
-msgstr "Función del botón Salir"
+msgstr "Función del botón salir"
 
 msgctxt "#31991"
 msgid "Show video player/music visualization in background"
@@ -1901,7 +1901,7 @@ msgstr "Miniaturas de banners (anchas)"
 
 msgctxt "#31993"
 msgid "Not used - click to customize"
-msgstr "Sin uso - haga clic para personalizar"
+msgstr "Sin uso - hacer clic para personalizar"
 
 msgctxt "#31994"
 msgid "Use vertical main menu"
@@ -1933,27 +1933,27 @@ msgstr "Ocultar iconos"
 
 msgctxt "#32002"
 msgid "Hide Games"
-msgstr "Ocultar juegos"
+msgstr "Ocultar Juegos"
 
 msgctxt "#32003"
 msgid "Game Settings"
-msgstr "Ajustes de juegos"
+msgstr "Ajustes de Juegos"
 
 msgctxt "#32004"
 msgid "Toggle Subtitle"
-msgstr "Cambiar subtítulos"
+msgstr "Cambiar Subtítulos"
 
 msgctxt "#32005"
 msgid "AB: Select Artwork"
-msgstr "AB: Seleccionar arte"
+msgstr "AB: Seleccionar Arte"
 
 msgctxt "#32006"
 msgid "AB: All Artwork"
-msgstr "AB: Todo el arte"
+msgstr "AB: Todo el Arte"
 
 msgctxt "#32007"
 msgid "Special Features"
-msgstr "Características especiales"
+msgstr "Características Especiales"
 
 msgctxt "#32008"
 msgid "Enable Special Features"
@@ -1961,11 +1961,11 @@ msgstr "Activar Special Features"
 
 msgctxt "#32009"
 msgid "Next Episode"
-msgstr "Siguiente episodio"
+msgstr "Siguiente Episodio"
 
 msgctxt "#32010"
 msgid "Latest Episode"
-msgstr "Último episodio"
+msgstr "Último Episodio"
 
 msgctxt "#32011"
 msgid "Airs"
@@ -1973,23 +1973,23 @@ msgstr "Emitidos"
 
 msgctxt "#32013"
 msgid "Next Airing Episodes"
-msgstr "Episodios en emisión próximamente"
+msgstr "Episodios en Emisión Próximamente"
 
 msgctxt "#32014"
 msgid "Search Results for: "
-msgstr "Resultados de búsqueda para: "
+msgstr "Resultados de Búsqueda para: "
 
 msgctxt "#32015"
 msgid "Show Only Local Info "
-msgstr "Mostrar solo información local "
+msgstr "Mostrar Solo Información Local "
 
 msgctxt "#32016"
 msgid "Extended Info"
-msgstr "Info extendida"
+msgstr "Info Extendida"
 
 msgctxt "#32017"
 msgid "Search in Local Library"
-msgstr "Buscar en biblioteca local"
+msgstr "Buscar en Colección Local"
 
 msgctxt "#32018"
 msgid "Search online in TMDb"
@@ -1997,7 +1997,7 @@ msgstr "Buscar en TMDb"
 
 msgctxt "#32020"
 msgid "Hide Second Label in List Views"
-msgstr "Ocultar segunda etiqueta en vistas del tipo lista"
+msgstr "Ocultar Segunda Etiqueta en Vistas del Tipo Lista"
 
 msgctxt "#32021"
 msgid "Added:"
@@ -2009,59 +2009,59 @@ msgstr "Reproducciones:"
 
 msgctxt "#32023"
 msgid "Last Played:"
-msgstr "Última reproducción:"
+msgstr "Última Reproducción:"
 
 msgctxt "#32024"
 msgid "New Search"
-msgstr "Nueva búsqueda"
+msgstr "Nueva Búsqueda"
 
 msgctxt "#32025"
 msgid "Movies Starring"
-msgstr "Películas protagonizadas"
+msgstr "Películas Protagonizadas"
 
 msgctxt "#32026"
 msgid "Movies Directed by"
-msgstr "Películas dirigidas por"
+msgstr "Películas Dirigidas por"
 
 msgctxt "#32027"
 msgid "TV Shows Starring"
-msgstr "Programas de TV protagonizados"
+msgstr "Programas de TV Protagonizados"
 
 msgctxt "#32028"
 msgid "TV Shows Directed by"
-msgstr "Programas de TV dirigidos por"
+msgstr "Programas de TV Dirigidos por"
 
 msgctxt "#32029"
 msgid "Movies with Genre"
-msgstr "Películas del género"
+msgstr "Películas del Género"
 
 msgctxt "#32030"
 msgid "TV Shows with Genre"
-msgstr "Programas de TV con género"
+msgstr "Programas de TV con Género"
 
 msgctxt "#32031"
 msgid "Movies from Studio"
-msgstr "Películas del estudio"
+msgstr "Películas del Estudio"
 
 msgctxt "#32032"
 msgid "TV Shows from Studio"
-msgstr "Programas de TV del estudio"
+msgstr "Programas de TV del Estudio"
 
 msgctxt "#32033"
 msgid "Movies from Year"
-msgstr "Películas del año"
+msgstr "Películas del Año"
 
 msgctxt "#32034"
 msgid "TV Shows from Year"
-msgstr "Programas de TV del año"
+msgstr "Programas de TV del Año"
 
 msgctxt "#32035"
 msgid "Movies from Country"
-msgstr "Películas del país"
+msgstr "Películas del País"
 
 msgctxt "#32036"
 msgid "Music Videos by Artist"
-msgstr "Vídeo musical del artista"
+msgstr "Vídeo Musical del Artista"
 
 msgctxt "#32037"
 msgid "YouTube videos about"
@@ -2069,7 +2069,7 @@ msgstr "Vídeos de YouTube acerca de"
 
 msgctxt "#32038"
 msgid "Enable Touch/Mouse Buttons"
-msgstr "Activar táctil/botones de ratón"
+msgstr "Activar Táctil/Botones de Ratón"
 
 msgctxt "#32039"
 msgid "Timeshift"
@@ -2077,15 +2077,15 @@ msgstr "Timeshift"
 
 msgctxt "#32040"
 msgid "Enable Kiosk Mode"
-msgstr "Activar modo kiosko"
+msgstr "Activar Modo Kiosko"
 
 msgctxt "#32042"
 msgid "Next Episodes"
-msgstr "Próximos episodios"
+msgstr "Próximos Episodios"
 
 msgctxt "#32043"
 msgid "Customize Home Menu and Shelves"
-msgstr "Personalizar menú de inicio y widgets"
+msgstr "Personalizar Menú de Inicio y Widgets"
 
 msgctxt "#32044"
 msgid "Submenu"
@@ -2117,23 +2117,23 @@ msgstr "Grabador IPTV"
 
 msgctxt "#32051"
 msgid "IPTV Recorder Recordings"
-msgstr "Grabaciones de grabador IPTV"
+msgstr "Grabaciones de Grabador IPTV"
 
 msgctxt "#32052"
 msgid "Show Video Info on Pause"
-msgstr "Mostrar información de vídeo en pausa"
+msgstr "Mostrar Información de Vídeo en Pausa"
 
 msgctxt "#32053"
 msgid "Show Two Shelves Together"
-msgstr "Mostrar dos widgets juntos"
+msgstr "Mostrar Dos Widgets Juntos"
 
 msgctxt "#32054"
 msgid "Use Larger Font"
-msgstr "Usar fuente más grande"
+msgstr "Usar Fuente Más Grande"
 
 msgctxt "#32055"
 msgid "Use Wraparound Navigation"
-msgstr "Usar navegación continua"
+msgstr "Usar Navegación Continua"
 
 msgctxt "#32056"
 msgid "Show more items on List Views"
@@ -2141,15 +2141,15 @@ msgstr "Mostrar más elementos en vistas de lista"
 
 msgctxt "#32057"
 msgid "Show Season/Episode Numbers"
-msgstr "Mostrar números de temporada/episodio"
+msgstr "Mostrar Números de Temporada/Episodio"
 
 msgctxt "#32058"
 msgid "Show Episode Thumb"
-msgstr "Mostrar miniatura de episodio"
+msgstr "Mostrar Miniatura de Episodio"
 
 msgctxt "#32059"
 msgid "Disable Tall List View"
-msgstr "Desactivar vista de Lista Alta"
+msgstr "Desactivar Vista de Lista Alta"
 
 msgctxt "#32060"
 msgid "Tall List"
@@ -2157,19 +2157,19 @@ msgstr "Lista Alta"
 
 msgctxt "#32061"
 msgid "Set Default Background"
-msgstr "Establecer fondo predeterminado"
+msgstr "Establecer Fondo por Defecto"
 
 msgctxt "#32062"
 msgid "Set Favourite Addons for Shelf"
-msgstr "Establecer add-ons favoritos para widget"
+msgstr "Establecer Addons Favoritos para Widget"
 
 msgctxt "#32063"
 msgid "Select Favourite Addons"
-msgstr "Seleccionar add-ons favoritos"
+msgstr "Seleccionar Addons Favoritos"
 
 msgctxt "#32064"
 msgid "Backup/Restore"
-msgstr "Copia de seguridad/Restaurar"
+msgstr "Copia de Seguridad/Restaurar"
 
 msgctxt "#32065"
 msgid "Backup"
@@ -2181,11 +2181,11 @@ msgstr "Restaurar"
 
 msgctxt "#32067"
 msgid "Configure Backup addon"
-msgstr "Configurar complemento de copia de seguridad"
+msgstr "Configurar Addon de copia de seguridad"
 
 msgctxt "#32068"
 msgid "Show Fanart"
-msgstr "Mostrar fanart"
+msgstr "Mostrar Fanart"
 
 msgctxt "#32069"
 msgid "Files"
@@ -2193,15 +2193,15 @@ msgstr "Archivos"
 
 msgctxt "#32070"
 msgid "Place Background Name in Top Bar"
-msgstr "Colocar nombre del fondo en la barra superior"
+msgstr "Colocar Nombre del Fondo en la Barra Superior"
 
 msgctxt "#32071"
 msgid "Enable Alphabet Strip"
-msgstr "Activar movimiento por letra"
+msgstr "Activar Movimiento por Letra"
 
 msgctxt "#32072"
 msgid "Enable Autocompletion for Virtual Keyboard"
-msgstr "Activar autocompletado para teclado virtual"
+msgstr "Activar Autocompletado para Teclado Virtual"
 
 msgctxt "#32073"
 msgid "Budget"
@@ -2217,15 +2217,15 @@ msgstr "Premios"
 
 msgctxt "#32076"
 msgid "Show Watched Items in Recent Shelves"
-msgstr "Mostrar elementos vistos en widgets recientes"
+msgstr "Mostrar Elementos Vistos en Widgets Recientes"
 
 msgctxt "#32077"
 msgid "RT Total Critics Reviews"
-msgstr "Reseñas de críticas totales RT"
+msgstr "Reseñas de Críticas Totales RT"
 
 msgctxt "#32078"
 msgid "RT Fresh Reviews"
-msgstr "Críticas recientes RT"
+msgstr "Críticas Recientes RT"
 
 msgctxt "#32079"
 msgid "RT Rotten Reviews"
@@ -2233,11 +2233,11 @@ msgstr "Reseñas Rotten RT"
 
 msgctxt "#32080"
 msgid "RT Critics' Consensus"
-msgstr "Consenso de la crítica RT"
+msgstr "Consenso de la Crítica RT"
 
 msgctxt "#32081"
 msgid "RT Total User Reviews"
-msgstr "Reseñas de usuarios totales RT"
+msgstr "Reseñas de Usuarios Totales RT"
 
 msgctxt "#32082"
 msgid "Birthday"
@@ -2257,11 +2257,11 @@ msgstr "Murió el"
 
 msgctxt "#32086"
 msgid "Also Known As"
-msgstr "También conocido como"
+msgstr "También Conocido como"
 
 msgctxt "#32087"
 msgid "Cast in Movies"
-msgstr "Reparto en películas"
+msgstr "Reparto en Películas"
 
 msgctxt "#32088"
 msgid "Cast in TV Shows"
@@ -2269,7 +2269,7 @@ msgstr "Reparto en Programas de TV"
 
 msgctxt "#32089"
 msgid "Crew in Movies"
-msgstr "Equipo en películas"
+msgstr "Equipo en Películas"
 
 msgctxt "#32090"
 msgid "Crew in TV Shows"
@@ -2285,19 +2285,19 @@ msgstr "Programas de TV en TMDb"
 
 msgctxt "#32093"
 msgid "Movies in Local DB"
-msgstr "Películas en BD local"
+msgstr "Películas en BD Local"
 
 msgctxt "#32094"
 msgid "TV Shows in Local DB"
-msgstr "Programas de TV en BD local"
+msgstr "Programas de TV en BD Local"
 
 msgctxt "#32095"
 msgid "Reboot to Android"
-msgstr "Reiniciar a android"
+msgstr "Reiniciar a Android"
 
 msgctxt "#32096"
 msgid "Episodes Starring"
-msgstr "Episodios protagonizados por"
+msgstr "Episodios Protagonizados por"
 
 msgctxt "#32097"
 msgid "Movies in the"
@@ -2305,7 +2305,7 @@ msgstr "Películas en"
 
 msgctxt "#32098"
 msgid "Also Directed by"
-msgstr "También dirigidas por"
+msgstr "También Dirigidas por"
 
 msgctxt "#32099"
 msgid "Crew"
@@ -2329,7 +2329,7 @@ msgstr "Los miembros del reparto también aparecen en"
 
 msgctxt "#32104"
 msgid "Select Custom Lists to Display"
-msgstr "Seleccionar listas personalizadas a mostrar"
+msgstr "Seleccionar Listas Personalizadas a Mostrar"
 
 msgctxt "#32105"
 msgid "Similar"
@@ -2337,23 +2337,23 @@ msgstr "Similares"
 
 msgctxt "#32106"
 msgid "Featuring Cast Members"
-msgstr "Con miembros del reparto"
+msgstr "Con Miembros del Reparto"
 
 msgctxt "#32107"
 msgid "Video Info"
-msgstr "Info de vídeo"
+msgstr "Info de Vídeo"
 
 msgctxt "#32108"
 msgid "Select a Genre"
-msgstr "Selecciona un género"
+msgstr "Selecciona un Género"
 
 msgctxt "#32109"
 msgid "Select a Studio"
-msgstr "Selecciona un estudio"
+msgstr "Selecciona un Estudio"
 
 msgctxt "#32110"
 msgid "Select a Director"
-msgstr "Selecciona un director"
+msgstr "Selecciona un Director"
 
 msgctxt "#32111"
 msgid "Online TMDb Search"
@@ -2361,43 +2361,43 @@ msgstr "Búsqueda en TMDb"
 
 msgctxt "#32112"
 msgid "Local Search"
-msgstr "Búsqueda local"
+msgstr "Búsqueda Local"
 
 msgctxt "#32113"
 msgid "Select a Writer"
-msgstr "Selecciona un guionista"
+msgstr "Selecciona un Guionista"
 
 msgctxt "#32114"
 msgid "Movies Written by"
-msgstr "Películas escritas por"
+msgstr "Películas Escritas por"
 
 msgctxt "#32115"
 msgid "Select a Country"
-msgstr "Selecciona un país"
+msgstr "Selecciona un País"
 
 msgctxt "#32116"
 msgid "Episodes from Studio"
-msgstr "Episodios del estudio"
+msgstr "Episodios del Estudio"
 
 msgctxt "#32117"
 msgid "Episodes with Genre"
-msgstr "Episodios del género"
+msgstr "Episodios del Género"
 
 msgctxt "#32118"
 msgid "Episodes Written by"
-msgstr "Episodios escritos por"
+msgstr "Episodios Escritos por"
 
 msgctxt "#32119"
 msgid "Episodes Directed by"
-msgstr "Episodios dirigidos por"
+msgstr "Episodios Dirigidos por"
 
 msgctxt "#32120"
 msgid "AB: Download All Artwork"
-msgstr "AB: Descargar todo el arte"
+msgstr "AB: Descargar Todo el Arte"
 
 msgctxt "#32121"
 msgid "AB: Select Artwork"
-msgstr "AB: Seleccionar arte"
+msgstr "AB: Seleccionar Arte"
 
 msgctxt "#32122"
 msgid "Show Artwork Beef items in Context Menu"
@@ -2405,11 +2405,11 @@ msgstr "Mostrar elementos de Artwork Beef en menú contextual"
 
 msgctxt "#32123"
 msgid "Title Bar Options"
-msgstr "Opciones de la barra de título"
+msgstr "Opciones de la Barra de Título"
 
 msgctxt "#32124"
 msgid "Show Duration in Hours and Minutes"
-msgstr "Mostrar duración en horas y minutos"
+msgstr "Mostrar Duración en Horas y Minutos"
 
 msgctxt "#32125"
 msgid "Hour"
@@ -2429,7 +2429,7 @@ msgstr "Ajustes de Embuary Info"
 
 msgctxt "#32129"
 msgid "Guest Stars"
-msgstr "Estrellas invitadas"
+msgstr "Estrellas Invitadas"
 
 msgctxt "#32130"
 msgid "Posters"
@@ -2441,7 +2441,7 @@ msgstr "YouTube"
 
 msgctxt "#32132"
 msgid "Search for Trailer"
-msgstr "Buscar tráiler"
+msgstr "Buscar Tráiler"
 
 msgctxt "#32133"
 msgid "item in database"
@@ -2449,7 +2449,7 @@ msgstr "elemento en base de datos"
 
 msgctxt "#32134"
 msgid "Items in Database"
-msgstr "elementos en base de datos"
+msgstr "elementos en Base de Datos"
 
 msgctxt "#32135"
 msgid "Extras"
@@ -2461,11 +2461,11 @@ msgstr "Conocido por"
 
 msgctxt "#32137"
 msgid "Retail Release"
-msgstr "Fecha de estreno"
+msgstr "Fecha de Estreno"
 
 msgctxt "#32138"
 msgid "Region Release"
-msgstr "Fecha de estreno regional"
+msgstr "Fecha de Estreno Regional"
 
 msgctxt "#32139"
 msgid "Ended"
@@ -2485,7 +2485,7 @@ msgstr "En producción"
 
 msgctxt "#32143"
 msgid "Post Production"
-msgstr "Post producción"
+msgstr "Post Producción"
 
 msgctxt "#32144"
 msgid "Released"
@@ -2497,7 +2497,7 @@ msgstr "Cancelada"
 
 msgctxt "#32146"
 msgid "Returning Series"
-msgstr "Serie de regreso"
+msgstr "Serie de Regreso"
 
 msgctxt "#32147"
 msgid "Acting"
@@ -2537,27 +2537,27 @@ msgstr "Ajustes de TMDb Helper"
 
 msgctxt "#32156"
 msgid "Blur Background"
-msgstr "Difuminar fondo"
+msgstr "Difuminar Fondo"
 
 msgctxt "#32165"
 msgid "Use Poster for Blur"
-msgstr "Usar póster para difuminado"
+msgstr "Usar Póster para Difuminado"
 
 msgctxt "#32166"
 msgid "Customize Power Menu"
-msgstr "Personalizar menú de energía"
+msgstr "Personalizar Menú de Energía"
 
 msgctxt "#32167"
 msgid "Edit Library Data"
-msgstr "Editar datos de la biblioteca"
+msgstr "Editar Datos de la Colección"
 
 msgctxt "#32168"
 msgid "Select Search Categories"
-msgstr "Seleccionar categorías de búsqueda"
+msgstr "Seleccionar Categorías de Búsqueda"
 
 msgctxt "#32169"
 msgid "Select Search Categories to Enable"
-msgstr "Selecciona categorías de búsquedas a activar"
+msgstr "Selecciona Categorías de Búsquedas a Activar"
 
 msgctxt "#32170"
 msgid "By Title"
@@ -2593,15 +2593,15 @@ msgstr "Escrita por"
 
 msgctxt "#32178"
 msgid "Artists by Name"
-msgstr "Artistas por nombre"
+msgstr "Artistas por Nombre"
 
 msgctxt "#32179"
 msgid "Albums by Title"
-msgstr "Álbumes por título"
+msgstr "Álbumes por Título"
 
 msgctxt "#32180"
 msgid "Songs by Title"
-msgstr "Canciones por título"
+msgstr "Canciones por Título"
 
 msgctxt "#32181"
 msgid "By Artist"
@@ -2609,27 +2609,27 @@ msgstr "Del artista"
 
 msgctxt "#32182"
 msgid "YouTube by Title"
-msgstr "YouTube por título"
+msgstr "YouTube por Título"
 
 msgctxt "#32183"
 msgid "Known for Character"
-msgstr "Conocido por personaje"
+msgstr "Conocido por Personaje"
 
 msgctxt "#32184"
 msgid "Known for Department"
-msgstr "Conocido por departamento de"
+msgstr "Conocido por Departamento de"
 
 msgctxt "#32185"
 msgid "Known for Job"
-msgstr "Conocido por trabajo de"
+msgstr "Conocido por Trabajo de"
 
 msgctxt "#32186"
 msgid "Total Items in TMDb"
-msgstr "Total de elementos en TMDb"
+msgstr "Total de Elementos en TMDb"
 
 msgctxt "#32187"
 msgid "Total Movies in TMDb"
-msgstr "Total de películas en TMDb"
+msgstr "Total de Películas en TMDb"
 
 msgctxt "#32188"
 msgid "Total TV Shows in TMDb"
@@ -2637,43 +2637,43 @@ msgstr "Total de Programas de TV en TMDb"
 
 msgctxt "#32189"
 msgid "Items in TMDb as Cast"
-msgstr "Elementos en TMDb como reparto"
+msgstr "Elementos en TMDb como Reparto"
 
 msgctxt "#32190"
 msgid "Movies in TMDb as Cast"
-msgstr "Películas en TMDb como reparto"
+msgstr "Películas en TMDb como Reparto"
 
 msgctxt "#32191"
 msgid "TV Shows in TMDb as Cast"
-msgstr "Programas de TV en TMDb como reparto"
+msgstr "Programas de TV en TMDb como Reparto"
 
 msgctxt "#32192"
 msgid "Items in TMDb as Crew"
-msgstr "Elementos en TMDb como equipo"
+msgstr "Elementos en TMDb como Equipo"
 
 msgctxt "#32193"
 msgid "Movies in TMDb as Crew"
-msgstr "Películas en TMDb como equipo"
+msgstr "Películas en TMDb como Equipo"
 
 msgctxt "#32194"
 msgid "TV Shows in TMDb as Crew"
-msgstr "Programas de TV en TMDb como equipo"
+msgstr "Programas de TV en TMDb como Equipo"
 
 msgctxt "#32195"
 msgid "Total Items in Local Database"
-msgstr "Total de elementos en base de datos local"
+msgstr "Total de Elementos en Base de Datos Local"
 
 msgctxt "#32196"
 msgid "Movies in Local Database"
-msgstr "Películas en base de datos local"
+msgstr "Películas en Base de Datos Local"
 
 msgctxt "#32197"
 msgid "TV Shows in Local Database"
-msgstr "Programas de TV en base de datos local"
+msgstr "Programas de TV en Base de Datos Local"
 
 msgctxt "#32198"
 msgid "Episodes in Local Database"
-msgstr "Episodios en base de datos local"
+msgstr "Episodios en Base de Datos Local"
 
 msgctxt "#32199"
 msgid "Cast: Movies with"
@@ -2693,119 +2693,119 @@ msgstr "Equipo: Programas de TV con"
 
 msgctxt "#32203"
 msgid "Start at First Menu Item"
-msgstr "Comenzar en el primer elemento del menú"
+msgstr "Comenzar en el Primer Elemento del Menú"
 
 msgctxt "#32204"
 msgid "Set Default View"
-msgstr "Establecer vista predeterminada"
+msgstr "Establecer Vista por Defecto"
 
 msgctxt "#32205"
 msgid "Highlight Color"
-msgstr "Color de énfasis"
+msgstr "Color de Énfasis"
 
 msgctxt "#32206"
 msgid "Horizontal Menu Glow Bars Tint"
-msgstr "Color de barras luminosas de menú horizontal"
+msgstr "Color de Barras Luminosas de Menú Horizontal"
 
 msgctxt "#32207"
 msgid "Horizontal Menu Main Bar Tint"
-msgstr "Color de barra principal de menú horizontal"
+msgstr "Color de Barra Principal de Menú Horizontal"
 
 msgctxt "#32208"
 msgid "Vertical Menu/Submenu Background Tint"
-msgstr "Color de fondo del menú/submenú vertical"
+msgstr "Color de Fondo del Menú/Submenú Vertical"
 
 msgctxt "#32209"
 msgid "Top Bar Tint"
-msgstr "Color de barra superior"
+msgstr "Color de Barra Superior"
 
 msgctxt "#32210"
 msgid "Current Color Theme"
-msgstr "Tema de color actual"
+msgstr "Tema de Color Actual"
 
 msgctxt "#32211"
 msgid "Dialogs Background Tint"
-msgstr "Color de fondo de diálogos"
+msgstr "Color de Fondo de Diálogos"
 
 msgctxt "#32212"
 msgid "Regular Text Color"
-msgstr "Color de texto normal"
+msgstr "Color de Texto Normal"
 
 msgctxt "#32213"
 msgid "Focused Text Color"
-msgstr "Color de texto seleccionado"
+msgstr "Color de Texto Seleccionado"
 
 msgctxt "#32214"
 msgid "Selected Text Color"
-msgstr "Color de texto seleccionado"
+msgstr "Color de Texto Seleccionado"
 
 msgctxt "#32215"
 msgid "Shelves Background Tint"
-msgstr "Color de fondo de widgets"
+msgstr "Color de Fondo de Widgets"
 
 msgctxt "#32216"
 msgid "Use for All Tints"
-msgstr "Usar para todos los colores"
+msgstr "Usar para Todos los Colores"
 
 msgctxt "#32217"
 msgid "Keep Lists Focus Centered"
-msgstr "Mantener centrado elemento seleccionado en las listas"
+msgstr "Mantener Centrado Elemento Seleccionado en las Listas"
 
 msgctxt "#32218"
 msgid "Show Artist Logo In Music Visualization"
-msgstr "Mostrar logo del artista en visualización de música"
+msgstr "Mostrar Logo del Artista en Visualización de Música"
 
 msgctxt "#32219"
 msgid "Show Logo In Media Views"
-msgstr "Mostrar logo en vistas de contenido"
+msgstr "Mostrar Logo en Vistas de Contenido"
 
 msgctxt "#32220"
 msgid "Show Logo In Home Window"
-msgstr "Mostrar logo en ventana de inicio"
+msgstr "Mostrar Logo en Ventana de Inicio"
 
 msgctxt "#32221"
 msgid "Media Views Background Tint"
-msgstr "Color de fondo de vistas de contenido"
+msgstr "Color de Fondo de Vistas de Contenido"
 
 msgctxt "#32222"
 msgid "Enable Label Scrolling in List Views"
-msgstr "Activar desplazamiento de etiquetas en vistas de lista"
+msgstr "Activar Desplazamiento de Etiquetas en Vistas de Lista"
 
 msgctxt "#32223"
 msgid "Audio and Subtitle Info"
-msgstr "Info de audio y subtítulos"
+msgstr "Info de Audio y Subtítulos"
 
 msgctxt "#32224"
 msgid "Subtitle Button Opens Subtitle Settings in Video OSD"
-msgstr "El botón de subtítulos abre ajustes de subtítulos en OSD de vídeo"
+msgstr "El Botón de Subtítulos Abre Ajustes de Subtítulos en OSD de Vídeo"
 
 msgctxt "#32225"
 msgid "Disable Info Panel in List Views"
-msgstr "Desactivar panel de información en vistas de lista"
+msgstr "Desactivar Panel de Información en Vistas de Lista"
 
 msgctxt "#32226"
 msgid "TMDb Helper - Next Aired Episodes"
-msgstr "TMDb Helper - Próximos episodios"
+msgstr "TMDb Helper - Próximos Episodios"
 
 msgctxt "#32227"
 msgid "Embuary Info - Next Aired Episodes"
-msgstr "Embuary Info - Próximos episodios"
+msgstr "Embuary Info - Próximos Episodios"
 
 msgctxt "#32228"
 msgid "Only Search in Local Library"
-msgstr "Buscar solo en biblioteca local"
+msgstr "Buscar Solo en Colección Local"
 
 msgctxt "#32229"
 msgid "Hide Channel Groups"
-msgstr "Ocultar grupos de canales"
+msgstr "Ocultar Grupos de Canales"
 
 msgctxt "#32230"
 msgid "Select Displayed Ratings and Certification"
-msgstr "Seleccionar valoraciones y certificación a mostrar"
+msgstr "Seleccionar Valoraciones y Certificación a Mostrar"
 
 msgctxt "#32231"
 msgid "User Rating"
-msgstr "Valoración de usuario"
+msgstr "Valoración de Usuario"
 
 msgctxt "#32232"
 msgid "Ratings"
@@ -2817,35 +2817,35 @@ msgstr "Certificación"
 
 msgctxt "#32237"
 msgid "Up Next in"
-msgstr "A continuación en"
+msgstr "A Continuación en"
 
 msgctxt "#32238"
 msgid "Continue Watching in"
-msgstr "Continuar viendo en"
+msgstr "Continuar Viendo en"
 
 msgctxt "#32238"
 msgid "Next Episode in"
-msgstr "Próximo episodio en"
+msgstr "Próximo Episodio en"
 
 msgctxt "#32239"
 msgid "Hide Collection (Set) Marks"
-msgstr "Ocultar marcas de colección"
+msgstr "Ocultar Marcas de Colección"
 
 msgctxt "#32240"
 msgid "Disable Info Panel"
-msgstr "Desactivar panel de información"
+msgstr "Desactivar Panel de Información"
 
 msgctxt "#32241"
 msgid "Alternate List Layout"
-msgstr "Diseño de lista alternativo"
+msgstr "Diseño de Lista Alternativo"
 
 msgctxt "#32242"
 msgid "Larger Image"
-msgstr "Imagen más grande"
+msgstr "Imagen Más Grande"
 
 msgctxt "#32243"
 msgid "Alternate List Views Layout"
-msgstr "Diseño de vistas de lista alternativa"
+msgstr "Diseño de Vistas de Lista Alternativa"
 
 msgctxt "#32244"
 msgid "Albums by"
@@ -2857,7 +2857,7 @@ msgstr "Panel 2"
 
 msgctxt "#32246"
 msgid "Big Panel 2"
-msgstr "Panel grande 2"
+msgstr "Panel Grande 2"
 
 msgctxt "#32247"
 msgid "Disable Panel 2 view"
@@ -2869,7 +2869,7 @@ msgstr "Desactivar vista panel grande 2"
 
 msgctxt "#32249"
 msgid "Enable Statistics Line"
-msgstr "Activar línea de estadísticas"
+msgstr "Activar Línea de Estadísticas"
 
 msgctxt "#32250"
 msgid "Show Statistics line on Shelf"
@@ -2877,23 +2877,23 @@ msgstr "Mostrar línea de estadísticas en widget"
 
 msgctxt "#32251"
 msgid "Show Marks on Top Right"
-msgstr "Mostrar marcas en la parte superior derecha"
+msgstr "Mostrar Marcas en la Parte Superior Derecha"
 
 msgctxt "#32252"
 msgid "Hide Unwatched Episodes Marks"
-msgstr "Ocultar indicadores de episodios no vistos"
+msgstr "Ocultar Indicadores de Episodios No Vistos"
 
 msgctxt "#32253"
 msgid "Movies in library"
-msgstr "Películas en biblioteca"
+msgstr "Películas en colección"
 
 msgctxt "#32254"
 msgid "IMDb Top 250"
-msgstr "Las 250 mejores de IMDb"
+msgstr "Las 250 Mejores de IMDb"
 
 msgctxt "#32255"
 msgid "Missing Add-on"
-msgstr "Complemento que falta"
+msgstr "Addon que Falta"
 
 msgctxt "#32256"
 msgid "TMDb Helper"
@@ -2901,11 +2901,11 @@ msgstr "TMDb Helper"
 
 msgctxt "#32257"
 msgid "To enable this functionality, you need to install a very recent version of the add-on plugin.video.themoviedb.helper.[CR][CR]You can find it at https://github.com/jurialmunkey/plugin.video.themoviedb.helper."
-msgstr "Para activar esta funcionalidad, necesita instalar una versión más reciente del complemento plugin.video.themoviedb.helper.[CR][CR]Puede encontrarlo en https://github.com/jurialmunkey/plugin.video.themoviedb.helper."
+msgstr "Para activar esta funcionalidad, necesita instalar una versión más reciente del Addon plugin.video.themoviedb.helper.[CR][CR]Puede encontrarlo en https://github.com/jurialmunkey/plugin.video.themoviedb.helper."
 
 msgctxt "#32258"
 msgid "Use Embuary Helper for Playlist Backgrounds"
-msgstr "Usar Embuary Helper para fondos de listas de reproducción"
+msgstr "Usar Embuary Helper para Fondos de Listas de Reproducción"
 
 msgctxt "#32259"
 msgid "Backgrounds"
@@ -2917,27 +2917,27 @@ msgstr "No vistos"
 
 msgctxt "#32261"
 msgid "Use Embuary Helper for Statistics Line"
-msgstr "Usar Embuary Helper para línea de estadísticas"
+msgstr "Usar Embuary Helper para Línea de Estadísticas"
 
 msgctxt "#32262"
 msgid "Use Embuary Helper for Backgrounds"
-msgstr "Usar Embuary Helper para fondos"
+msgstr "Usar Embuary Helper para Fondos"
 
 msgctxt "#32263"
 msgid "Movie Collection Count"
-msgstr "Cantidad de películas en biblioteca"
+msgstr "Cantidad de Películas en Biblioteca"
 
 msgctxt "#32264"
 msgid "Show Fanart for Special Content"
-msgstr "Mostrar fanart para contenido especial"
+msgstr "Mostrar Fanart para Contenido Especial"
 
 msgctxt "#32265"
 msgid "Media Play Count"
-msgstr "Cantidad de reproducciones"
+msgstr "Número de Reproducciones del Contenido"
 
 msgctxt "#32266"
 msgid "Color Options"
-msgstr "Opciones de color"
+msgstr "Opciones de Color"
 
 msgctxt "#32267"
 msgid "Go To"
@@ -2945,23 +2945,23 @@ msgstr "Ir a"
 
 msgctxt "#32268"
 msgid "Show Three Shelves Together"
-msgstr "Mostrar tres widgets juntos"
+msgstr "Mostrar Tres Widgets Juntos"
 
 msgctxt "#32269"
 msgid "Configure Custom Shelf"
-msgstr "Configurar widget personalizado"
+msgstr "Configurar Widget Personalizado"
 
 msgctxt "#32270"
 msgid "Shift Fanart View Focus to the Right"
-msgstr "Desplazar foco de la vista fanart a la derecha"
+msgstr "Desplazar Foco de la Vista Fanart a la Derecha"
 
 msgctxt "#32271"
 msgid "Mouse/Touch-Friendly Alphabet Strip"
-msgstr "Tira alfabética táctil/ratón"
+msgstr "Tira Alfabética Táctil/Ratón"
 
 msgctxt "#32272"
 msgid "Use New Media Views Selector"
-msgstr "Usar nuevo selector de vistas"
+msgstr "Usar el Nuevo Selector de Vistas de Contenido"
 
 msgctxt "#32273"
 msgid "Skin Variables"
@@ -2969,19 +2969,19 @@ msgstr "Skin Variables"
 
 msgctxt "#32274"
 msgid "To enable this functionality, you need to install a very recent version of the add-on script.skinvariables.[CR][CR]You can find it at https://github.com/jurialmunkey/script.skinvariables."
-msgstr "Para activar esta funcionalidad, necesita instalar una versión reciente del complemento script.skinvariables.[CR][CR]Puede encontrarlo en https://github.com/jurialmunkey/script.skinvariables."
+msgstr "Para activar esta funcionalidad, necesita instalar una versión reciente del Addon script.skinvariables.[CR][CR]Puede encontrarlo en https://github.com/jurialmunkey/script.skinvariables."
 
 msgctxt "#32275"
 msgid "Configure Media Views"
-msgstr "Configurar vistas de contenido"
+msgstr "Configurar Vistas de Contenido"
 
 msgctxt "#32277"
 msgid "Three Rows with Larger Icons"
-msgstr "Tres filas con iconos más grandes"
+msgstr "Tres Filas con Iconos Más Grandes"
 
 msgctxt "#32278"
 msgid "Oscars Won"
-msgstr "Oscars ganados"
+msgstr "Oscars Ganados"
 
 msgctxt "#32279"
 msgid "Oscar Nominations"
@@ -2989,7 +2989,7 @@ msgstr "Nominaciones al Oscar"
 
 msgctxt "#32280"
 msgid "Golden Globes Won"
-msgstr "Globos de Oro ganados"
+msgstr "Globos de Oro Ganados"
 
 msgctxt "#32281"
 msgid "Golden Globe Nominations"
@@ -3001,43 +3001,43 @@ msgstr "Premios (Oscars/Globos de Oro)"
 
 msgctxt "#32283"
 msgid "Video Genre Fanart"
-msgstr "Fanart de géneros de vídeo"
+msgstr "Fanart de Géneros de Vídeo"
 
 msgctxt "#32284"
 msgid "Music Genre Fanart"
-msgstr "Fanart de géneros de música"
+msgstr "Fanart de Géneros de Música"
 
 msgctxt "#32285"
 msgid "Custom Path"
-msgstr "Ruta personalizada"
+msgstr "Ruta Personalizada"
 
 msgctxt "#32286"
 msgid "Reset Custom Path"
-msgstr "Restablecer ruta personalizada"
+msgstr "Restablecer Ruta Personalizada"
 
 msgctxt "#32287"
 msgid "Image Pack"
-msgstr "Paquete de imágenes"
+msgstr "Paquete de Imágenes"
 
 msgctxt "#32288"
 msgid "Enable Multiple Images per Genre"
-msgstr "Activar múltiples imágenes para cada género"
+msgstr "Activar Múltiples Imágenes para Cada Género"
 
 msgctxt "#32289"
 msgid "Match Poster Colors"
-msgstr "Coincidir con colores de póster"
+msgstr "Coincidir con Colores de Póster"
 
 msgctxt "#32290"
 msgid "Show Seek Bar at Bottom"
-msgstr "Mostrar barra de búsqueda en la parte inferior"
+msgstr "Mostrar Barra de Búsqueda en la Parte Inferior"
 
 msgctxt "#32291"
 msgid "HDR/SDR and Bit Depth Flags"
-msgstr "Indicadores de HDR/SDR y profundidad de bits"
+msgstr "Indicadores de HDR/SDR y Profundidad de Bits"
 
 msgctxt "#32292"
 msgid "File Name Instead of Title"
-msgstr "Nombre de archivo en lugar de título"
+msgstr "Nombre de Archivo en Lugar de Título"
 
 msgctxt "#32293"
 msgid "Extra Fanart on panel"
@@ -3061,11 +3061,11 @@ msgstr "Usar Landscape"
 
 msgctxt "#32298"
 msgid "Dim Level for Unfocused"
-msgstr "Nivel de atenuación para no seleccionado"
+msgstr "Nivel de Atenuación para No Seleccionado"
 
 msgctxt "#32299"
 msgid "Select Dim Level"
-msgstr "Seleccionar nivel de atenuación"
+msgstr "Seleccionar Nivel de Atenuación"
 
 msgctxt "#32300"
 msgid "Now Playing"
@@ -3073,15 +3073,15 @@ msgstr "Reproduciendo"
 
 msgctxt "#32301"
 msgid "Hide Title Bar Now Playing"
-msgstr "Ocultar barra de título en reproducción"
+msgstr "Ocultar Barra de Título en Reproducción"
 
 msgctxt "#32302"
 msgid "Select Now Playing Video Disc Art Fallback"
-msgstr "Seleccionar Disc Art alternativo para reproducción de vídeos"
+msgstr "Seleccionar Disc Art Alternativo para Reproducción de Vídeos"
 
 msgctxt "#32303"
 msgid "Select Now Playing Music Disc Art Fallback"
-msgstr "Seleccionar Disc Art alternativo para reproducción de música"
+msgstr "Seleccionar Disc Art Alternativo para Reproducción de Música"
 
 msgctxt "#32304"
 msgid "Blu-Ray"
@@ -3129,7 +3129,7 @@ msgstr "Rojo"
 
 msgctxt "#32315"
 msgid "Select Now Playing Info for Movies/Episodes"
-msgstr "Seleccionar info de reproducción para películas/episodios"
+msgstr "Seleccionar Info de Reproducción para Películas/Episodios"
 
 msgctxt "#32316"
 msgid "Select Now Playing Info for other Videos"
@@ -3137,23 +3137,23 @@ msgstr "Seleccionar info de reproducción para otros vídeos"
 
 msgctxt "#32317"
 msgid "Select Now Playing Info for Music"
-msgstr "Seleccionar info de reproducción para música"
+msgstr "Seleccionar Info de Reproducción para Música"
 
 msgctxt "#32318"
 msgid "Show Video in the Background"
-msgstr "Mostrar vídeo en segundo plano"
+msgstr "Mostrar Vídeo en Segundo Plano"
 
 msgctxt "#32319"
 msgid "Show Music Visualization in the Background"
-msgstr "Mostrar visualización de música en segundo plano"
+msgstr "Mostrar Visualización de Música en Segundo Plano"
 
 msgctxt "#32320"
 msgid "Show Extra Art for Video"
-msgstr "Mostrar arte extra para vídeo"
+msgstr "Mostrar Arte Extra para Vídeo"
 
 msgctxt "#32321"
 msgid "Show Extra Art for Music"
-msgstr "Mostrar arte extra para música"
+msgstr "Mostrar Arte Extra para Música"
 
 msgctxt "#32322"
 msgid "Show Logo"
@@ -3169,11 +3169,11 @@ msgstr "Mostrar Disc Art"
 
 msgctxt "#32325"
 msgid "Select Disc Art Fallback for Video"
-msgstr "Seleccionar arte de disco alternativo para vídeo"
+msgstr "Seleccionar Arte de Disco Alternativo para Vídeo"
 
 msgctxt "#32326"
 msgid "Select Disc Art Fallback for Music"
-msgstr "Seleccionar arte de disco alternativo para música"
+msgstr "Seleccionar Arte de Disco Alternativo para Música"
 
 msgctxt "#32327"
 msgid "Disable Now Playing"
@@ -3189,15 +3189,15 @@ msgstr "Especial"
 
 msgctxt "#32330"
 msgid "Next Tracks"
-msgstr "Próximas pistas"
+msgstr "Próximas Pistas"
 
 msgctxt "#32331"
 msgid "Album Review"
-msgstr "Reseña de álbum"
+msgstr "Reseña de Álbum"
 
 msgctxt "#32332"
 msgid "Artist Bio"
-msgstr "Biografía del artista"
+msgstr "Biografía del Artista"
 
 msgctxt "#32333"
 msgid "Hide Shelves when Now Playing is Visible"
@@ -3209,19 +3209,19 @@ msgstr "Ampliar vista previa del vídeo cuando está inactivo"
 
 msgctxt "#32335"
 msgid "Select Extra Art to Show in Applicable Views"
-msgstr "Seleccionar arte extra para mostrar en las vistas aplicables"
+msgstr "Seleccionar Arte Extra para Mostrar en las Vistas Aplicables"
 
 msgctxt "#32336"
 msgid "Full Screen/OSD"
-msgstr "Pantalla completa/OSD"
+msgstr "Pantalla Completa/OSD"
 
 msgctxt "#32337"
 msgid "Select Interval for Auto Closing Video OSD"
-msgstr "Seleccionar intervalo para cierre automático de OSD de vídeo"
+msgstr "Seleccionar Intervalo para Cierre Automático de OSD de Vídeo"
 
 msgctxt "#32338"
 msgid "Current Color"
-msgstr "Color actual"
+msgstr "Color Actual"
 
 msgctxt "#32339"
 msgid "Value"
@@ -3233,15 +3233,15 @@ msgstr "Segundo"
 
 msgctxt "#32341"
 msgid "Use Mouse-Friendly Method (script.skin.info.service v1.0.8 and higher)"
-msgstr "Usar método compatible con mouse (requiere script.skin.info.service v1.0.8 o superior)"
+msgstr "Usar método compatible con ratón (requiere script.skin.info.service v1.0.8 o superior)"
 
 msgctxt "#32342"
 msgid "Auto Close Video OSD"
-msgstr "Cierre automático de OSD de vídeo"
+msgstr "Cierre Automático de OSD de Vídeo"
 
 msgctxt "#32343"
 msgid "Default Font Size"
-msgstr "Tamaño de fuente predeterminada"
+msgstr "Tamaño de Fuente por Defecto"
 
 msgctxt "#32344"
 msgid "Use fanart.jpg if present in folder or parent folder"
@@ -3253,7 +3253,7 @@ msgstr "Usar Clear Art y en lugar de Logotipo"
 
 msgctxt "#32346"
 msgid "Single Logo"
-msgstr "Un solo Logotipo"
+msgstr "Un Solo Logotipo"
 
 msgctxt "#32347"
 msgid "Fade out Unfocused"
@@ -3261,27 +3261,27 @@ msgstr "Atenuar no seleccionados"
 
 msgctxt "#32348"
 msgid "Show Overlay"
-msgstr "Mostrar superposición"
+msgstr "Mostrar Superposición"
 
 msgctxt "#32349"
 msgid "Show Smaller Favourite Icons"
-msgstr "Mostrar iconos Favoritos más pequeños"
+msgstr "Mostrar Iconos Favoritos Más Pequeños"
 
 msgctxt "#32350"
 msgid "Show Three Rows"
-msgstr "Mostrar tres filas"
+msgstr "Mostrar Tres Filas"
 
 msgctxt "#32351"
 msgid "Show Four Rows"
-msgstr "Mostrar cuatro filas"
+msgstr "Mostrar Cuatro Filas"
 
 msgctxt "#32352"
 msgid "Enable Use of TMDb Helper"
-msgstr "Activar uso de TMDb Helper"
+msgstr "Activar Uso de TMDb Helper"
 
 msgctxt "#32353"
 msgid "Enable Use of Embuary Helper"
-msgstr "Activar uso de Embuary Helper"
+msgstr "Activar Uso de Embuary Helper"
 
 msgctxt "#32354"
 msgid "Hide Seek Bar when Paused"
@@ -3289,11 +3289,11 @@ msgstr "Ocultar Barra de búsqueda durante la Pausa"
 
 msgctxt "#32355"
 msgid "Icon Only Menu"
-msgstr "Menú de iconos"
+msgstr "Menú de Iconos"
 
 msgctxt "#32356"
 msgid "Show Menu Item Name"
-msgstr "Mostrar nombre del elemento de menú"
+msgstr "Mostrar Nombre del Elemento de Menú"
 
 msgctxt "#32357"
 msgid "Enable Video Lyrics"
@@ -3301,11 +3301,11 @@ msgstr "Activar Video Lyrics"
 
 msgctxt "#32358"
 msgid "Play Whole Albums from Shelves"
-msgstr "Reproducir Álbumes completos desde Widgets"
+msgstr "Reproducir Álbumes Completos desde Widgets"
 
 msgctxt "#32359"
 msgid "Show Item Name in Top Bar"
-msgstr "Mostrar nombre de elemento en la barra superior"
+msgstr "Mostrar Nombre de Elemento en la Barra Superior"
 
 msgctxt "#32360"
 msgid "Animate backgrounds using Ken Burns effect"
@@ -3313,15 +3313,15 @@ msgstr "Animar fondos usando el efecto Ken Burns"
 
 msgctxt "#32361"
 msgid "Single Column"
-msgstr "Una sola columna"
+msgstr "Una Sola Columna"
 
 msgctxt "#32362"
 msgid "Disable Now Playing Fanart"
-msgstr "Desactivar Fanart de Reproduciendo ahora"
+msgstr "Desactivar Fanart de Reproduciendo Ahora"
 
 msgctxt "#32363"
 msgid "Show Media Info with Seek Bar"
-msgstr "Mostrar info de contenido con barra de búsqueda"
+msgstr "Mostrar Info de Contenido con Barra de Búsqueda"
 
 msgctxt "#32364"
 msgid "Show Seek Bar when Starting Video Playback"
@@ -3329,11 +3329,11 @@ msgstr "Mostrar barra de búsqueda al iniciar reproducción"
 
 msgctxt "#32365"
 msgid "Time to Show Seek Bar"
-msgstr "Tiempo a mostrar barra de búsqueda"
+msgstr "Tiempo a Mostrar Barra de Búsqueda"
 
 msgctxt "#32366"
 msgid "Hide Title Bar in Main Window"
-msgstr "Ocultar barra de título en la ventana principal"
+msgstr "Ocultar Barra de Título en la Ventana Principal"
 
 msgctxt "#32367"
 msgid "Hide fallback image if no thumb in OSD"
@@ -3345,31 +3345,31 @@ msgstr "Oscurecer fondo y portada del álbum al mostrar letras"
 
 msgctxt "#32369"
 msgid "Use Alternate Favourites Layout"
-msgstr "Usar diseño de favoritos alternativo"
+msgstr "Usar Diseño de Favoritos Alternativo"
 
 msgctxt "#32370"
 msgid "Align Menu Item Text to the Left"
-msgstr "Alinear texto del elemento del menú a la izquierda"
+msgstr "Alinear Texto del Elemento del Menú a la Izquierda"
 
 msgctxt "#32371"
 msgid "Info Button Opens Video Info Dialog"
-msgstr "El botón Información abre el cuadro de diálogo Información del vídeo"
+msgstr "El Botón Información Abre el Cuadro de Diálogo Información del Vídeo"
 
 msgctxt "#32372"
 msgid "Pause Media While Info Dialog is Open"
-msgstr "Pausar medios mientras el cuadro de diálogo de información está abierto"
+msgstr "Pausar el Contenido mientras el Cuadro de Información está Abierto"
 
 msgctxt "#32373"
 msgid "End Time"
-msgstr "Hora de finalización"
+msgstr "Hora de Finalización"
 
 msgctxt "#32374"
 msgid "Show Dark Background Behind Shortcuts"
-msgstr "Mostrar fondo oscuro detrás de accesos directos"
+msgstr "Mostrar Fondo Oscuro Detrás de Accesos Directos"
 
 msgctxt "#32375"
 msgid "Use Artist Slideshow for Audio Fanart"
-msgstr "Usar Artist Slideshow como fanart de audio"
+msgstr "Usar Artist Slideshow como Fanart de Audio"
 
 msgctxt "#32376"
 msgid "Disable Lyrics"
@@ -3381,7 +3381,7 @@ msgstr "Activar Letras"
 
 msgctxt "#32378"
 msgid "Use Color Flags"
-msgstr "Usar indicadores de colores"
+msgstr "Usar Indicadores de Colores"
 
 msgctxt "#32379"
 msgid "Show Submenu Only when Focused"
@@ -3401,11 +3401,11 @@ msgstr "Episodios cuyo argumento contenga"
 
 msgctxt "#32383"
 msgid "With Plot Containing"
-msgstr "Con un argumento que contenga"
+msgstr "Con un Argumento que Contenga"
 
 msgctxt "#32384"
 msgid "Show Title in Footer"
-msgstr "Mostrar título al pie"
+msgstr "Mostrar Título al Pie"
 
 msgctxt "#32385"
 msgid "Hide Seek Bar when Forwarding or Rewinding"
@@ -3413,43 +3413,43 @@ msgstr "Ocultar barra de búsqueda al rebobinar o avanzar"
 
 msgctxt "#32386"
 msgid "Enable Touchscreen Devices Support"
-msgstr "Activar compatibilidad con dispositivos táctiles"
+msgstr "Activar Compatibilidad con Dispositivos Táctiles"
 
 msgctxt "#32387"
 msgid "Show Rating Overlay"
-msgstr "Mostrar indicador de valoración"
+msgstr "Mostrar Indicador de Valoración"
 
 msgctxt "#32388"
 msgid "Use User Rating for Overlay"
-msgstr "Usar valoración de usuario"
+msgstr "Usar Valoración de Usuario"
 
 msgctxt "#32390"
 msgid "Select Items to Show in Views"
-msgstr "Seleccionar elementos a mostrar en vistas"
+msgstr "Seleccionar Elementos a Mostrar en Vistas"
 
 msgctxt "#32391"
 msgid "Items to Show in Views"
-msgstr "Elementos a mostrar en vistas"
+msgstr "Elementos a Mostrar en Vistas"
 
 msgctxt "#32392"
 msgid "Play Random"
-msgstr "Reproducción aleatoria"
+msgstr "Reproducción Aleatoria"
 
 msgctxt "#32393"
 msgid "List Views Options"
-msgstr "Opciones de vistas de lista"
+msgstr "Opciones de Vistas de Lista"
 
 msgctxt "#32394"
 msgid "Marks and Overlays"
-msgstr "Indicadores y marcas"
+msgstr "Indicadores y Marcas"
 
 msgctxt "#32395"
 msgid "Select View Types to Enable"
-msgstr "Seleccione los tipos de vista para activar"
+msgstr "Seleccionar los Tipos de Vista que se Activan"
 
 msgctxt "#32396"
 msgid "View Types to Enable"
-msgstr "Vistas activas"
+msgstr "Vistas Activas"
 
 msgctxt "#32398"
 msgid "Show Poster"
@@ -3465,7 +3465,7 @@ msgstr "Banner"
 
 msgctxt "#32401"
 msgid "List Item Type"
-msgstr "Tipo de elemento de lista"
+msgstr "Tipo de Elemento de Lista"
 
 msgctxt "#32402"
 msgid "Poster/Thumb"
@@ -3473,7 +3473,7 @@ msgstr "Póster/Miniatura"
 
 msgctxt "#32403"
 msgid "OSD/Full Screen Art"
-msgstr "Arte de OSD/Pantalla completa"
+msgstr "Arte de OSD/Pantalla Completa"
 
 msgctxt "#32404"
 msgid "N/A"
@@ -3481,11 +3481,11 @@ msgstr "N/D"
 
 msgctxt "#32405"
 msgid "Show Info Popup"
-msgstr "Mostrar ventana emergente de Información"
+msgstr "Mostrar Ventana Emergente de Información"
 
 msgctxt "#32406"
 msgid "Popup Delay"
-msgstr "Tiempo de espera de ventana emergente"
+msgstr "Tiempo de Espera de Ventana Emergente"
 
 msgctxt "#32407"
 msgid "Show Floor"
@@ -3497,19 +3497,19 @@ msgstr "Lista Fija"
 
 msgctxt "#32409"
 msgid "Centered Static Menu (less than 8 items)"
-msgstr "Menú estático centrado (menos de 8 elementos)"
+msgstr "Menú Estático Centrado (menos de 8 elementos)"
 
 msgctxt "#32410"
 msgid "Compact OSD"
-msgstr "OSD compacto"
+msgstr "OSD Compacto"
 
 msgctxt "#32411"
 msgid "Ultra Compact OSD"
-msgstr "OSD ultra compacto"
+msgstr "OSD Ultra Compacto"
 
 msgctxt "#32412"
 msgid "Alternate OSD Button Highlighting"
-msgstr "Resaltado de botón OSD alternativo"
+msgstr "Resaltado de Botón OSD Alternativo"
 
 msgctxt "#32413"
 msgid "Enabled"
@@ -3521,19 +3521,19 @@ msgstr "Desactivado"
 
 msgctxt "#32415"
 msgid "Auto Play Trailer (Local Trailer Only)"
-msgstr "Reproducción automática de tráiler (solo tráiler local)"
+msgstr "Reproducción Automática de Tráiler (Solo Tráiler Local)"
 
 msgctxt "#32416"
 msgid "Auto Play Trailer Delay"
-msgstr "Retraso de reproducción automática de tráiler"
+msgstr "Retraso de Reproducción Automática de Tráiler"
 
 msgctxt "#32417"
 msgid "Fanart Title Button Opens Info Dialog"
-msgstr "El botón de título de Fanart abre el cuadro de diálogo de información"
+msgstr "El Botón de Título de Fanart Abre el Cuadro de Diálogo de Información"
 
 msgctxt "#32418"
 msgid "Single Image"
-msgstr "Imagen única"
+msgstr "Imagen Única"
 
 msgctxt "#32419"
 msgid "Multiple Images"
@@ -3541,11 +3541,11 @@ msgstr "Múltiples Imágenes"
 
 msgctxt "#32420"
 msgid "Video/Playlist"
-msgstr "Vídeo/Lista de reproducción"
+msgstr "Vídeo/Lista de Reproducción"
 
 msgctxt "#32421"
 msgid "Startup Background"
-msgstr "Fondo de puesta en marcha"
+msgstr "Fondo de Puesta en Marcha"
 
 msgctxt "#32422"
 msgid "Hide Menu when Shelves are Focused"
@@ -3557,19 +3557,19 @@ msgstr "Usar arte de disco en vez de cubierta"
 
 msgctxt "#32424"
 msgid "Auto Play Trailer from Shelf Items"
-msgstr "Reproducir automáticamente tráiler en elementos de widget"
+msgstr "Reproducir Automáticamente Tráiler en Elementos de Widget"
 
 msgctxt "#32425"
 msgid "Shelf Trailer Delay"
-msgstr "Retraso de tráiler de widget"
+msgstr "Retraso de Tráiler de Widget"
 
 msgctxt "#32426"
 msgid "Slide Out Media Items While Trailer Playing"
-msgstr "Deslizar elementos de contenido mientras se reproduce el tráiler"
+msgstr "Deslizar Elementos de Contenido Mientras se Reproduce el Tráiler"
 
 msgctxt "#32427"
 msgid "Hide PVR Channel Preview"
-msgstr "Ocultar vista previa de canal PVR"
+msgstr "Ocultar Vista Previa de Canal PVR"
 
 msgctxt "#32428"
 msgid "Art Downloader: Select Artwork"
@@ -3585,11 +3585,11 @@ msgstr "Mostrar opciones de Artwork Downloader en menú contextual"
 
 msgctxt "#32451"
 msgid "Movies with Tag"
-msgstr "Películas con etiqueta"
+msgstr "Películas con Etiqueta"
 
 msgctxt "#32452"
 msgid "Select a Tag"
-msgstr "Seleccionar una etiqueta"
+msgstr "Seleccionar una Etiqueta"
 
 msgctxt "#32453"
 msgid "With Tag"
@@ -3597,11 +3597,11 @@ msgstr "Con etiqueta"
 
 msgctxt "#32454"
 msgid "Always Use TV Show Poster for Episodes"
-msgstr "Usar siempre póster del programan de TV para episodios"
+msgstr "Usar Siempre Póster del Programan de TV para Episodios"
 
 msgctxt "#32455"
 msgid "Open ExtendedInfo for Info Dialogs"
-msgstr "Abrir ExtendedInfo para diálogos de información"
+msgstr "Abrir ExtendedInfo para Diálogos de Información"
 
 msgctxt "#32456"
 msgid "Cert"
@@ -3617,11 +3617,11 @@ msgstr "Incluir temporadas en la ventana emergente Lista de episodios"
 
 msgctxt "#32459"
 msgid "Next Aired"
-msgstr "Próxima emisión"
+msgstr "Próxima Emisión"
 
 msgctxt "#32460"
 msgid "Enable Direct Seeking in Full Screen Info"
-msgstr "Activar búsqueda directa en información a pantalla completa"
+msgstr "Activar Búsqueda Directa en Información a Pantalla Completa"
 
 msgctxt "#32461"
 msgid "Show Disc above Poster"
@@ -3637,11 +3637,11 @@ msgstr "Reproducir tráiler en una ventana"
 
 msgctxt "#32464"
 msgid "Search Trailer"
-msgstr "Buscar tráiler"
+msgstr "Buscar Tráiler"
 
 msgctxt "#32465"
 msgid "Search for Trailers with IMDb Trailers Addon"
-msgstr "Buscar tráilers con el add-on IMDb Trailers"
+msgstr "Buscar Tráilers con el Addon IMDb Trailers"
 
 msgctxt "#32466"
 msgid "Fade out Non-focused Menu Items"
@@ -3653,15 +3653,15 @@ msgstr "Muy nublado"
 
 msgctxt "#32468"
 msgid "Probability of Precipitation"
-msgstr "Probabilidad de precipitación"
+msgstr "Probabilidad de Precipitación"
 
 msgctxt "#32469"
 msgid "Intro Video Duration"
-msgstr "Duración de vídeo de introducción"
+msgstr "Duración de Vídeo de Introducción"
 
 msgctxt "#32470"
 msgid "PVR Timeshift Buffer Color"
-msgstr "Color del búfer de Timeshift PVR"
+msgstr "Color del Búfer de Timeshift PVR"
 
 msgctxt "#32471"
 msgid "Use Main Menu item Background for Sub Windows"
@@ -3669,7 +3669,7 @@ msgstr "Usar fondo del elemento de menú principal para ventanas secundarias"
 
 msgctxt "#32472"
 msgid "Teletext Button Opens EPG"
-msgstr "Botón de teletexto abre EPG"
+msgstr "Botón de Teletexto Abre EPG"
 
 msgctxt "#32473"
 msgid "EPG Icon"
@@ -3677,27 +3677,27 @@ msgstr "Icono EPG"
 
 msgctxt "#32474"
 msgid "Channel Logo"
-msgstr "Logo de canal"
+msgstr "Logo de Canal"
 
 msgctxt "#32475"
 msgid "Always Show Information Panel"
-msgstr "Mostrar siempre panel de Información"
+msgstr "Mostrar Siempre Panel de Información"
 
 msgctxt "#32476"
 msgid "Use Custom Search for Video Library"
-msgstr "Usar búsqueda personalizada para biblioteca de vídeos"
+msgstr "Usar Búsqueda Personalizada para Colección de Vídeos"
 
 msgctxt "#32477"
 msgid "Use Custom Search for Music Library"
-msgstr "Usar búsqueda personalizada para biblioteca de música"
+msgstr "Usar Búsqueda Personalizada para Colección de Música"
 
 msgctxt "#32478"
 msgid "Current Programme Progress:"
-msgstr "Progreso programa actual:"
+msgstr "Progreso Programa Actual:"
 
 msgctxt "#32479"
 msgid "Also Show Seconds"
-msgstr "Mostrar también segundos"
+msgstr "Mostrar También Segundos"
 
 msgctxt "#32480"
 msgid "kbps"
@@ -3705,59 +3705,59 @@ msgstr "kbps"
 
 msgctxt "#32481"
 msgid "Remember Focused Control in Home Window"
-msgstr "Recordar control seleccionado en ventana de inicio"
+msgstr "Recordar Control Seleccionado en Ventana de Inicio"
 
 msgctxt "#32482"
 msgid "Use Item Thumb and not Addon Fanart for YouTube Shelves"
-msgstr "Usar miniatura de elemento y no fanart del canal para el widget de YouTube"
+msgstr "Usar la Miniatura del Elemento y no el Fanart del Addon en los Widgets de YouTube"
 
 msgctxt "#32483"
 msgid "Allow Changing View Types in PVR Channels Window"
-msgstr "Permitir cambiar tipos de vista en la ventana de canales PVR"
+msgstr "Permitir Cambiar Tipos de Vista en la Ventana de Canales PVR"
 
 msgctxt "#32484"
 msgid "Update Library"
-msgstr "Actualizar biblioteca"
+msgstr "Actualizar Colección"
 
 msgctxt "#32485"
 msgid "Stop Scanning"
-msgstr "Detener escaneado"
+msgstr "Detener Escaneado"
 
 msgctxt "#32486"
 msgid "More Info"
-msgstr "Más info"
+msgstr "Más Info"
 
 msgctxt "#32487"
 msgid "Play Trailer Windowed"
-msgstr "Reproducir tráiler en ventana"
+msgstr "Reproducir Tráiler en Ventana"
 
 msgctxt "#32488"
 msgid "Last Played Date"
-msgstr "Fecha de última reproducción"
+msgstr "Fecha de Última Reproducción"
 
 msgctxt "#32489"
 msgid "Horizontal Icon Layout"
-msgstr "Diseño horizontal de iconos"
+msgstr "Diseño Horizontal de Iconos"
 
 msgctxt "#32490"
 msgid "Show Menu Item Label"
-msgstr "Mostrar etiqueta de elemento de menú"
+msgstr "Mostrar Etiqueta de Elemento de Menú"
 
 msgctxt "#32491"
 msgid "Always Show Set Movie List"
-msgstr "Mostrar siempre lista de colección de películas"
+msgstr "Mostrar Siempre Lista de Colección de Películas"
 
 msgctxt "#32492"
 msgid "Use Tall List Layout"
-msgstr "Usar diseño de Lista Alta"
+msgstr "Usar Diseño de Lista Alta"
 
 msgctxt "#32493"
 msgid "Show More Items in List"
-msgstr "Mostrar más elementos en la lista"
+msgstr "Mostrar Más Elementos en la Lista"
 
 msgctxt "#32494"
 msgid "Hide Overlay Label in Icon/Panel Views"
-msgstr "Ocultar etiqueta superpuesta en vistas de Iconos/Paneles"
+msgstr "Ocultar Etiqueta Superpuesta en Vistas de Iconos/Paneles"
 
 #~ msgctxt "#31952"
 #~ msgid "Show Fanart background with music visualisation"
