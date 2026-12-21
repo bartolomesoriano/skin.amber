@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Skins\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-07 18:01+0000\n"
+"PO-Revision-Date: 2026-12-21 23:32+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-amber/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "No bloatware, just your media with an easy to navigate interface"
@@ -143,7 +143,7 @@ msgstr "Impostazioni Amber"
 
 msgctxt "#31029"
 msgid "Remaining"
-msgstr "Rimanente"
+msgstr "Rimanenti"
 
 msgctxt "#31030"
 msgid "Settings entry point"
@@ -264,7 +264,7 @@ msgstr "Album casuali"
 
 msgctxt "#31076"
 msgid "Most played songs"
-msgstr "Brani più ascoltati"
+msgstr "Brani più riprodotti"
 
 msgctxt "#31077"
 msgid "Random artists"
@@ -340,7 +340,7 @@ msgstr "Nascondi canali"
 
 msgctxt "#31095"
 msgid "Hide Recordings"
-msgstr "Nascondi Registrazioni"
+msgstr "Nascondi registrazioni"
 
 msgctxt "#31096"
 msgid "Hide Videos"
@@ -450,7 +450,7 @@ msgstr "Add-on testi"
 
 msgctxt "#31133"
 msgid "Toggle audio stream"
-msgstr "Cambia stream audio"
+msgstr "Cambia flusso audio"
 
 msgctxt "#31134"
 msgid "Toggle language"
@@ -487,31 +487,31 @@ msgstr "Velocità di riproduzione"
 # empty strings from id 31142 to 31149
 msgctxt "#31150"
 msgid "Disable List view"
-msgstr "Disabilita visualizzazione elenco"
+msgstr "Disabilita vista elenco"
 
 msgctxt "#31151"
 msgid "Disable Panel view"
-msgstr "Disabilita visualizzazione pannello"
+msgstr "Disabilita vista pannello"
 
 msgctxt "#31152"
 msgid "Disable BigList view"
-msgstr "Disabilita visualizzazione elenco grande"
+msgstr "Disabilita vista elenco grande"
 
 msgctxt "#31153"
 msgid "Disable Icons view"
-msgstr "Disabilita visualizzazione a icone"
+msgstr "Disabilita vista a icone"
 
 msgctxt "#31154"
 msgid "Disable LowList view"
-msgstr "Disabilita visualizzazione elenco basso"
+msgstr "Disabilita vista elenco basso"
 
 msgctxt "#31155"
 msgid "Disable BigPanel view"
-msgstr "Disabilita visualizzazione pannello grande"
+msgstr "Disabilita vista pannello grande"
 
 msgctxt "#31156"
 msgid "Disable Fanart view"
-msgstr "Disabilita visualizzazione fanart"
+msgstr "Disabilita vista fanart"
 
 msgctxt "#31157"
 msgid "Triple"
@@ -519,7 +519,7 @@ msgstr "Tripla"
 
 msgctxt "#31158"
 msgid "Disable Triple view"
-msgstr "Disabilita visualizzazione tripla"
+msgstr "Disabilita vista tripla"
 
 msgctxt "#31159"
 msgid "Logo"
@@ -527,7 +527,7 @@ msgstr "Logo"
 
 msgctxt "#31160"
 msgid "Disable Logo view"
-msgstr "Disabilita visualizzazione logo"
+msgstr "Disabilita vista logo"
 
 msgctxt "#31291"
 msgid "Add-on manager"
@@ -677,7 +677,7 @@ msgstr "Fanart casuale"
 
 msgctxt "#31404"
 msgid "Conditional weather"
-msgstr "Condizioni meteo"
+msgstr "Meteo condizionale"
 
 msgctxt "#31405"
 msgid "Movie Library Statistics"
@@ -769,7 +769,7 @@ msgstr "Film non visti"
 
 msgctxt "#31427"
 msgid "Top Rated Movies"
-msgstr "Film con migliori valutazioni"
+msgstr "Film più votati"
 
 msgctxt "#31428"
 msgid "Movie Genres"
@@ -1582,7 +1582,7 @@ msgstr "Elenco semplice"
 
 msgctxt "#31633"
 msgid "Disable Simple List View"
-msgstr "Disabilita visualizzazione elenco semplice"
+msgstr "Disabilita vista elenco semplice"
 
 msgctxt "#31634"
 msgid "High"
@@ -2010,7 +2010,7 @@ msgstr "Cerca online in TMDb"
 
 msgctxt "#32020"
 msgid "Hide Second Label in List Views"
-msgstr "Nascondi la seconda etichetta nella visualizzazione elenchi"
+msgstr "Nascondi la seconda etichetta nella vista elenchi"
 
 msgctxt "#32021"
 msgid "Added:"
@@ -2151,7 +2151,7 @@ msgstr "Usa navigazione avvolgente"
 
 msgctxt "#32056"
 msgid "Show more items on List Views"
-msgstr "Mostra più elementi nelle visualizzazioni elenco"
+msgstr "Mostra più elementi nelle viste elenco"
 
 msgctxt "#32057"
 msgid "Show Season/Episode Numbers"
@@ -2163,7 +2163,7 @@ msgstr "Mostra anteprime episodio"
 
 msgctxt "#32059"
 msgid "Disable Tall List View"
-msgstr "Disabilita visualizzazione elenco alto"
+msgstr "Disabilita vista elenco alto"
 
 msgctxt "#32060"
 msgid "Tall List"
@@ -2191,7 +2191,7 @@ msgstr "Backup"
 
 msgctxt "#32066"
 msgid "Restore"
-msgstr "Ripristino"
+msgstr "Ripristina"
 
 msgctxt "#32067"
 msgid "Configure Backup addon"
@@ -2219,7 +2219,7 @@ msgstr "Abilita completamento automatico per la tastiera virtuale"
 
 msgctxt "#32073"
 msgid "Budget"
-msgstr "Bilancio"
+msgstr "Budget"
 
 msgctxt "#32074"
 msgid "Revenue"
@@ -2327,11 +2327,11 @@ msgstr "Troupe"
 
 msgctxt "#32100"
 msgid "More from"
-msgstr "Altri da"
+msgstr "Altro da"
 
 msgctxt "#32101"
 msgid "More in"
-msgstr "Di più in"
+msgstr "Altro in"
 
 msgctxt "#32102"
 msgid "Similar to"
@@ -2347,7 +2347,7 @@ msgstr "Seleziona elenchi personalizzati da visualizzare"
 
 msgctxt "#32105"
 msgid "Similar"
-msgstr "Simile"
+msgstr "Simili"
 
 msgctxt "#32106"
 msgid "Featuring Cast Members"
@@ -2712,7 +2712,7 @@ msgstr "Inizia dalla prima voce di menu"
 
 msgctxt "#32204"
 msgid "Set Default View"
-msgstr "Imposta visualizzazione predefinita"
+msgstr "Imposta vista predefinita"
 
 msgctxt "#32205"
 msgid "Highlight Color"
@@ -2772,7 +2772,7 @@ msgstr "Mostra logo artista nella visualizzazione musica"
 
 msgctxt "#32219"
 msgid "Show Logo In Media Views"
-msgstr "Mostra logo nelle visualizzazioni multimediali"
+msgstr "Mostra logo nelle viste multimediali"
 
 msgctxt "#32220"
 msgid "Show Logo In Home Window"
@@ -2780,11 +2780,11 @@ msgstr "Mostra logo nella finestra Home"
 
 msgctxt "#32221"
 msgid "Media Views Background Tint"
-msgstr "Tinta di sfondo visualizzazioni multimediali"
+msgstr "Tinta di sfondo viste multimediali"
 
 msgctxt "#32222"
 msgid "Enable Label Scrolling in List Views"
-msgstr "Abilita scorrimento etichette nelle visualizzazioni elenco"
+msgstr "Abilita scorrimento etichette nelle viste elenco"
 
 msgctxt "#32223"
 msgid "Audio and Subtitle Info"
@@ -2796,7 +2796,7 @@ msgstr "Pulsante sottotitoli apre impostazioni sottotitoli in video OSD"
 
 msgctxt "#32225"
 msgid "Disable Info Panel in List Views"
-msgstr "Disabilita pannello info nelle visualizzazioni elenco"
+msgstr "Disabilita pannello info nelle viste elenco"
 
 msgctxt "#32226"
 msgid "TMDb Helper - Next Aired Episodes"
@@ -2860,7 +2860,7 @@ msgstr "Immagine più grande"
 
 msgctxt "#32243"
 msgid "Alternate List Views Layout"
-msgstr "Disposizione visualizzazioni elenco alternativo"
+msgstr "Disposizione viste elenco alternativo"
 
 msgctxt "#32244"
 msgid "Albums by"
@@ -2876,11 +2876,11 @@ msgstr "Pannello grande 2"
 
 msgctxt "#32247"
 msgid "Disable Panel 2 view"
-msgstr "Disabilita visualizzazione pannello 2"
+msgstr "Disabilita vista pannello 2"
 
 msgctxt "#32248"
 msgid "Disable Big Panel 2 view"
-msgstr "Disabilita visualizzazione pannello grande 2"
+msgstr "Disabilita vista pannello grande 2"
 
 msgctxt "#32249"
 msgid "Enable Statistics Line"
@@ -2988,7 +2988,7 @@ msgstr "Per abilitare questa funzionalità, è necessario installare una version
 
 msgctxt "#32275"
 msgid "Configure Media Views"
-msgstr "Configura visualizzazioni media"
+msgstr "Configura viste media"
 
 msgctxt "#32277"
 msgid "Three Rows with Larger Icons"
@@ -3084,7 +3084,7 @@ msgstr "Seleziona livello oscuramento"
 
 msgctxt "#32300"
 msgid "Now Playing"
-msgstr "Ora in riproduzione"
+msgstr "In riproduzione"
 
 msgctxt "#32301"
 msgid "Hide Title Bar Now Playing"
@@ -3440,11 +3440,11 @@ msgstr "Usa valutazione utenti per la sovrapposizione"
 
 msgctxt "#32390"
 msgid "Select Items to Show in Views"
-msgstr "Seleziona elementi da mostrare nelle visualizzazioni"
+msgstr "Seleziona elementi da mostrare nelle viste"
 
 msgctxt "#32391"
 msgid "Items to Show in Views"
-msgstr "Elementi da mostrare nelle visualizzazioni"
+msgstr "Elementi da mostrare nelle viste"
 
 msgctxt "#32392"
 msgid "Play Random"
@@ -3452,7 +3452,7 @@ msgstr "Riproduzione casuale"
 
 msgctxt "#32393"
 msgid "List Views Options"
-msgstr "Opzioni visualizzazioni elenco"
+msgstr "Opzioni viste elenco"
 
 msgctxt "#32394"
 msgid "Marks and Overlays"
@@ -3460,7 +3460,7 @@ msgstr "Marcatori e sovrapposizioni"
 
 msgctxt "#32395"
 msgid "Select View Types to Enable"
-msgstr "Seleziona tipi di visualizzazione da abilitare"
+msgstr "Seleziona tipi di vista da abilitare"
 
 msgctxt "#32396"
 msgid "View Types to Enable"
@@ -3728,7 +3728,7 @@ msgstr "Usa elementi anteprime e non add-on fanart per gli scaffali di YouTube"
 
 msgctxt "#32483"
 msgid "Allow Changing View Types in PVR Channels Window"
-msgstr "Consenti modifica dei tipi di visualizzazione nella finestra Canali PVR"
+msgstr "Consenti modifica dei tipi di vista nella finestra Canali PVR"
 
 msgctxt "#32484"
 msgid "Update Library"
@@ -3772,7 +3772,7 @@ msgstr "Mostra più elementi nell'elenco"
 
 msgctxt "#32494"
 msgid "Hide Overlay Label in Icon/Panel Views"
-msgstr "Nascondi etichetta sovrapposta nelle visualizzazioni icone/pannelli"
+msgstr "Nascondi etichetta sovrapposta nelle viste icone/pannelli"
 
 #~ msgctxt "#31035"
 #~ msgid "Hide media flags from views"
